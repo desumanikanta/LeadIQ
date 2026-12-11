@@ -1,0 +1,46 @@
+{
+  "shape": [
+    2000,
+    7
+  ],
+  "missing_values": {
+    "enquiry_id": 0,
+    "course": 0,
+    "source": 0,
+    "response_time_hours": 0,
+    "number_of_followups": 0,
+    "location": 0,
+    "outcome": 0
+  },
+  "duplicate_rows": 0,
+  "duplicate_enquiry_ids": 0,
+  "class_distribution": {
+    "joined_1": 1085,
+    "not_joined_0": 915,
+    "conversion_rate": 0.5425
+  },
+  "conversion_by_course": {
+    "AI/ML": 0.6149,
+    "Data Science": 0.5689,
+    "Digital Marketing": 0.4354,
+    "Full Stack Development": 0.539,
+    "Java": 0.5116,
+    "Python": 0.5221
+  },
+  "conversion_by_source": {
+    "Facebook": 0.4029,
+    "Google Ads": 0.5027,
+    "Instagram": 0.3223,
+    "Referral": 0.75,
+    "Walk-in": 0.8333,
+    "Website": 0.6063
+  },
+  "conversion_by_location": {
+    "Bengaluru": 0.5642,
+    "Chennai": 0.4801,
+    "Hyderabad": 0.6063,
+    "Other": 0.4187,
+    "Pune": 0.5589,
+    "Vijayawada": 0.523
+  }
+}

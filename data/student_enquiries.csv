@@ -1,0 +1,2001 @@
+enquiry_id,course,source,response_time_hours,number_of_followups,location,outcome
+ENQ-0001,Full Stack Development,Website,0.92,5,Vijayawada,1
+ENQ-0002,AI/ML,Referral,3.89,5,Bengaluru,1
+ENQ-0003,Full Stack Development,Facebook,2.89,4,Pune,0
+ENQ-0004,Data Science,Walk-in,0.8,4,Hyderabad,1
+ENQ-0005,Python,Instagram,4.05,1,Chennai,1
+ENQ-0006,Digital Marketing,Facebook,22.0,3,Hyderabad,0
+ENQ-0007,Full Stack Development,Referral,3.81,3,Chennai,0
+ENQ-0008,Full Stack Development,Instagram,45.54,3,Hyderabad,1
+ENQ-0009,Python,Instagram,6.59,1,Hyderabad,0
+ENQ-0010,AI/ML,Website,25.16,1,Chennai,1
+ENQ-0011,AI/ML,Instagram,6.6,3,Bengaluru,0
+ENQ-0012,Digital Marketing,Google Ads,5.6,1,Hyderabad,1
+ENQ-0013,Data Science,Instagram,1.43,0,Other,0
+ENQ-0014,Full Stack Development,Referral,7.06,2,Hyderabad,1
+ENQ-0015,AI/ML,Referral,1.53,1,Chennai,1
+ENQ-0016,Java,Referral,1.33,4,Chennai,1
+ENQ-0017,AI/ML,Google Ads,21.02,3,Hyderabad,0
+ENQ-0018,Python,Instagram,18.47,0,Bengaluru,0
+ENQ-0019,Full Stack Development,Walk-in,1.47,4,Hyderabad,0
+ENQ-0020,Data Science,Google Ads,3.74,1,Vijayawada,0
+ENQ-0021,Data Science,Walk-in,0.29,3,Hyderabad,1
+ENQ-0022,Java,Instagram,5.14,3,Hyderabad,0
+ENQ-0023,Digital Marketing,Instagram,12.45,4,Bengaluru,0
+ENQ-0024,Full Stack Development,Google Ads,27.97,4,Other,0
+ENQ-0025,Full Stack Development,Referral,3.49,5,Pune,1
+ENQ-0026,Python,Google Ads,43.54,2,Other,0
+ENQ-0027,AI/ML,Website,5.77,2,Vijayawada,1
+ENQ-0028,Python,Google Ads,4.28,1,Vijayawada,1
+ENQ-0029,Python,Referral,5.4,3,Chennai,1
+ENQ-0030,Data Science,Walk-in,0.74,3,Other,1
+ENQ-0031,Data Science,Instagram,44.62,4,Chennai,1
+ENQ-0032,Digital Marketing,Referral,7.6,3,Bengaluru,0
+ENQ-0033,Java,Google Ads,5.62,2,Vijayawada,0
+ENQ-0034,AI/ML,Referral,2.0,2,Chennai,0
+ENQ-0035,AI/ML,Instagram,10.02,4,Hyderabad,1
+ENQ-0036,Python,Website,12.06,4,Bengaluru,1
+ENQ-0037,Python,Facebook,8.63,0,Bengaluru,0
+ENQ-0038,AI/ML,Instagram,8.82,4,Pune,0
+ENQ-0039,Java,Walk-in,0.11,3,Bengaluru,1
+ENQ-0040,Data Science,Website,1.8,3,Pune,0
+ENQ-0041,AI/ML,Google Ads,4.62,4,Bengaluru,1
+ENQ-0042,Full Stack Development,Website,2.8,4,Pune,1
+ENQ-0043,Data Science,Walk-in,0.23,3,Hyderabad,1
+ENQ-0044,Java,Facebook,4.26,3,Other,0
+ENQ-0045,Full Stack Development,Facebook,5.78,2,Chennai,0
+ENQ-0046,Full Stack Development,Instagram,2.21,6,Hyderabad,1
+ENQ-0047,AI/ML,Referral,4.86,0,Hyderabad,0
+ENQ-0048,Java,Walk-in,1.29,5,Bengaluru,1
+ENQ-0049,Data Science,Instagram,30.14,3,Bengaluru,0
+ENQ-0050,Python,Google Ads,6.78,2,Vijayawada,1
+ENQ-0051,Python,Facebook,10.0,3,Other,1
+ENQ-0052,Python,Instagram,4.66,3,Vijayawada,1
+ENQ-0053,Full Stack Development,Referral,4.06,4,Chennai,1
+ENQ-0054,Data Science,Website,3.31,4,Bengaluru,0
+ENQ-0055,Data Science,Google Ads,5.82,1,Pune,0
+ENQ-0056,Full Stack Development,Referral,2.8,1,Pune,1
+ENQ-0057,AI/ML,Facebook,8.8,1,Bengaluru,0
+ENQ-0058,AI/ML,Referral,1.86,3,Other,1
+ENQ-0059,Python,Instagram,4.24,3,Bengaluru,0
+ENQ-0060,Python,Instagram,32.88,1,Pune,0
+ENQ-0061,Data Science,Facebook,72.0,6,Other,1
+ENQ-0062,AI/ML,Google Ads,1.55,3,Vijayawada,1
+ENQ-0063,AI/ML,Referral,0.74,3,Hyderabad,1
+ENQ-0064,Full Stack Development,Instagram,2.0,5,Chennai,0
+ENQ-0065,Data Science,Referral,2.23,3,Hyderabad,1
+ENQ-0066,AI/ML,Facebook,14.02,1,Pune,0
+ENQ-0067,AI/ML,Referral,4.31,2,Bengaluru,1
+ENQ-0068,Java,Facebook,6.56,3,Vijayawada,1
+ENQ-0069,Python,Google Ads,9.54,3,Other,1
+ENQ-0070,AI/ML,Referral,1.27,0,Hyderabad,1
+ENQ-0071,Java,Website,1.95,3,Bengaluru,0
+ENQ-0072,AI/ML,Referral,2.41,2,Vijayawada,1
+ENQ-0073,Full Stack Development,Google Ads,1.04,5,Bengaluru,1
+ENQ-0074,Java,Website,0.82,0,Hyderabad,0
+ENQ-0075,Python,Google Ads,1.69,1,Hyderabad,0
+ENQ-0076,Java,Referral,5.08,4,Bengaluru,1
+ENQ-0077,Java,Facebook,7.08,0,Vijayawada,0
+ENQ-0078,Data Science,Instagram,10.4,1,Chennai,0
+ENQ-0079,AI/ML,Google Ads,0.79,4,Hyderabad,1
+ENQ-0080,Full Stack Development,Instagram,1.15,3,Bengaluru,1
+ENQ-0081,Data Science,Google Ads,10.98,1,Bengaluru,0
+ENQ-0082,AI/ML,Instagram,0.3,3,Bengaluru,0
+ENQ-0083,Full Stack Development,Website,7.87,1,Vijayawada,1
+ENQ-0084,Python,Instagram,0.81,2,Bengaluru,1
+ENQ-0085,Python,Website,5.48,4,Chennai,1
+ENQ-0086,Python,Google Ads,2.15,1,Other,0
+ENQ-0087,Data Science,Google Ads,16.47,0,Chennai,0
+ENQ-0088,AI/ML,Google Ads,72.0,0,Chennai,0
+ENQ-0089,Python,Website,0.28,4,Hyderabad,1
+ENQ-0090,AI/ML,Referral,4.76,2,Hyderabad,0
+ENQ-0091,Python,Google Ads,0.82,3,Hyderabad,1
+ENQ-0092,Data Science,Website,3.69,3,Pune,1
+ENQ-0093,AI/ML,Walk-in,0.99,3,Pune,1
+ENQ-0094,AI/ML,Instagram,6.27,1,Hyderabad,1
+ENQ-0095,Java,Facebook,2.1,2,Hyderabad,1
+ENQ-0096,Data Science,Google Ads,12.42,4,Bengaluru,0
+ENQ-0097,AI/ML,Instagram,1.2,3,Chennai,0
+ENQ-0098,Python,Referral,8.0,1,Chennai,1
+ENQ-0099,Python,Instagram,3.56,1,Vijayawada,0
+ENQ-0100,Digital Marketing,Google Ads,1.26,4,Other,0
+ENQ-0101,Digital Marketing,Website,11.19,4,Bengaluru,1
+ENQ-0102,Data Science,Instagram,5.1,5,Vijayawada,0
+ENQ-0103,Java,Website,15.06,2,Chennai,0
+ENQ-0104,Digital Marketing,Facebook,19.74,5,Bengaluru,0
+ENQ-0105,Full Stack Development,Walk-in,0.22,4,Other,0
+ENQ-0106,Data Science,Website,2.27,0,Hyderabad,1
+ENQ-0107,AI/ML,Website,2.76,4,Vijayawada,1
+ENQ-0108,Java,Facebook,27.18,4,Vijayawada,0
+ENQ-0109,Python,Google Ads,8.67,4,Other,1
+ENQ-0110,Digital Marketing,Instagram,6.59,0,Chennai,0
+ENQ-0111,AI/ML,Referral,2.03,0,Bengaluru,1
+ENQ-0112,Java,Referral,2.34,7,Pune,0
+ENQ-0113,Java,Instagram,21.54,2,Pune,0
+ENQ-0114,AI/ML,Walk-in,0.1,2,Chennai,0
+ENQ-0115,Python,Instagram,3.62,2,Pune,0
+ENQ-0116,Full Stack Development,Facebook,3.03,2,Bengaluru,0
+ENQ-0117,Data Science,Google Ads,3.06,2,Chennai,0
+ENQ-0118,Data Science,Instagram,1.26,1,Pune,0
+ENQ-0119,AI/ML,Instagram,2.49,8,Bengaluru,1
+ENQ-0120,Data Science,Google Ads,26.4,3,Chennai,1
+ENQ-0121,Data Science,Google Ads,4.41,3,Other,0
+ENQ-0122,Data Science,Instagram,11.47,0,Pune,0
+ENQ-0123,Python,Google Ads,0.41,2,Other,1
+ENQ-0124,AI/ML,Instagram,9.94,3,Bengaluru,0
+ENQ-0125,Python,Google Ads,4.62,0,Other,0
+ENQ-0126,AI/ML,Google Ads,3.3,2,Hyderabad,1
+ENQ-0127,Java,Google Ads,6.62,3,Chennai,0
+ENQ-0128,Python,Google Ads,3.25,4,Bengaluru,1
+ENQ-0129,Python,Instagram,0.59,3,Pune,1
+ENQ-0130,Data Science,Instagram,14.42,2,Other,0
+ENQ-0131,Python,Instagram,7.07,0,Vijayawada,0
+ENQ-0132,Digital Marketing,Website,1.83,2,Chennai,1
+ENQ-0133,Data Science,Facebook,1.98,4,Bengaluru,1
+ENQ-0134,Java,Facebook,1.17,5,Chennai,1
+ENQ-0135,Data Science,Referral,3.04,4,Chennai,1
+ENQ-0136,Python,Referral,11.39,1,Hyderabad,1
+ENQ-0137,Digital Marketing,Google Ads,6.78,4,Chennai,1
+ENQ-0138,AI/ML,Website,0.66,6,Pune,1
+ENQ-0139,Full Stack Development,Website,3.05,0,Vijayawada,1
+ENQ-0140,Python,Website,2.34,3,Pune,1
+ENQ-0141,AI/ML,Facebook,13.56,2,Bengaluru,0
+ENQ-0142,AI/ML,Referral,4.38,1,Chennai,0
+ENQ-0143,Digital Marketing,Website,0.2,0,Hyderabad,0
+ENQ-0144,AI/ML,Website,4.13,3,Bengaluru,1
+ENQ-0145,AI/ML,Google Ads,1.91,6,Bengaluru,0
+ENQ-0146,Java,Facebook,1.23,4,Hyderabad,0
+ENQ-0147,Java,Instagram,4.49,4,Hyderabad,1
+ENQ-0148,AI/ML,Facebook,8.43,2,Vijayawada,0
+ENQ-0149,AI/ML,Website,0.52,4,Bengaluru,1
+ENQ-0150,Python,Instagram,11.47,7,Bengaluru,0
+ENQ-0151,Full Stack Development,Walk-in,0.16,1,Hyderabad,1
+ENQ-0152,Full Stack Development,Instagram,5.75,2,Chennai,0
+ENQ-0153,Python,Website,1.08,3,Bengaluru,1
+ENQ-0154,AI/ML,Website,0.97,2,Bengaluru,1
+ENQ-0155,Python,Walk-in,0.89,4,Chennai,1
+ENQ-0156,Data Science,Website,0.59,0,Hyderabad,0
+ENQ-0157,Java,Instagram,16.74,2,Other,0
+ENQ-0158,Data Science,Google Ads,4.6,4,Hyderabad,1
+ENQ-0159,Data Science,Referral,2.25,1,Bengaluru,1
+ENQ-0160,Full Stack Development,Instagram,0.91,4,Hyderabad,1
+ENQ-0161,Python,Referral,2.14,2,Chennai,1
+ENQ-0162,Digital Marketing,Google Ads,10.43,1,Bengaluru,0
+ENQ-0163,Java,Google Ads,1.35,3,Pune,1
+ENQ-0164,Python,Referral,3.95,1,Bengaluru,0
+ENQ-0165,AI/ML,Facebook,6.01,2,Vijayawada,0
+ENQ-0166,AI/ML,Google Ads,2.78,3,Hyderabad,1
+ENQ-0167,Full Stack Development,Facebook,13.43,2,Hyderabad,0
+ENQ-0168,Full Stack Development,Referral,0.3,5,Bengaluru,1
+ENQ-0169,Java,Google Ads,7.88,1,Chennai,0
+ENQ-0170,Digital Marketing,Referral,11.46,1,Bengaluru,1
+ENQ-0171,Java,Referral,9.66,2,Other,1
+ENQ-0172,AI/ML,Google Ads,8.24,1,Vijayawada,1
+ENQ-0173,Java,Referral,1.85,3,Other,1
+ENQ-0174,Digital Marketing,Instagram,2.81,2,Bengaluru,1
+ENQ-0175,Python,Google Ads,3.98,2,Pune,0
+ENQ-0176,Python,Walk-in,1.02,4,Chennai,1
+ENQ-0177,AI/ML,Referral,1.14,2,Chennai,1
+ENQ-0178,Digital Marketing,Website,5.05,2,Other,1
+ENQ-0179,Full Stack Development,Google Ads,51.41,2,Vijayawada,1
+ENQ-0180,Data Science,Facebook,5.13,2,Other,1
+ENQ-0181,Full Stack Development,Website,0.69,6,Vijayawada,1
+ENQ-0182,Full Stack Development,Facebook,1.33,2,Hyderabad,1
+ENQ-0183,AI/ML,Website,5.14,2,Vijayawada,0
+ENQ-0184,Java,Instagram,5.14,3,Chennai,0
+ENQ-0185,Full Stack Development,Referral,5.66,4,Other,1
+ENQ-0186,Data Science,Instagram,3.13,2,Pune,1
+ENQ-0187,AI/ML,Website,5.41,3,Hyderabad,1
+ENQ-0188,Python,Walk-in,0.68,0,Hyderabad,0
+ENQ-0189,Data Science,Google Ads,2.54,2,Hyderabad,1
+ENQ-0190,Java,Facebook,3.59,1,Chennai,1
+ENQ-0191,Digital Marketing,Instagram,1.56,2,Hyderabad,0
+ENQ-0192,Java,Walk-in,1.49,2,Vijayawada,0
+ENQ-0193,Python,Website,2.24,2,Chennai,1
+ENQ-0194,Full Stack Development,Instagram,10.77,0,Pune,0
+ENQ-0195,Python,Walk-in,0.31,1,Bengaluru,1
+ENQ-0196,Python,Website,0.91,2,Chennai,0
+ENQ-0197,Data Science,Instagram,4.28,2,Hyderabad,1
+ENQ-0198,Full Stack Development,Referral,7.0,0,Other,0
+ENQ-0199,Python,Google Ads,3.17,1,Hyderabad,1
+ENQ-0200,Java,Website,1.08,1,Hyderabad,1
+ENQ-0201,Full Stack Development,Instagram,6.44,7,Hyderabad,0
+ENQ-0202,Digital Marketing,Facebook,9.24,1,Pune,1
+ENQ-0203,AI/ML,Facebook,30.72,2,Hyderabad,1
+ENQ-0204,Python,Instagram,7.94,3,Chennai,0
+ENQ-0205,Python,Google Ads,10.76,3,Vijayawada,0
+ENQ-0206,Java,Walk-in,1.07,3,Pune,1
+ENQ-0207,Python,Website,0.82,6,Hyderabad,0
+ENQ-0208,Data Science,Referral,0.98,4,Hyderabad,1
+ENQ-0209,Python,Instagram,1.75,2,Bengaluru,0
+ENQ-0210,AI/ML,Instagram,1.35,2,Hyderabad,1
+ENQ-0211,Data Science,Facebook,12.62,2,Vijayawada,0
+ENQ-0212,Data Science,Referral,3.24,2,Bengaluru,1
+ENQ-0213,Python,Facebook,5.95,4,Bengaluru,1
+ENQ-0214,Full Stack Development,Referral,0.21,3,Hyderabad,1
+ENQ-0215,Data Science,Facebook,47.38,3,Chennai,0
+ENQ-0216,Data Science,Instagram,2.14,4,Hyderabad,1
+ENQ-0217,Python,Instagram,47.2,3,Vijayawada,0
+ENQ-0218,Python,Facebook,1.2,5,Hyderabad,1
+ENQ-0219,Digital Marketing,Facebook,2.33,3,Other,0
+ENQ-0220,AI/ML,Google Ads,0.54,3,Vijayawada,0
+ENQ-0221,Java,Google Ads,8.01,1,Hyderabad,0
+ENQ-0222,AI/ML,Referral,0.86,2,Hyderabad,1
+ENQ-0223,Data Science,Referral,0.89,4,Bengaluru,1
+ENQ-0224,Digital Marketing,Instagram,1.3,8,Hyderabad,0
+ENQ-0225,Java,Facebook,12.38,5,Hyderabad,0
+ENQ-0226,Digital Marketing,Google Ads,11.55,6,Pune,0
+ENQ-0227,Python,Website,13.76,1,Chennai,0
+ENQ-0228,AI/ML,Instagram,2.66,1,Hyderabad,1
+ENQ-0229,Data Science,Instagram,6.89,2,Chennai,0
+ENQ-0230,Python,Walk-in,0.35,3,Hyderabad,1
+ENQ-0231,Python,Google Ads,3.85,2,Other,1
+ENQ-0232,AI/ML,Walk-in,1.21,1,Hyderabad,1
+ENQ-0233,Digital Marketing,Instagram,8.91,6,Vijayawada,0
+ENQ-0234,Data Science,Facebook,15.92,1,Pune,0
+ENQ-0235,Digital Marketing,Website,6.31,2,Hyderabad,1
+ENQ-0236,Full Stack Development,Facebook,2.26,3,Hyderabad,1
+ENQ-0237,AI/ML,Instagram,15.62,1,Bengaluru,1
+ENQ-0238,Full Stack Development,Google Ads,5.23,2,Pune,0
+ENQ-0239,Python,Google Ads,3.89,1,Chennai,1
+ENQ-0240,Python,Referral,1.25,4,Vijayawada,1
+ENQ-0241,Full Stack Development,Google Ads,3.04,1,Pune,1
+ENQ-0242,Full Stack Development,Instagram,34.1,1,Pune,0
+ENQ-0243,Java,Google Ads,7.56,3,Bengaluru,1
+ENQ-0244,AI/ML,Google Ads,6.58,4,Chennai,1
+ENQ-0245,Data Science,Google Ads,4.16,1,Vijayawada,0
+ENQ-0246,Full Stack Development,Instagram,71.4,0,Bengaluru,0
+ENQ-0247,Data Science,Google Ads,21.55,2,Pune,0
+ENQ-0248,AI/ML,Walk-in,0.44,5,Hyderabad,1
+ENQ-0249,AI/ML,Google Ads,4.11,1,Hyderabad,0
+ENQ-0250,AI/ML,Google Ads,4.37,2,Pune,1
+ENQ-0251,Data Science,Referral,2.83,3,Bengaluru,1
+ENQ-0252,Full Stack Development,Website,1.26,4,Hyderabad,1
+ENQ-0253,AI/ML,Google Ads,8.68,2,Hyderabad,0
+ENQ-0254,Java,Walk-in,1.27,3,Chennai,1
+ENQ-0255,Java,Facebook,1.38,3,Pune,0
+ENQ-0256,Data Science,Referral,0.84,4,Hyderabad,1
+ENQ-0257,Full Stack Development,Facebook,3.3,2,Hyderabad,1
+ENQ-0258,Python,Website,1.62,5,Bengaluru,0
+ENQ-0259,Python,Instagram,44.63,1,Other,0
+ENQ-0260,Data Science,Referral,6.37,4,Bengaluru,1
+ENQ-0261,Python,Website,6.03,2,Other,0
+ENQ-0262,Full Stack Development,Facebook,4.15,1,Other,0
+ENQ-0263,Java,Referral,1.87,3,Bengaluru,1
+ENQ-0264,Python,Instagram,1.19,2,Pune,0
+ENQ-0265,Digital Marketing,Walk-in,0.39,2,Vijayawada,1
+ENQ-0266,Python,Instagram,9.17,4,Chennai,0
+ENQ-0267,Java,Website,8.35,0,Bengaluru,0
+ENQ-0268,Python,Referral,2.01,2,Pune,1
+ENQ-0269,Python,Website,2.15,3,Pune,1
+ENQ-0270,Python,Facebook,6.54,3,Pune,0
+ENQ-0271,Python,Walk-in,0.22,3,Other,1
+ENQ-0272,Python,Walk-in,1.27,1,Bengaluru,1
+ENQ-0273,Python,Website,4.95,0,Pune,0
+ENQ-0274,Data Science,Website,2.41,5,Pune,1
+ENQ-0275,Data Science,Facebook,1.8,5,Hyderabad,1
+ENQ-0276,AI/ML,Instagram,0.61,3,Hyderabad,1
+ENQ-0277,Java,Walk-in,1.35,2,Bengaluru,1
+ENQ-0278,AI/ML,Instagram,25.03,6,Pune,0
+ENQ-0279,Full Stack Development,Facebook,31.77,2,Bengaluru,0
+ENQ-0280,Full Stack Development,Walk-in,1.37,1,Vijayawada,1
+ENQ-0281,Python,Referral,15.86,1,Hyderabad,0
+ENQ-0282,Python,Instagram,5.23,2,Bengaluru,0
+ENQ-0283,Java,Google Ads,14.89,3,Chennai,0
+ENQ-0284,Java,Website,1.6,7,Hyderabad,1
+ENQ-0285,AI/ML,Instagram,3.19,7,Other,0
+ENQ-0286,AI/ML,Instagram,2.69,0,Hyderabad,0
+ENQ-0287,Python,Facebook,0.63,4,Other,0
+ENQ-0288,AI/ML,Website,8.35,3,Hyderabad,1
+ENQ-0289,AI/ML,Instagram,2.79,0,Other,0
+ENQ-0290,Python,Google Ads,2.36,1,Chennai,0
+ENQ-0291,Full Stack Development,Facebook,1.59,2,Hyderabad,0
+ENQ-0292,Python,Website,2.03,0,Hyderabad,0
+ENQ-0293,Digital Marketing,Walk-in,1.29,3,Hyderabad,1
+ENQ-0294,Python,Google Ads,49.33,0,Chennai,0
+ENQ-0295,Full Stack Development,Google Ads,0.96,8,Pune,1
+ENQ-0296,Digital Marketing,Instagram,3.77,5,Bengaluru,0
+ENQ-0297,Digital Marketing,Website,0.92,4,Bengaluru,1
+ENQ-0298,Full Stack Development,Instagram,15.45,1,Chennai,0
+ENQ-0299,Full Stack Development,Instagram,7.4,4,Chennai,1
+ENQ-0300,Data Science,Website,1.34,2,Vijayawada,1
+ENQ-0301,Full Stack Development,Facebook,5.91,2,Bengaluru,1
+ENQ-0302,Python,Website,1.56,2,Vijayawada,1
+ENQ-0303,AI/ML,Referral,11.4,0,Other,0
+ENQ-0304,AI/ML,Referral,4.14,1,Bengaluru,1
+ENQ-0305,Full Stack Development,Referral,4.65,4,Hyderabad,1
+ENQ-0306,AI/ML,Google Ads,0.33,1,Hyderabad,1
+ENQ-0307,AI/ML,Referral,2.31,2,Chennai,1
+ENQ-0308,Data Science,Referral,17.8,3,Bengaluru,1
+ENQ-0309,Java,Walk-in,0.25,5,Other,1
+ENQ-0310,Python,Facebook,0.79,5,Chennai,1
+ENQ-0311,AI/ML,Facebook,3.94,3,Chennai,1
+ENQ-0312,AI/ML,Instagram,1.55,2,Pune,0
+ENQ-0313,Java,Google Ads,33.0,6,Hyderabad,0
+ENQ-0314,AI/ML,Instagram,7.07,3,Pune,1
+ENQ-0315,AI/ML,Google Ads,2.44,1,Hyderabad,1
+ENQ-0316,Java,Google Ads,5.67,3,Chennai,1
+ENQ-0317,AI/ML,Instagram,0.35,4,Other,1
+ENQ-0318,Data Science,Website,0.88,1,Pune,1
+ENQ-0319,Java,Referral,2.55,3,Pune,0
+ENQ-0320,Digital Marketing,Facebook,13.3,2,Bengaluru,0
+ENQ-0321,Digital Marketing,Instagram,0.71,2,Pune,0
+ENQ-0322,AI/ML,Instagram,3.67,2,Chennai,0
+ENQ-0323,Java,Referral,6.42,4,Chennai,1
+ENQ-0324,AI/ML,Instagram,1.19,2,Hyderabad,0
+ENQ-0325,Full Stack Development,Google Ads,6.96,4,Hyderabad,1
+ENQ-0326,Data Science,Facebook,5.87,1,Chennai,0
+ENQ-0327,Full Stack Development,Instagram,33.12,1,Hyderabad,0
+ENQ-0328,AI/ML,Instagram,4.3,2,Vijayawada,1
+ENQ-0329,Data Science,Walk-in,0.99,3,Pune,1
+ENQ-0330,Java,Referral,5.54,2,Other,0
+ENQ-0331,Data Science,Walk-in,1.12,1,Hyderabad,1
+ENQ-0332,Java,Google Ads,4.34,7,Other,0
+ENQ-0333,Data Science,Website,1.6,3,Hyderabad,1
+ENQ-0334,Full Stack Development,Instagram,4.73,2,Bengaluru,0
+ENQ-0335,Python,Referral,5.51,2,Pune,1
+ENQ-0336,Data Science,Website,4.16,1,Hyderabad,1
+ENQ-0337,Python,Facebook,2.49,3,Hyderabad,1
+ENQ-0338,Data Science,Google Ads,6.32,3,Hyderabad,1
+ENQ-0339,Python,Walk-in,0.76,4,Chennai,1
+ENQ-0340,Digital Marketing,Instagram,2.29,1,Pune,0
+ENQ-0341,Python,Instagram,6.38,5,Hyderabad,0
+ENQ-0342,Digital Marketing,Instagram,4.47,2,Hyderabad,0
+ENQ-0343,Full Stack Development,Website,2.32,0,Chennai,0
+ENQ-0344,Data Science,Google Ads,0.99,5,Hyderabad,1
+ENQ-0345,Full Stack Development,Website,9.4,3,Vijayawada,1
+ENQ-0346,Full Stack Development,Instagram,2.43,2,Other,0
+ENQ-0347,Digital Marketing,Facebook,16.08,4,Pune,1
+ENQ-0348,Java,Website,1.36,2,Pune,1
+ENQ-0349,Data Science,Instagram,2.84,3,Chennai,0
+ENQ-0350,Python,Instagram,19.57,1,Pune,0
+ENQ-0351,Data Science,Instagram,15.54,4,Hyderabad,0
+ENQ-0352,Python,Website,3.0,4,Hyderabad,1
+ENQ-0353,AI/ML,Google Ads,12.17,2,Vijayawada,0
+ENQ-0354,AI/ML,Walk-in,0.51,6,Hyderabad,1
+ENQ-0355,AI/ML,Referral,2.44,4,Other,1
+ENQ-0356,AI/ML,Website,1.31,1,Vijayawada,1
+ENQ-0357,Full Stack Development,Referral,5.81,5,Other,0
+ENQ-0358,Full Stack Development,Referral,1.27,2,Bengaluru,1
+ENQ-0359,AI/ML,Facebook,26.03,3,Chennai,0
+ENQ-0360,Data Science,Instagram,3.93,3,Vijayawada,0
+ENQ-0361,Digital Marketing,Website,2.51,1,Hyderabad,1
+ENQ-0362,Python,Instagram,12.14,2,Chennai,0
+ENQ-0363,Python,Referral,2.52,1,Vijayawada,1
+ENQ-0364,Python,Facebook,4.0,1,Other,0
+ENQ-0365,Data Science,Website,2.39,1,Vijayawada,0
+ENQ-0366,AI/ML,Website,5.75,4,Hyderabad,0
+ENQ-0367,Full Stack Development,Google Ads,2.73,2,Bengaluru,1
+ENQ-0368,Data Science,Referral,2.18,3,Chennai,0
+ENQ-0369,Java,Google Ads,5.53,2,Hyderabad,0
+ENQ-0370,Full Stack Development,Referral,5.59,2,Bengaluru,1
+ENQ-0371,Full Stack Development,Referral,2.24,3,Bengaluru,1
+ENQ-0372,Java,Google Ads,36.55,0,Hyderabad,0
+ENQ-0373,AI/ML,Google Ads,4.64,0,Chennai,0
+ENQ-0374,Java,Google Ads,4.26,2,Hyderabad,0
+ENQ-0375,Python,Google Ads,4.57,4,Chennai,0
+ENQ-0376,Python,Instagram,1.37,4,Hyderabad,1
+ENQ-0377,Digital Marketing,Facebook,1.84,0,Vijayawada,0
+ENQ-0378,AI/ML,Walk-in,0.33,3,Hyderabad,1
+ENQ-0379,AI/ML,Instagram,18.04,3,Other,0
+ENQ-0380,Data Science,Website,2.38,4,Hyderabad,1
+ENQ-0381,AI/ML,Website,1.55,4,Chennai,0
+ENQ-0382,Digital Marketing,Google Ads,19.84,2,Bengaluru,1
+ENQ-0383,Full Stack Development,Instagram,27.9,3,Hyderabad,0
+ENQ-0384,AI/ML,Instagram,20.45,4,Bengaluru,0
+ENQ-0385,AI/ML,Instagram,2.24,3,Pune,1
+ENQ-0386,Digital Marketing,Website,1.54,2,Other,1
+ENQ-0387,Data Science,Facebook,36.76,1,Bengaluru,0
+ENQ-0388,Digital Marketing,Instagram,7.05,4,Hyderabad,0
+ENQ-0389,Python,Website,1.91,3,Vijayawada,0
+ENQ-0390,Full Stack Development,Instagram,11.64,3,Chennai,1
+ENQ-0391,Data Science,Walk-in,1.43,6,Hyderabad,1
+ENQ-0392,Python,Website,1.43,4,Pune,1
+ENQ-0393,Data Science,Google Ads,6.89,1,Chennai,0
+ENQ-0394,Data Science,Instagram,14.48,3,Vijayawada,0
+ENQ-0395,Python,Walk-in,0.38,5,Bengaluru,1
+ENQ-0396,AI/ML,Facebook,5.55,3,Bengaluru,1
+ENQ-0397,Full Stack Development,Google Ads,1.7,1,Hyderabad,0
+ENQ-0398,Java,Instagram,1.95,3,Pune,0
+ENQ-0399,AI/ML,Instagram,3.03,2,Hyderabad,0
+ENQ-0400,AI/ML,Walk-in,1.04,3,Pune,1
+ENQ-0401,Java,Walk-in,1.2,5,Pune,1
+ENQ-0402,Digital Marketing,Website,1.33,2,Vijayawada,0
+ENQ-0403,Full Stack Development,Website,2.58,4,Hyderabad,1
+ENQ-0404,Python,Facebook,1.64,3,Bengaluru,1
+ENQ-0405,Digital Marketing,Website,3.7,1,Bengaluru,1
+ENQ-0406,Full Stack Development,Google Ads,17.96,4,Chennai,0
+ENQ-0407,Java,Walk-in,0.29,2,Other,1
+ENQ-0408,Full Stack Development,Google Ads,4.42,3,Bengaluru,0
+ENQ-0409,Python,Google Ads,8.1,0,Pune,1
+ENQ-0410,Digital Marketing,Facebook,0.65,2,Hyderabad,1
+ENQ-0411,Data Science,Website,4.1,2,Bengaluru,1
+ENQ-0412,Data Science,Facebook,72.0,2,Hyderabad,1
+ENQ-0413,Python,Referral,2.19,1,Vijayawada,1
+ENQ-0414,Full Stack Development,Referral,2.2,0,Hyderabad,1
+ENQ-0415,Python,Referral,4.98,0,Hyderabad,1
+ENQ-0416,Java,Instagram,30.8,4,Pune,1
+ENQ-0417,Python,Google Ads,15.24,6,Chennai,0
+ENQ-0418,Full Stack Development,Referral,0.32,7,Hyderabad,0
+ENQ-0419,Python,Instagram,9.89,0,Hyderabad,0
+ENQ-0420,Digital Marketing,Facebook,72.0,1,Chennai,0
+ENQ-0421,Data Science,Instagram,10.52,2,Bengaluru,0
+ENQ-0422,Python,Instagram,1.63,4,Hyderabad,1
+ENQ-0423,Python,Website,3.21,3,Chennai,0
+ENQ-0424,Python,Instagram,1.43,1,Hyderabad,0
+ENQ-0425,Data Science,Facebook,19.97,2,Chennai,0
+ENQ-0426,Full Stack Development,Website,0.99,5,Bengaluru,1
+ENQ-0427,Java,Instagram,5.92,1,Hyderabad,0
+ENQ-0428,Full Stack Development,Website,1.09,2,Hyderabad,0
+ENQ-0429,Python,Walk-in,0.5,2,Hyderabad,1
+ENQ-0430,Full Stack Development,Website,10.09,2,Hyderabad,0
+ENQ-0431,Digital Marketing,Website,2.71,3,Bengaluru,1
+ENQ-0432,Full Stack Development,Website,1.45,6,Other,0
+ENQ-0433,Data Science,Walk-in,1.15,2,Pune,1
+ENQ-0434,Full Stack Development,Google Ads,0.77,5,Bengaluru,1
+ENQ-0435,Python,Website,0.75,4,Chennai,1
+ENQ-0436,Java,Facebook,6.16,2,Chennai,0
+ENQ-0437,Python,Walk-in,1.1,1,Pune,1
+ENQ-0438,AI/ML,Website,1.44,0,Hyderabad,0
+ENQ-0439,Data Science,Referral,10.94,3,Bengaluru,1
+ENQ-0440,Data Science,Website,1.24,3,Bengaluru,0
+ENQ-0441,Full Stack Development,Facebook,4.26,3,Hyderabad,1
+ENQ-0442,Python,Instagram,1.76,1,Bengaluru,1
+ENQ-0443,Data Science,Instagram,15.49,1,Pune,0
+ENQ-0444,Python,Referral,18.04,3,Other,0
+ENQ-0445,Java,Referral,0.46,2,Hyderabad,1
+ENQ-0446,Data Science,Walk-in,0.66,2,Bengaluru,1
+ENQ-0447,Digital Marketing,Instagram,20.66,0,Bengaluru,0
+ENQ-0448,Data Science,Referral,0.62,2,Chennai,1
+ENQ-0449,Python,Walk-in,0.9,4,Chennai,1
+ENQ-0450,Data Science,Walk-in,0.26,3,Hyderabad,0
+ENQ-0451,Python,Walk-in,0.16,2,Pune,1
+ENQ-0452,Full Stack Development,Website,3.26,4,Other,0
+ENQ-0453,Data Science,Walk-in,0.69,4,Vijayawada,1
+ENQ-0454,Python,Website,13.1,2,Vijayawada,1
+ENQ-0455,Python,Walk-in,0.59,2,Chennai,1
+ENQ-0456,Python,Referral,2.32,5,Bengaluru,0
+ENQ-0457,Digital Marketing,Walk-in,0.75,1,Hyderabad,0
+ENQ-0458,AI/ML,Instagram,2.08,1,Chennai,0
+ENQ-0459,Full Stack Development,Google Ads,15.27,0,Hyderabad,0
+ENQ-0460,Data Science,Referral,0.67,3,Pune,1
+ENQ-0461,AI/ML,Facebook,4.2,5,Bengaluru,0
+ENQ-0462,Python,Website,2.71,5,Bengaluru,0
+ENQ-0463,Digital Marketing,Instagram,3.23,2,Bengaluru,1
+ENQ-0464,Java,Walk-in,0.13,3,Other,0
+ENQ-0465,AI/ML,Google Ads,72.0,3,Hyderabad,1
+ENQ-0466,Data Science,Website,2.19,4,Hyderabad,1
+ENQ-0467,Data Science,Website,1.63,3,Hyderabad,0
+ENQ-0468,Digital Marketing,Walk-in,1.29,4,Vijayawada,0
+ENQ-0469,Python,Walk-in,0.32,4,Other,1
+ENQ-0470,AI/ML,Google Ads,24.81,1,Hyderabad,1
+ENQ-0471,AI/ML,Referral,2.88,8,Other,1
+ENQ-0472,AI/ML,Facebook,4.22,1,Bengaluru,0
+ENQ-0473,Python,Website,0.45,3,Vijayawada,1
+ENQ-0474,Python,Referral,0.53,2,Hyderabad,1
+ENQ-0475,Java,Google Ads,0.8,2,Chennai,1
+ENQ-0476,Java,Instagram,8.15,0,Vijayawada,0
+ENQ-0477,AI/ML,Instagram,1.31,2,Chennai,1
+ENQ-0478,Data Science,Instagram,20.46,1,Hyderabad,0
+ENQ-0479,Data Science,Google Ads,5.65,2,Pune,0
+ENQ-0480,AI/ML,Facebook,4.24,3,Other,0
+ENQ-0481,AI/ML,Referral,1.1,1,Bengaluru,0
+ENQ-0482,Java,Google Ads,10.52,0,Vijayawada,0
+ENQ-0483,Data Science,Instagram,2.35,2,Pune,1
+ENQ-0484,Java,Google Ads,1.95,2,Hyderabad,1
+ENQ-0485,Python,Website,7.61,7,Pune,1
+ENQ-0486,AI/ML,Google Ads,7.94,0,Bengaluru,1
+ENQ-0487,AI/ML,Website,1.97,3,Pune,1
+ENQ-0488,Java,Website,4.52,1,Hyderabad,1
+ENQ-0489,AI/ML,Instagram,5.53,4,Bengaluru,1
+ENQ-0490,AI/ML,Walk-in,0.31,3,Chennai,1
+ENQ-0491,Data Science,Facebook,2.32,3,Chennai,1
+ENQ-0492,Data Science,Referral,17.58,2,Pune,1
+ENQ-0493,Data Science,Instagram,2.98,1,Other,0
+ENQ-0494,Java,Facebook,28.05,2,Hyderabad,1
+ENQ-0495,Full Stack Development,Facebook,4.49,3,Bengaluru,0
+ENQ-0496,AI/ML,Referral,5.29,5,Bengaluru,0
+ENQ-0497,AI/ML,Walk-in,0.73,3,Bengaluru,1
+ENQ-0498,Data Science,Instagram,18.25,4,Chennai,0
+ENQ-0499,AI/ML,Website,1.11,3,Pune,1
+ENQ-0500,AI/ML,Referral,6.83,3,Pune,1
+ENQ-0501,Data Science,Instagram,38.04,3,Hyderabad,1
+ENQ-0502,Full Stack Development,Website,1.92,4,Bengaluru,1
+ENQ-0503,Digital Marketing,Facebook,5.68,1,Chennai,0
+ENQ-0504,AI/ML,Website,1.5,4,Bengaluru,1
+ENQ-0505,AI/ML,Google Ads,3.8,2,Hyderabad,1
+ENQ-0506,Full Stack Development,Instagram,33.02,2,Bengaluru,1
+ENQ-0507,Java,Facebook,1.91,1,Bengaluru,1
+ENQ-0508,Full Stack Development,Facebook,2.04,2,Hyderabad,0
+ENQ-0509,AI/ML,Referral,11.36,0,Pune,0
+ENQ-0510,Python,Walk-in,0.34,0,Bengaluru,0
+ENQ-0511,Python,Referral,18.44,2,Chennai,1
+ENQ-0512,Full Stack Development,Referral,1.6,1,Chennai,1
+ENQ-0513,Python,Instagram,6.25,1,Pune,1
+ENQ-0514,Java,Instagram,2.74,3,Hyderabad,1
+ENQ-0515,Java,Google Ads,6.36,2,Hyderabad,1
+ENQ-0516,Python,Website,0.46,3,Bengaluru,0
+ENQ-0517,Java,Instagram,11.24,1,Bengaluru,0
+ENQ-0518,Data Science,Google Ads,7.69,2,Bengaluru,1
+ENQ-0519,Python,Walk-in,0.46,0,Pune,1
+ENQ-0520,Full Stack Development,Instagram,3.63,5,Hyderabad,0
+ENQ-0521,Full Stack Development,Instagram,2.14,1,Hyderabad,1
+ENQ-0522,AI/ML,Walk-in,0.88,5,Bengaluru,1
+ENQ-0523,Python,Google Ads,1.6,5,Pune,1
+ENQ-0524,Data Science,Walk-in,0.49,1,Pune,1
+ENQ-0525,Python,Facebook,48.34,4,Vijayawada,0
+ENQ-0526,AI/ML,Instagram,26.04,2,Chennai,0
+ENQ-0527,Digital Marketing,Facebook,1.13,4,Vijayawada,1
+ENQ-0528,Digital Marketing,Facebook,3.12,2,Vijayawada,1
+ENQ-0529,Full Stack Development,Website,3.67,1,Hyderabad,1
+ENQ-0530,Java,Walk-in,0.63,2,Chennai,1
+ENQ-0531,Data Science,Walk-in,1.3,4,Pune,0
+ENQ-0532,Data Science,Walk-in,0.3,1,Bengaluru,1
+ENQ-0533,AI/ML,Website,2.44,1,Vijayawada,0
+ENQ-0534,Data Science,Instagram,40.86,1,Chennai,0
+ENQ-0535,Python,Facebook,4.2,3,Chennai,0
+ENQ-0536,Java,Walk-in,0.59,4,Hyderabad,1
+ENQ-0537,AI/ML,Website,0.74,3,Vijayawada,1
+ENQ-0538,Python,Google Ads,1.86,1,Pune,0
+ENQ-0539,Python,Instagram,11.68,1,Hyderabad,1
+ENQ-0540,Full Stack Development,Referral,6.89,1,Bengaluru,1
+ENQ-0541,Digital Marketing,Referral,0.99,3,Hyderabad,1
+ENQ-0542,AI/ML,Referral,2.52,3,Hyderabad,0
+ENQ-0543,Full Stack Development,Google Ads,1.28,8,Other,0
+ENQ-0544,Digital Marketing,Google Ads,4.53,2,Chennai,0
+ENQ-0545,Python,Referral,5.45,4,Bengaluru,1
+ENQ-0546,AI/ML,Google Ads,3.47,2,Bengaluru,1
+ENQ-0547,AI/ML,Facebook,4.21,2,Other,0
+ENQ-0548,Python,Instagram,1.67,3,Hyderabad,0
+ENQ-0549,Data Science,Google Ads,2.77,2,Vijayawada,1
+ENQ-0550,AI/ML,Google Ads,34.67,2,Bengaluru,0
+ENQ-0551,AI/ML,Walk-in,1.16,2,Hyderabad,1
+ENQ-0552,Python,Referral,0.95,0,Vijayawada,1
+ENQ-0553,Python,Walk-in,1.44,3,Hyderabad,1
+ENQ-0554,Digital Marketing,Facebook,1.02,3,Vijayawada,0
+ENQ-0555,Python,Google Ads,1.89,3,Hyderabad,1
+ENQ-0556,Java,Website,8.96,4,Vijayawada,1
+ENQ-0557,Java,Instagram,4.71,3,Pune,0
+ENQ-0558,AI/ML,Google Ads,39.86,3,Vijayawada,1
+ENQ-0559,Data Science,Referral,2.25,0,Hyderabad,0
+ENQ-0560,AI/ML,Instagram,5.27,6,Vijayawada,1
+ENQ-0561,Python,Walk-in,1.45,2,Other,0
+ENQ-0562,Java,Website,0.2,1,Hyderabad,1
+ENQ-0563,Full Stack Development,Website,2.99,1,Bengaluru,0
+ENQ-0564,Data Science,Referral,2.35,0,Pune,1
+ENQ-0565,Data Science,Walk-in,1.07,3,Hyderabad,1
+ENQ-0566,Data Science,Google Ads,15.07,2,Vijayawada,1
+ENQ-0567,Full Stack Development,Instagram,1.66,4,Pune,0
+ENQ-0568,Python,Instagram,20.17,2,Hyderabad,0
+ENQ-0569,AI/ML,Walk-in,0.47,2,Chennai,1
+ENQ-0570,AI/ML,Facebook,2.12,0,Chennai,0
+ENQ-0571,Java,Instagram,6.73,6,Bengaluru,1
+ENQ-0572,Full Stack Development,Walk-in,0.12,3,Pune,1
+ENQ-0573,AI/ML,Website,10.61,1,Hyderabad,1
+ENQ-0574,Full Stack Development,Website,3.4,2,Bengaluru,0
+ENQ-0575,Full Stack Development,Walk-in,0.32,1,Pune,1
+ENQ-0576,AI/ML,Walk-in,1.13,3,Hyderabad,1
+ENQ-0577,Digital Marketing,Website,6.95,0,Pune,0
+ENQ-0578,Data Science,Website,5.18,1,Hyderabad,0
+ENQ-0579,Full Stack Development,Instagram,24.3,2,Chennai,1
+ENQ-0580,Java,Facebook,10.37,3,Hyderabad,1
+ENQ-0581,AI/ML,Instagram,6.53,2,Vijayawada,0
+ENQ-0582,AI/ML,Website,7.98,4,Pune,1
+ENQ-0583,Python,Instagram,4.98,1,Pune,1
+ENQ-0584,AI/ML,Instagram,5.67,2,Other,1
+ENQ-0585,Digital Marketing,Instagram,33.37,3,Vijayawada,0
+ENQ-0586,Data Science,Referral,11.48,3,Pune,1
+ENQ-0587,Python,Google Ads,5.43,6,Chennai,0
+ENQ-0588,Java,Instagram,3.4,3,Other,0
+ENQ-0589,Python,Referral,9.88,4,Vijayawada,0
+ENQ-0590,Python,Referral,5.26,0,Other,0
+ENQ-0591,Digital Marketing,Website,3.32,0,Hyderabad,0
+ENQ-0592,AI/ML,Facebook,3.9,3,Chennai,1
+ENQ-0593,Java,Walk-in,0.48,0,Vijayawada,0
+ENQ-0594,Data Science,Instagram,5.35,6,Hyderabad,0
+ENQ-0595,Python,Google Ads,2.72,4,Hyderabad,1
+ENQ-0596,Java,Facebook,6.27,1,Other,0
+ENQ-0597,Data Science,Instagram,7.23,3,Bengaluru,0
+ENQ-0598,Data Science,Referral,1.72,3,Hyderabad,1
+ENQ-0599,Digital Marketing,Facebook,14.14,3,Bengaluru,0
+ENQ-0600,Data Science,Facebook,21.18,2,Bengaluru,1
+ENQ-0601,AI/ML,Referral,6.18,3,Chennai,1
+ENQ-0602,Full Stack Development,Website,1.89,2,Other,1
+ENQ-0603,Digital Marketing,Referral,5.04,2,Other,1
+ENQ-0604,Data Science,Website,2.65,1,Vijayawada,0
+ENQ-0605,Digital Marketing,Instagram,1.5,2,Vijayawada,0
+ENQ-0606,Full Stack Development,Instagram,11.09,6,Bengaluru,0
+ENQ-0607,Full Stack Development,Walk-in,0.47,4,Pune,1
+ENQ-0608,Python,Google Ads,72.0,2,Hyderabad,1
+ENQ-0609,Data Science,Website,9.82,4,Hyderabad,1
+ENQ-0610,AI/ML,Google Ads,11.55,0,Other,0
+ENQ-0611,AI/ML,Facebook,7.11,1,Pune,1
+ENQ-0612,Data Science,Website,2.87,1,Bengaluru,1
+ENQ-0613,Digital Marketing,Referral,0.95,1,Vijayawada,0
+ENQ-0614,Digital Marketing,Website,0.47,3,Bengaluru,1
+ENQ-0615,Java,Google Ads,2.19,2,Bengaluru,1
+ENQ-0616,Data Science,Referral,2.35,3,Bengaluru,1
+ENQ-0617,Data Science,Instagram,0.6,3,Hyderabad,1
+ENQ-0618,Java,Facebook,3.09,0,Chennai,0
+ENQ-0619,Python,Website,1.94,3,Bengaluru,0
+ENQ-0620,Python,Facebook,4.37,2,Chennai,0
+ENQ-0621,Full Stack Development,Facebook,2.73,0,Hyderabad,0
+ENQ-0622,AI/ML,Facebook,3.82,4,Other,0
+ENQ-0623,Digital Marketing,Google Ads,33.45,2,Vijayawada,0
+ENQ-0624,AI/ML,Facebook,10.97,4,Other,0
+ENQ-0625,Digital Marketing,Walk-in,0.84,4,Hyderabad,1
+ENQ-0626,AI/ML,Referral,2.3,5,Chennai,1
+ENQ-0627,Full Stack Development,Walk-in,0.63,2,Pune,1
+ENQ-0628,Python,Google Ads,2.44,2,Bengaluru,1
+ENQ-0629,AI/ML,Google Ads,2.44,4,Hyderabad,1
+ENQ-0630,Full Stack Development,Google Ads,15.82,1,Bengaluru,1
+ENQ-0631,Digital Marketing,Instagram,3.52,0,Bengaluru,0
+ENQ-0632,Full Stack Development,Referral,0.87,0,Bengaluru,1
+ENQ-0633,Python,Facebook,5.23,2,Bengaluru,0
+ENQ-0634,AI/ML,Walk-in,0.29,3,Bengaluru,1
+ENQ-0635,Python,Referral,0.38,3,Vijayawada,1
+ENQ-0636,Python,Referral,2.37,2,Hyderabad,1
+ENQ-0637,Data Science,Referral,5.61,5,Bengaluru,1
+ENQ-0638,Data Science,Instagram,8.79,3,Vijayawada,1
+ENQ-0639,Full Stack Development,Website,20.46,2,Hyderabad,1
+ENQ-0640,Full Stack Development,Instagram,20.36,1,Hyderabad,0
+ENQ-0641,Data Science,Website,9.74,4,Hyderabad,1
+ENQ-0642,Full Stack Development,Website,35.17,0,Hyderabad,0
+ENQ-0643,Python,Walk-in,0.55,7,Bengaluru,0
+ENQ-0644,Java,Facebook,6.5,0,Hyderabad,0
+ENQ-0645,Data Science,Google Ads,15.22,0,Bengaluru,0
+ENQ-0646,Full Stack Development,Facebook,3.04,3,Other,1
+ENQ-0647,Python,Website,2.72,2,Other,1
+ENQ-0648,AI/ML,Website,1.33,2,Hyderabad,1
+ENQ-0649,Data Science,Website,3.59,2,Bengaluru,0
+ENQ-0650,Python,Website,1.32,2,Bengaluru,1
+ENQ-0651,AI/ML,Facebook,2.66,2,Pune,0
+ENQ-0652,Full Stack Development,Referral,3.64,1,Pune,1
+ENQ-0653,Data Science,Website,2.16,6,Hyderabad,1
+ENQ-0654,Java,Website,0.39,7,Hyderabad,0
+ENQ-0655,Full Stack Development,Referral,0.62,1,Bengaluru,1
+ENQ-0656,Java,Facebook,1.64,3,Pune,0
+ENQ-0657,Full Stack Development,Google Ads,2.17,4,Other,1
+ENQ-0658,Java,Walk-in,1.42,1,Hyderabad,1
+ENQ-0659,Data Science,Instagram,6.89,2,Chennai,1
+ENQ-0660,AI/ML,Google Ads,16.75,0,Hyderabad,0
+ENQ-0661,Java,Website,5.03,5,Vijayawada,1
+ENQ-0662,Full Stack Development,Google Ads,16.87,3,Other,0
+ENQ-0663,Python,Google Ads,10.37,1,Bengaluru,1
+ENQ-0664,Python,Google Ads,6.82,3,Hyderabad,1
+ENQ-0665,Java,Referral,6.99,5,Chennai,0
+ENQ-0666,Data Science,Website,5.89,5,Bengaluru,1
+ENQ-0667,Full Stack Development,Facebook,8.12,1,Pune,0
+ENQ-0668,Digital Marketing,Instagram,20.79,1,Bengaluru,0
+ENQ-0669,Java,Walk-in,0.27,5,Pune,0
+ENQ-0670,AI/ML,Referral,1.87,5,Bengaluru,1
+ENQ-0671,Python,Walk-in,0.88,2,Hyderabad,1
+ENQ-0672,AI/ML,Referral,7.35,0,Bengaluru,1
+ENQ-0673,Digital Marketing,Google Ads,28.5,1,Hyderabad,0
+ENQ-0674,Data Science,Referral,0.62,4,Bengaluru,1
+ENQ-0675,Data Science,Walk-in,0.27,0,Vijayawada,1
+ENQ-0676,AI/ML,Referral,0.81,5,Hyderabad,1
+ENQ-0677,Digital Marketing,Referral,0.83,4,Hyderabad,1
+ENQ-0678,AI/ML,Website,1.97,5,Hyderabad,1
+ENQ-0679,Python,Website,1.82,3,Hyderabad,1
+ENQ-0680,AI/ML,Google Ads,1.07,5,Pune,0
+ENQ-0681,Python,Website,4.56,4,Other,0
+ENQ-0682,Java,Website,4.69,1,Hyderabad,0
+ENQ-0683,Python,Instagram,16.56,2,Pune,0
+ENQ-0684,AI/ML,Walk-in,0.54,4,Vijayawada,1
+ENQ-0685,Data Science,Google Ads,5.25,1,Other,0
+ENQ-0686,Java,Website,2.39,3,Bengaluru,1
+ENQ-0687,AI/ML,Google Ads,32.21,1,Bengaluru,0
+ENQ-0688,Digital Marketing,Website,0.2,2,Bengaluru,1
+ENQ-0689,Data Science,Google Ads,2.0,4,Pune,1
+ENQ-0690,AI/ML,Referral,2.47,1,Vijayawada,1
+ENQ-0691,Java,Facebook,1.75,5,Bengaluru,1
+ENQ-0692,Full Stack Development,Google Ads,4.17,0,Hyderabad,0
+ENQ-0693,Java,Facebook,4.8,4,Vijayawada,0
+ENQ-0694,Java,Facebook,2.74,2,Pune,0
+ENQ-0695,Digital Marketing,Facebook,5.86,3,Bengaluru,0
+ENQ-0696,AI/ML,Instagram,10.59,2,Vijayawada,0
+ENQ-0697,Data Science,Website,1.97,2,Bengaluru,0
+ENQ-0698,Data Science,Instagram,3.4,3,Bengaluru,1
+ENQ-0699,Data Science,Google Ads,4.6,0,Chennai,0
+ENQ-0700,Java,Facebook,5.43,2,Pune,1
+ENQ-0701,Java,Website,0.47,2,Other,1
+ENQ-0702,Java,Referral,3.81,1,Bengaluru,1
+ENQ-0703,Python,Google Ads,3.41,3,Bengaluru,0
+ENQ-0704,Full Stack Development,Website,8.15,2,Bengaluru,0
+ENQ-0705,Java,Website,4.31,2,Hyderabad,0
+ENQ-0706,AI/ML,Referral,7.47,4,Bengaluru,1
+ENQ-0707,Full Stack Development,Facebook,1.89,3,Hyderabad,1
+ENQ-0708,Full Stack Development,Google Ads,3.71,1,Bengaluru,0
+ENQ-0709,AI/ML,Instagram,1.49,0,Hyderabad,0
+ENQ-0710,AI/ML,Walk-in,1.21,4,Bengaluru,1
+ENQ-0711,Digital Marketing,Facebook,20.38,3,Pune,0
+ENQ-0712,Data Science,Google Ads,26.1,4,Hyderabad,1
+ENQ-0713,Full Stack Development,Google Ads,1.64,3,Chennai,1
+ENQ-0714,Digital Marketing,Instagram,3.38,2,Other,1
+ENQ-0715,Full Stack Development,Facebook,5.05,3,Chennai,0
+ENQ-0716,Python,Google Ads,10.12,1,Hyderabad,1
+ENQ-0717,AI/ML,Referral,0.46,2,Bengaluru,1
+ENQ-0718,Python,Facebook,1.02,2,Chennai,1
+ENQ-0719,Data Science,Instagram,9.15,3,Chennai,0
+ENQ-0720,Digital Marketing,Walk-in,0.74,1,Hyderabad,1
+ENQ-0721,AI/ML,Referral,1.61,3,Bengaluru,1
+ENQ-0722,AI/ML,Website,2.87,5,Chennai,1
+ENQ-0723,Python,Google Ads,8.47,3,Bengaluru,1
+ENQ-0724,Digital Marketing,Referral,2.15,2,Chennai,1
+ENQ-0725,Python,Instagram,3.73,2,Hyderabad,1
+ENQ-0726,Python,Website,5.49,0,Bengaluru,0
+ENQ-0727,Java,Website,3.23,3,Pune,1
+ENQ-0728,Python,Instagram,2.77,2,Hyderabad,1
+ENQ-0729,AI/ML,Google Ads,5.7,0,Chennai,0
+ENQ-0730,AI/ML,Facebook,8.19,5,Bengaluru,1
+ENQ-0731,Java,Instagram,33.25,5,Bengaluru,0
+ENQ-0732,Python,Google Ads,12.5,2,Other,1
+ENQ-0733,Python,Walk-in,0.93,2,Bengaluru,1
+ENQ-0734,AI/ML,Google Ads,2.88,5,Hyderabad,1
+ENQ-0735,Python,Google Ads,3.16,1,Other,0
+ENQ-0736,Data Science,Referral,1.97,5,Vijayawada,1
+ENQ-0737,Java,Instagram,4.71,3,Vijayawada,0
+ENQ-0738,Java,Referral,0.94,2,Hyderabad,1
+ENQ-0739,AI/ML,Website,8.19,3,Hyderabad,0
+ENQ-0740,AI/ML,Walk-in,1.25,6,Vijayawada,1
+ENQ-0741,Python,Instagram,3.97,2,Hyderabad,1
+ENQ-0742,Python,Website,4.53,4,Hyderabad,0
+ENQ-0743,Full Stack Development,Instagram,6.92,4,Pune,0
+ENQ-0744,Python,Website,4.87,2,Bengaluru,1
+ENQ-0745,AI/ML,Google Ads,1.33,3,Hyderabad,0
+ENQ-0746,AI/ML,Website,2.14,4,Hyderabad,1
+ENQ-0747,Java,Instagram,5.15,1,Bengaluru,0
+ENQ-0748,AI/ML,Instagram,10.54,4,Chennai,1
+ENQ-0749,Full Stack Development,Referral,1.35,3,Pune,1
+ENQ-0750,Full Stack Development,Instagram,0.4,6,Hyderabad,1
+ENQ-0751,Java,Google Ads,1.76,4,Hyderabad,0
+ENQ-0752,Java,Website,2.32,2,Chennai,1
+ENQ-0753,Java,Website,2.61,2,Bengaluru,0
+ENQ-0754,AI/ML,Instagram,32.07,6,Chennai,0
+ENQ-0755,Data Science,Facebook,10.09,2,Other,1
+ENQ-0756,Java,Website,2.66,0,Chennai,0
+ENQ-0757,Java,Facebook,5.29,2,Bengaluru,0
+ENQ-0758,Digital Marketing,Website,7.02,4,Other,0
+ENQ-0759,Python,Website,1.4,6,Hyderabad,1
+ENQ-0760,AI/ML,Referral,2.15,4,Other,0
+ENQ-0761,Data Science,Walk-in,1.28,3,Chennai,1
+ENQ-0762,Python,Facebook,24.28,3,Chennai,1
+ENQ-0763,Python,Instagram,8.27,1,Other,1
+ENQ-0764,Python,Google Ads,2.6,4,Chennai,0
+ENQ-0765,Digital Marketing,Instagram,4.85,4,Bengaluru,0
+ENQ-0766,Python,Facebook,9.35,1,Bengaluru,0
+ENQ-0767,Python,Referral,1.94,1,Vijayawada,0
+ENQ-0768,Python,Website,1.48,3,Chennai,0
+ENQ-0769,Python,Website,1.32,6,Hyderabad,0
+ENQ-0770,Data Science,Facebook,7.81,5,Vijayawada,0
+ENQ-0771,Java,Instagram,3.76,6,Vijayawada,0
+ENQ-0772,AI/ML,Website,1.6,0,Bengaluru,0
+ENQ-0773,Data Science,Facebook,1.35,3,Hyderabad,0
+ENQ-0774,Full Stack Development,Instagram,5.94,5,Bengaluru,0
+ENQ-0775,Python,Website,2.07,2,Hyderabad,0
+ENQ-0776,Full Stack Development,Google Ads,3.91,6,Hyderabad,0
+ENQ-0777,Data Science,Walk-in,0.84,1,Bengaluru,1
+ENQ-0778,Python,Referral,5.01,3,Hyderabad,0
+ENQ-0779,Full Stack Development,Google Ads,11.43,0,Bengaluru,0
+ENQ-0780,Full Stack Development,Instagram,9.78,2,Vijayawada,0
+ENQ-0781,Java,Instagram,4.25,0,Bengaluru,1
+ENQ-0782,Digital Marketing,Instagram,3.02,4,Other,1
+ENQ-0783,AI/ML,Walk-in,0.57,4,Other,1
+ENQ-0784,Data Science,Google Ads,2.94,3,Chennai,1
+ENQ-0785,Digital Marketing,Instagram,5.59,3,Other,0
+ENQ-0786,AI/ML,Website,1.17,2,Pune,1
+ENQ-0787,Full Stack Development,Website,2.69,5,Bengaluru,1
+ENQ-0788,Java,Referral,0.98,1,Vijayawada,1
+ENQ-0789,Full Stack Development,Facebook,0.96,3,Hyderabad,1
+ENQ-0790,Data Science,Google Ads,12.94,6,Vijayawada,0
+ENQ-0791,Java,Website,1.57,4,Chennai,1
+ENQ-0792,AI/ML,Instagram,2.27,1,Hyderabad,1
+ENQ-0793,Java,Website,0.87,3,Bengaluru,1
+ENQ-0794,Python,Facebook,8.54,2,Other,0
+ENQ-0795,Python,Website,9.08,1,Bengaluru,0
+ENQ-0796,Java,Walk-in,0.88,5,Hyderabad,1
+ENQ-0797,Python,Walk-in,0.12,2,Hyderabad,1
+ENQ-0798,Python,Google Ads,16.86,3,Bengaluru,1
+ENQ-0799,Data Science,Website,0.44,0,Pune,1
+ENQ-0800,Data Science,Website,15.94,3,Pune,0
+ENQ-0801,Data Science,Facebook,71.26,2,Bengaluru,0
+ENQ-0802,Java,Referral,0.2,2,Hyderabad,1
+ENQ-0803,Full Stack Development,Instagram,4.94,2,Hyderabad,1
+ENQ-0804,Data Science,Walk-in,1.46,2,Bengaluru,1
+ENQ-0805,Python,Instagram,4.15,3,Pune,0
+ENQ-0806,Python,Google Ads,3.53,2,Vijayawada,1
+ENQ-0807,Data Science,Google Ads,12.84,3,Bengaluru,1
+ENQ-0808,Python,Website,2.21,0,Chennai,0
+ENQ-0809,AI/ML,Instagram,2.1,3,Bengaluru,0
+ENQ-0810,Digital Marketing,Instagram,4.57,2,Chennai,0
+ENQ-0811,Python,Instagram,9.4,2,Chennai,0
+ENQ-0812,Python,Facebook,1.58,5,Vijayawada,0
+ENQ-0813,Digital Marketing,Website,0.51,0,Chennai,0
+ENQ-0814,Data Science,Instagram,44.36,2,Other,0
+ENQ-0815,Python,Instagram,2.79,0,Bengaluru,0
+ENQ-0816,Full Stack Development,Walk-in,0.21,2,Hyderabad,1
+ENQ-0817,Full Stack Development,Google Ads,70.56,3,Hyderabad,1
+ENQ-0818,AI/ML,Walk-in,0.68,4,Chennai,0
+ENQ-0819,Data Science,Referral,4.14,3,Chennai,0
+ENQ-0820,Java,Facebook,35.21,4,Chennai,0
+ENQ-0821,Python,Google Ads,10.06,3,Vijayawada,0
+ENQ-0822,Data Science,Website,0.58,3,Bengaluru,1
+ENQ-0823,Java,Instagram,1.28,2,Vijayawada,1
+ENQ-0824,Data Science,Facebook,3.6,0,Vijayawada,0
+ENQ-0825,Full Stack Development,Facebook,4.13,3,Bengaluru,1
+ENQ-0826,Python,Website,0.48,4,Bengaluru,1
+ENQ-0827,Data Science,Referral,5.36,3,Hyderabad,1
+ENQ-0828,Java,Instagram,1.75,6,Bengaluru,1
+ENQ-0829,Full Stack Development,Website,10.16,2,Pune,0
+ENQ-0830,Java,Website,13.87,1,Other,0
+ENQ-0831,Data Science,Google Ads,4.22,4,Chennai,1
+ENQ-0832,AI/ML,Referral,3.73,1,Bengaluru,1
+ENQ-0833,AI/ML,Referral,0.76,2,Vijayawada,1
+ENQ-0834,Data Science,Website,4.45,2,Vijayawada,1
+ENQ-0835,Data Science,Website,1.53,1,Bengaluru,1
+ENQ-0836,AI/ML,Walk-in,0.6,2,Pune,1
+ENQ-0837,Data Science,Walk-in,0.82,8,Hyderabad,1
+ENQ-0838,Digital Marketing,Google Ads,3.36,2,Hyderabad,1
+ENQ-0839,AI/ML,Google Ads,3.89,4,Hyderabad,1
+ENQ-0840,AI/ML,Instagram,14.84,3,Hyderabad,1
+ENQ-0841,Python,Website,1.17,2,Pune,1
+ENQ-0842,Full Stack Development,Referral,12.78,3,Bengaluru,0
+ENQ-0843,AI/ML,Referral,0.7,6,Bengaluru,1
+ENQ-0844,AI/ML,Google Ads,29.85,6,Bengaluru,0
+ENQ-0845,Python,Instagram,1.88,5,Bengaluru,0
+ENQ-0846,Full Stack Development,Walk-in,0.8,5,Bengaluru,1
+ENQ-0847,AI/ML,Google Ads,3.27,3,Hyderabad,1
+ENQ-0848,Data Science,Instagram,3.82,1,Vijayawada,0
+ENQ-0849,Python,Website,5.27,6,Hyderabad,1
+ENQ-0850,Digital Marketing,Google Ads,26.44,2,Pune,0
+ENQ-0851,Python,Google Ads,19.11,2,Hyderabad,1
+ENQ-0852,Python,Referral,1.67,3,Vijayawada,0
+ENQ-0853,Full Stack Development,Website,2.93,2,Pune,1
+ENQ-0854,Digital Marketing,Google Ads,2.41,2,Hyderabad,1
+ENQ-0855,Java,Website,0.96,4,Hyderabad,1
+ENQ-0856,AI/ML,Facebook,1.64,7,Other,0
+ENQ-0857,Data Science,Website,1.62,1,Bengaluru,1
+ENQ-0858,Full Stack Development,Referral,3.12,3,Vijayawada,1
+ENQ-0859,AI/ML,Website,0.4,4,Hyderabad,1
+ENQ-0860,AI/ML,Referral,2.35,5,Bengaluru,0
+ENQ-0861,Data Science,Referral,10.38,1,Chennai,0
+ENQ-0862,Data Science,Referral,7.14,5,Other,0
+ENQ-0863,Full Stack Development,Google Ads,2.96,1,Bengaluru,1
+ENQ-0864,AI/ML,Instagram,1.26,5,Pune,1
+ENQ-0865,Python,Referral,3.81,6,Vijayawada,0
+ENQ-0866,Digital Marketing,Instagram,0.48,4,Hyderabad,1
+ENQ-0867,Full Stack Development,Referral,7.06,4,Bengaluru,1
+ENQ-0868,Full Stack Development,Walk-in,0.12,2,Hyderabad,1
+ENQ-0869,Python,Facebook,37.44,3,Bengaluru,0
+ENQ-0870,Java,Instagram,0.89,3,Vijayawada,1
+ENQ-0871,Data Science,Walk-in,0.6,1,Bengaluru,1
+ENQ-0872,Python,Referral,2.24,2,Hyderabad,1
+ENQ-0873,Digital Marketing,Instagram,3.87,1,Vijayawada,0
+ENQ-0874,AI/ML,Google Ads,1.3,3,Chennai,1
+ENQ-0875,Data Science,Instagram,10.23,2,Chennai,0
+ENQ-0876,Full Stack Development,Instagram,11.13,3,Chennai,1
+ENQ-0877,AI/ML,Google Ads,35.67,0,Hyderabad,1
+ENQ-0878,Java,Referral,6.41,2,Vijayawada,0
+ENQ-0879,Data Science,Referral,1.4,2,Bengaluru,1
+ENQ-0880,Data Science,Instagram,1.91,5,Bengaluru,0
+ENQ-0881,AI/ML,Instagram,1.3,3,Hyderabad,0
+ENQ-0882,Data Science,Instagram,25.71,2,Chennai,0
+ENQ-0883,Digital Marketing,Walk-in,1.03,2,Chennai,1
+ENQ-0884,AI/ML,Google Ads,25.9,2,Bengaluru,0
+ENQ-0885,Python,Walk-in,1.15,1,Pune,1
+ENQ-0886,AI/ML,Google Ads,4.8,3,Pune,1
+ENQ-0887,AI/ML,Instagram,9.5,3,Hyderabad,1
+ENQ-0888,Python,Facebook,7.74,2,Vijayawada,0
+ENQ-0889,Python,Instagram,3.97,3,Bengaluru,0
+ENQ-0890,Data Science,Instagram,10.95,4,Other,0
+ENQ-0891,Java,Instagram,5.39,1,Hyderabad,0
+ENQ-0892,Digital Marketing,Facebook,3.71,3,Bengaluru,1
+ENQ-0893,Java,Walk-in,0.69,1,Bengaluru,0
+ENQ-0894,Python,Walk-in,0.81,2,Bengaluru,1
+ENQ-0895,Data Science,Facebook,2.37,6,Vijayawada,0
+ENQ-0896,Full Stack Development,Instagram,10.28,1,Chennai,0
+ENQ-0897,Java,Facebook,5.12,2,Hyderabad,1
+ENQ-0898,Java,Instagram,9.15,2,Chennai,0
+ENQ-0899,Python,Walk-in,0.53,1,Other,1
+ENQ-0900,AI/ML,Referral,0.78,2,Pune,1
+ENQ-0901,AI/ML,Google Ads,33.85,1,Chennai,0
+ENQ-0902,Java,Facebook,27.77,2,Bengaluru,0
+ENQ-0903,Python,Instagram,13.85,0,Hyderabad,0
+ENQ-0904,AI/ML,Facebook,3.64,3,Pune,0
+ENQ-0905,Digital Marketing,Google Ads,3.99,2,Vijayawada,1
+ENQ-0906,Data Science,Walk-in,1.09,4,Chennai,1
+ENQ-0907,AI/ML,Facebook,3.78,3,Pune,1
+ENQ-0908,Python,Instagram,2.82,5,Hyderabad,0
+ENQ-0909,Java,Facebook,39.09,3,Vijayawada,0
+ENQ-0910,Java,Walk-in,0.48,1,Hyderabad,1
+ENQ-0911,Full Stack Development,Website,13.2,2,Hyderabad,0
+ENQ-0912,Full Stack Development,Instagram,1.26,4,Bengaluru,0
+ENQ-0913,Digital Marketing,Referral,4.02,2,Bengaluru,1
+ENQ-0914,Digital Marketing,Website,17.59,4,Other,0
+ENQ-0915,Digital Marketing,Referral,2.53,1,Bengaluru,0
+ENQ-0916,Digital Marketing,Instagram,4.15,1,Pune,0
+ENQ-0917,Python,Google Ads,1.61,2,Vijayawada,1
+ENQ-0918,Python,Website,6.88,1,Vijayawada,0
+ENQ-0919,Java,Instagram,2.44,1,Other,0
+ENQ-0920,AI/ML,Website,2.25,2,Bengaluru,1
+ENQ-0921,Python,Facebook,1.5,3,Bengaluru,1
+ENQ-0922,Full Stack Development,Instagram,28.07,1,Hyderabad,1
+ENQ-0923,Data Science,Instagram,18.41,4,Bengaluru,0
+ENQ-0924,AI/ML,Website,2.39,1,Pune,0
+ENQ-0925,Python,Instagram,1.63,2,Bengaluru,1
+ENQ-0926,Java,Walk-in,0.77,1,Bengaluru,0
+ENQ-0927,Python,Website,1.74,4,Hyderabad,0
+ENQ-0928,Full Stack Development,Walk-in,0.87,2,Chennai,0
+ENQ-0929,Data Science,Google Ads,0.86,5,Vijayawada,1
+ENQ-0930,Data Science,Website,1.33,2,Bengaluru,0
+ENQ-0931,Java,Walk-in,0.6,5,Pune,1
+ENQ-0932,AI/ML,Instagram,2.85,2,Chennai,0
+ENQ-0933,AI/ML,Walk-in,0.91,3,Pune,1
+ENQ-0934,Full Stack Development,Facebook,3.69,2,Hyderabad,1
+ENQ-0935,Full Stack Development,Website,3.45,1,Vijayawada,1
+ENQ-0936,Java,Referral,1.24,2,Hyderabad,1
+ENQ-0937,Digital Marketing,Google Ads,5.86,3,Bengaluru,0
+ENQ-0938,Python,Instagram,41.14,1,Vijayawada,0
+ENQ-0939,Full Stack Development,Google Ads,3.8,1,Vijayawada,0
+ENQ-0940,Python,Instagram,8.2,1,Hyderabad,0
+ENQ-0941,Java,Facebook,1.06,2,Pune,1
+ENQ-0942,Full Stack Development,Google Ads,27.01,0,Hyderabad,1
+ENQ-0943,Python,Website,1.56,1,Chennai,0
+ENQ-0944,AI/ML,Instagram,16.5,1,Other,0
+ENQ-0945,AI/ML,Google Ads,4.81,1,Chennai,0
+ENQ-0946,Java,Referral,4.4,2,Pune,1
+ENQ-0947,Data Science,Google Ads,11.07,5,Chennai,1
+ENQ-0948,Full Stack Development,Website,1.6,2,Pune,1
+ENQ-0949,Full Stack Development,Facebook,17.23,6,Vijayawada,0
+ENQ-0950,Java,Facebook,2.47,6,Vijayawada,1
+ENQ-0951,AI/ML,Instagram,12.39,1,Hyderabad,0
+ENQ-0952,Java,Website,1.7,2,Vijayawada,0
+ENQ-0953,Java,Instagram,7.9,2,Hyderabad,0
+ENQ-0954,Python,Facebook,3.37,1,Other,0
+ENQ-0955,Digital Marketing,Referral,2.58,0,Hyderabad,0
+ENQ-0956,Full Stack Development,Google Ads,1.77,3,Hyderabad,0
+ENQ-0957,Full Stack Development,Instagram,7.1,3,Pune,0
+ENQ-0958,AI/ML,Instagram,5.73,2,Hyderabad,0
+ENQ-0959,AI/ML,Google Ads,3.1,5,Bengaluru,1
+ENQ-0960,AI/ML,Facebook,5.17,1,Vijayawada,1
+ENQ-0961,AI/ML,Website,2.79,2,Hyderabad,1
+ENQ-0962,AI/ML,Facebook,2.87,2,Hyderabad,1
+ENQ-0963,Python,Instagram,4.78,1,Chennai,0
+ENQ-0964,Python,Walk-in,1.22,4,Hyderabad,1
+ENQ-0965,Digital Marketing,Google Ads,64.27,2,Hyderabad,0
+ENQ-0966,AI/ML,Walk-in,1.13,2,Hyderabad,1
+ENQ-0967,Digital Marketing,Google Ads,7.29,1,Bengaluru,0
+ENQ-0968,Python,Google Ads,18.74,1,Bengaluru,0
+ENQ-0969,AI/ML,Walk-in,1.14,2,Hyderabad,0
+ENQ-0970,Java,Instagram,0.37,5,Chennai,1
+ENQ-0971,Java,Referral,1.68,3,Chennai,1
+ENQ-0972,Python,Walk-in,0.94,3,Hyderabad,1
+ENQ-0973,Python,Instagram,4.27,2,Bengaluru,0
+ENQ-0974,Digital Marketing,Facebook,6.79,0,Pune,0
+ENQ-0975,Java,Referral,5.9,3,Chennai,1
+ENQ-0976,Data Science,Website,0.83,3,Bengaluru,1
+ENQ-0977,AI/ML,Walk-in,0.18,3,Bengaluru,1
+ENQ-0978,AI/ML,Website,2.49,2,Hyderabad,1
+ENQ-0979,AI/ML,Website,3.42,2,Pune,0
+ENQ-0980,Python,Facebook,3.17,6,Other,1
+ENQ-0981,Digital Marketing,Walk-in,1.47,3,Other,1
+ENQ-0982,Full Stack Development,Google Ads,4.91,2,Hyderabad,0
+ENQ-0983,Data Science,Instagram,35.27,3,Bengaluru,0
+ENQ-0984,AI/ML,Walk-in,0.44,1,Hyderabad,1
+ENQ-0985,Python,Instagram,11.94,8,Bengaluru,0
+ENQ-0986,Digital Marketing,Google Ads,5.14,1,Bengaluru,0
+ENQ-0987,Java,Instagram,3.88,1,Vijayawada,0
+ENQ-0988,Python,Walk-in,0.14,4,Hyderabad,1
+ENQ-0989,Java,Instagram,4.0,2,Other,0
+ENQ-0990,Full Stack Development,Walk-in,1.48,5,Hyderabad,1
+ENQ-0991,Data Science,Website,0.2,4,Hyderabad,1
+ENQ-0992,Data Science,Website,8.24,1,Pune,1
+ENQ-0993,Full Stack Development,Google Ads,19.92,0,Vijayawada,0
+ENQ-0994,Java,Walk-in,0.24,1,Bengaluru,1
+ENQ-0995,Digital Marketing,Walk-in,0.83,3,Chennai,0
+ENQ-0996,AI/ML,Referral,14.78,3,Hyderabad,0
+ENQ-0997,Data Science,Walk-in,0.45,1,Hyderabad,1
+ENQ-0998,Python,Instagram,1.41,1,Bengaluru,0
+ENQ-0999,Digital Marketing,Facebook,3.52,1,Bengaluru,0
+ENQ-1000,Java,Instagram,5.54,3,Chennai,0
+ENQ-1001,Python,Website,0.94,5,Hyderabad,1
+ENQ-1002,AI/ML,Walk-in,0.39,4,Vijayawada,1
+ENQ-1003,Python,Google Ads,57.48,0,Pune,0
+ENQ-1004,Python,Website,3.87,0,Hyderabad,1
+ENQ-1005,Data Science,Instagram,5.41,0,Hyderabad,0
+ENQ-1006,AI/ML,Website,0.72,4,Bengaluru,1
+ENQ-1007,Digital Marketing,Walk-in,1.13,2,Pune,0
+ENQ-1008,Java,Instagram,5.93,4,Vijayawada,1
+ENQ-1009,Data Science,Instagram,4.04,2,Vijayawada,0
+ENQ-1010,AI/ML,Website,3.88,0,Bengaluru,0
+ENQ-1011,Data Science,Google Ads,2.96,0,Hyderabad,0
+ENQ-1012,Data Science,Facebook,6.39,2,Chennai,0
+ENQ-1013,AI/ML,Website,0.62,1,Hyderabad,1
+ENQ-1014,Digital Marketing,Website,6.91,4,Vijayawada,1
+ENQ-1015,Java,Google Ads,4.91,3,Hyderabad,1
+ENQ-1016,Python,Website,7.4,1,Bengaluru,0
+ENQ-1017,Data Science,Facebook,4.43,2,Chennai,0
+ENQ-1018,Full Stack Development,Instagram,4.74,2,Chennai,0
+ENQ-1019,Python,Google Ads,1.53,4,Chennai,1
+ENQ-1020,AI/ML,Google Ads,12.16,2,Bengaluru,1
+ENQ-1021,Full Stack Development,Google Ads,2.18,0,Other,0
+ENQ-1022,Data Science,Website,1.55,1,Pune,1
+ENQ-1023,Digital Marketing,Referral,2.46,2,Pune,1
+ENQ-1024,AI/ML,Walk-in,0.64,5,Chennai,1
+ENQ-1025,Data Science,Google Ads,0.91,0,Vijayawada,1
+ENQ-1026,Java,Instagram,4.3,1,Chennai,0
+ENQ-1027,Digital Marketing,Google Ads,12.62,2,Bengaluru,1
+ENQ-1028,AI/ML,Website,1.72,4,Bengaluru,1
+ENQ-1029,Data Science,Walk-in,0.34,5,Chennai,1
+ENQ-1030,AI/ML,Google Ads,6.49,2,Hyderabad,1
+ENQ-1031,AI/ML,Website,2.18,2,Hyderabad,0
+ENQ-1032,Data Science,Instagram,1.86,2,Pune,1
+ENQ-1033,AI/ML,Google Ads,5.27,1,Hyderabad,0
+ENQ-1034,Digital Marketing,Google Ads,15.55,5,Chennai,0
+ENQ-1035,AI/ML,Facebook,1.82,1,Chennai,0
+ENQ-1036,Data Science,Website,1.72,3,Hyderabad,0
+ENQ-1037,Java,Walk-in,0.7,6,Other,1
+ENQ-1038,AI/ML,Instagram,14.71,1,Hyderabad,0
+ENQ-1039,AI/ML,Instagram,4.97,4,Other,0
+ENQ-1040,Python,Walk-in,0.4,5,Pune,1
+ENQ-1041,Python,Google Ads,6.03,1,Hyderabad,1
+ENQ-1042,Data Science,Facebook,1.55,3,Hyderabad,1
+ENQ-1043,Data Science,Website,0.92,3,Bengaluru,1
+ENQ-1044,Data Science,Referral,0.61,4,Bengaluru,1
+ENQ-1045,Python,Website,0.89,3,Hyderabad,1
+ENQ-1046,Java,Facebook,22.76,2,Other,0
+ENQ-1047,Python,Referral,1.23,3,Hyderabad,1
+ENQ-1048,Full Stack Development,Walk-in,1.23,0,Pune,1
+ENQ-1049,Full Stack Development,Facebook,2.27,0,Hyderabad,0
+ENQ-1050,Java,Google Ads,12.15,3,Other,1
+ENQ-1051,Data Science,Facebook,1.86,1,Hyderabad,0
+ENQ-1052,Python,Instagram,5.7,1,Bengaluru,0
+ENQ-1053,Java,Walk-in,1.16,2,Chennai,1
+ENQ-1054,Python,Website,22.45,3,Hyderabad,1
+ENQ-1055,Java,Walk-in,0.48,2,Pune,1
+ENQ-1056,Data Science,Referral,1.4,4,Bengaluru,1
+ENQ-1057,Digital Marketing,Walk-in,0.56,2,Chennai,1
+ENQ-1058,Java,Instagram,51.68,6,Chennai,0
+ENQ-1059,AI/ML,Instagram,0.99,4,Chennai,0
+ENQ-1060,Data Science,Google Ads,2.26,2,Hyderabad,0
+ENQ-1061,Digital Marketing,Walk-in,1.18,5,Hyderabad,0
+ENQ-1062,Data Science,Referral,1.65,3,Hyderabad,1
+ENQ-1063,Java,Google Ads,3.86,3,Bengaluru,0
+ENQ-1064,Data Science,Facebook,1.39,3,Hyderabad,1
+ENQ-1065,Java,Google Ads,23.91,5,Other,0
+ENQ-1066,Digital Marketing,Referral,0.64,4,Chennai,1
+ENQ-1067,AI/ML,Referral,2.03,1,Chennai,1
+ENQ-1068,Data Science,Instagram,16.41,3,Bengaluru,0
+ENQ-1069,Python,Website,2.39,5,Bengaluru,0
+ENQ-1070,AI/ML,Referral,0.97,3,Chennai,1
+ENQ-1071,Full Stack Development,Instagram,1.33,2,Bengaluru,1
+ENQ-1072,Data Science,Facebook,4.3,4,Bengaluru,1
+ENQ-1073,AI/ML,Website,1.2,4,Bengaluru,1
+ENQ-1074,Digital Marketing,Website,2.99,1,Chennai,1
+ENQ-1075,Full Stack Development,Facebook,1.26,2,Other,1
+ENQ-1076,Java,Facebook,12.85,3,Hyderabad,0
+ENQ-1077,AI/ML,Google Ads,6.18,1,Chennai,0
+ENQ-1078,AI/ML,Walk-in,1.44,6,Hyderabad,1
+ENQ-1079,Data Science,Walk-in,0.92,3,Bengaluru,1
+ENQ-1080,Java,Google Ads,3.46,0,Vijayawada,0
+ENQ-1081,Java,Google Ads,2.55,3,Hyderabad,1
+ENQ-1082,Digital Marketing,Instagram,3.08,3,Chennai,0
+ENQ-1083,Digital Marketing,Walk-in,1.35,6,Bengaluru,0
+ENQ-1084,Full Stack Development,Website,2.26,3,Hyderabad,1
+ENQ-1085,Digital Marketing,Website,1.12,2,Other,0
+ENQ-1086,Data Science,Google Ads,0.65,3,Bengaluru,1
+ENQ-1087,Full Stack Development,Instagram,3.04,5,Pune,0
+ENQ-1088,Full Stack Development,Referral,3.46,2,Bengaluru,1
+ENQ-1089,AI/ML,Walk-in,0.11,2,Other,1
+ENQ-1090,AI/ML,Facebook,19.29,2,Bengaluru,0
+ENQ-1091,Java,Facebook,42.66,2,Bengaluru,1
+ENQ-1092,Data Science,Facebook,12.15,1,Pune,0
+ENQ-1093,Java,Website,9.15,3,Bengaluru,0
+ENQ-1094,Java,Facebook,12.24,0,Bengaluru,0
+ENQ-1095,Data Science,Referral,12.48,0,Other,0
+ENQ-1096,AI/ML,Instagram,38.22,3,Chennai,1
+ENQ-1097,Java,Instagram,14.86,4,Vijayawada,0
+ENQ-1098,Full Stack Development,Google Ads,11.49,3,Vijayawada,1
+ENQ-1099,Full Stack Development,Google Ads,4.41,3,Pune,0
+ENQ-1100,Python,Instagram,5.24,3,Pune,0
+ENQ-1101,Python,Facebook,3.84,1,Chennai,1
+ENQ-1102,Java,Instagram,10.51,5,Bengaluru,1
+ENQ-1103,Full Stack Development,Facebook,2.57,2,Hyderabad,0
+ENQ-1104,Full Stack Development,Website,2.05,7,Chennai,0
+ENQ-1105,Python,Walk-in,0.43,1,Pune,1
+ENQ-1106,Full Stack Development,Website,12.64,4,Bengaluru,0
+ENQ-1107,Python,Google Ads,4.34,3,Hyderabad,1
+ENQ-1108,AI/ML,Walk-in,0.69,2,Bengaluru,1
+ENQ-1109,Digital Marketing,Instagram,25.3,1,Chennai,0
+ENQ-1110,Python,Facebook,7.5,2,Pune,0
+ENQ-1111,Python,Google Ads,24.94,4,Hyderabad,0
+ENQ-1112,AI/ML,Google Ads,1.49,6,Chennai,0
+ENQ-1113,Data Science,Website,23.99,2,Pune,0
+ENQ-1114,Digital Marketing,Walk-in,0.58,0,Other,1
+ENQ-1115,Digital Marketing,Referral,3.0,1,Hyderabad,1
+ENQ-1116,Python,Walk-in,1.12,2,Other,1
+ENQ-1117,Python,Instagram,1.6,1,Chennai,0
+ENQ-1118,Full Stack Development,Website,1.87,7,Pune,1
+ENQ-1119,Java,Google Ads,24.94,3,Hyderabad,0
+ENQ-1120,Full Stack Development,Google Ads,0.77,1,Chennai,1
+ENQ-1121,Data Science,Instagram,9.86,2,Chennai,1
+ENQ-1122,Python,Google Ads,9.57,3,Bengaluru,1
+ENQ-1123,Full Stack Development,Google Ads,43.28,0,Bengaluru,0
+ENQ-1124,Python,Referral,0.55,6,Chennai,1
+ENQ-1125,AI/ML,Instagram,29.67,2,Chennai,0
+ENQ-1126,AI/ML,Instagram,3.04,1,Hyderabad,1
+ENQ-1127,AI/ML,Walk-in,0.33,1,Bengaluru,1
+ENQ-1128,Data Science,Instagram,1.52,3,Hyderabad,1
+ENQ-1129,Data Science,Website,0.88,1,Other,0
+ENQ-1130,Digital Marketing,Facebook,8.36,3,Other,0
+ENQ-1131,Digital Marketing,Referral,0.85,2,Bengaluru,1
+ENQ-1132,AI/ML,Facebook,11.91,4,Hyderabad,0
+ENQ-1133,Python,Instagram,2.73,7,Hyderabad,0
+ENQ-1134,Data Science,Instagram,1.53,7,Bengaluru,0
+ENQ-1135,Digital Marketing,Website,1.49,1,Pune,0
+ENQ-1136,Java,Website,3.39,5,Chennai,0
+ENQ-1137,AI/ML,Website,1.89,2,Hyderabad,1
+ENQ-1138,AI/ML,Instagram,5.67,6,Hyderabad,1
+ENQ-1139,Python,Website,4.77,2,Hyderabad,1
+ENQ-1140,Data Science,Google Ads,17.06,2,Pune,0
+ENQ-1141,Java,Google Ads,3.95,3,Chennai,1
+ENQ-1142,Full Stack Development,Instagram,1.83,1,Chennai,0
+ENQ-1143,Full Stack Development,Facebook,5.93,4,Bengaluru,1
+ENQ-1144,Full Stack Development,Instagram,8.97,2,Other,0
+ENQ-1145,AI/ML,Website,0.61,3,Bengaluru,1
+ENQ-1146,Java,Walk-in,1.39,1,Pune,0
+ENQ-1147,Data Science,Website,1.24,3,Other,0
+ENQ-1148,Full Stack Development,Website,2.02,3,Chennai,0
+ENQ-1149,AI/ML,Website,1.19,2,Other,1
+ENQ-1150,Full Stack Development,Instagram,11.5,0,Bengaluru,0
+ENQ-1151,Python,Instagram,1.01,3,Vijayawada,0
+ENQ-1152,Full Stack Development,Walk-in,0.19,2,Hyderabad,0
+ENQ-1153,Python,Google Ads,3.86,1,Bengaluru,1
+ENQ-1154,Python,Instagram,4.55,1,Hyderabad,0
+ENQ-1155,AI/ML,Instagram,1.19,5,Hyderabad,0
+ENQ-1156,Python,Google Ads,2.89,2,Hyderabad,1
+ENQ-1157,Python,Instagram,3.59,4,Bengaluru,1
+ENQ-1158,Python,Instagram,3.62,0,Chennai,0
+ENQ-1159,AI/ML,Facebook,6.42,2,Bengaluru,0
+ENQ-1160,Full Stack Development,Google Ads,2.73,3,Bengaluru,0
+ENQ-1161,Python,Facebook,25.83,1,Other,1
+ENQ-1162,Data Science,Facebook,9.14,1,Other,1
+ENQ-1163,Full Stack Development,Instagram,2.35,1,Hyderabad,0
+ENQ-1164,Python,Website,2.69,4,Bengaluru,1
+ENQ-1165,Python,Walk-in,1.34,3,Vijayawada,1
+ENQ-1166,Full Stack Development,Website,7.8,4,Vijayawada,1
+ENQ-1167,Full Stack Development,Instagram,2.91,2,Bengaluru,0
+ENQ-1168,AI/ML,Instagram,12.25,2,Vijayawada,0
+ENQ-1169,Full Stack Development,Instagram,5.72,5,Hyderabad,0
+ENQ-1170,Python,Walk-in,1.48,3,Bengaluru,1
+ENQ-1171,AI/ML,Facebook,21.23,1,Vijayawada,1
+ENQ-1172,Data Science,Website,2.97,3,Chennai,0
+ENQ-1173,Java,Website,1.92,1,Pune,0
+ENQ-1174,Data Science,Facebook,9.32,0,Hyderabad,0
+ENQ-1175,AI/ML,Website,2.07,3,Hyderabad,1
+ENQ-1176,Data Science,Instagram,31.95,3,Hyderabad,0
+ENQ-1177,AI/ML,Facebook,5.94,4,Hyderabad,0
+ENQ-1178,AI/ML,Google Ads,3.58,2,Hyderabad,1
+ENQ-1179,Java,Instagram,3.38,2,Chennai,0
+ENQ-1180,Java,Referral,0.78,2,Chennai,1
+ENQ-1181,Data Science,Facebook,9.82,4,Vijayawada,1
+ENQ-1182,Python,Google Ads,2.31,4,Bengaluru,1
+ENQ-1183,Python,Referral,6.98,3,Hyderabad,1
+ENQ-1184,Python,Instagram,1.41,0,Vijayawada,1
+ENQ-1185,Python,Instagram,6.26,2,Hyderabad,0
+ENQ-1186,Full Stack Development,Instagram,18.32,2,Pune,0
+ENQ-1187,AI/ML,Website,0.32,3,Hyderabad,1
+ENQ-1188,Digital Marketing,Facebook,45.57,2,Chennai,0
+ENQ-1189,Python,Instagram,3.5,3,Other,0
+ENQ-1190,Data Science,Google Ads,6.35,2,Chennai,1
+ENQ-1191,AI/ML,Instagram,9.97,1,Chennai,1
+ENQ-1192,AI/ML,Instagram,11.73,3,Vijayawada,1
+ENQ-1193,Full Stack Development,Walk-in,0.14,3,Hyderabad,1
+ENQ-1194,Digital Marketing,Website,6.34,1,Vijayawada,0
+ENQ-1195,Full Stack Development,Walk-in,0.37,3,Other,1
+ENQ-1196,Python,Google Ads,34.78,5,Other,0
+ENQ-1197,Java,Walk-in,0.52,3,Bengaluru,1
+ENQ-1198,Data Science,Instagram,43.07,4,Bengaluru,0
+ENQ-1199,Java,Instagram,14.1,6,Pune,0
+ENQ-1200,Data Science,Facebook,0.82,1,Chennai,0
+ENQ-1201,AI/ML,Website,29.39,2,Hyderabad,1
+ENQ-1202,AI/ML,Facebook,2.99,1,Hyderabad,1
+ENQ-1203,Full Stack Development,Facebook,26.32,4,Hyderabad,0
+ENQ-1204,Data Science,Walk-in,0.98,3,Bengaluru,1
+ENQ-1205,Python,Facebook,16.68,1,Hyderabad,0
+ENQ-1206,Python,Referral,1.28,2,Hyderabad,1
+ENQ-1207,Data Science,Instagram,10.56,0,Hyderabad,0
+ENQ-1208,AI/ML,Instagram,4.2,0,Other,0
+ENQ-1209,Java,Instagram,28.73,3,Hyderabad,0
+ENQ-1210,AI/ML,Instagram,8.68,3,Hyderabad,1
+ENQ-1211,Data Science,Google Ads,14.63,4,Bengaluru,1
+ENQ-1212,Full Stack Development,Website,0.31,4,Hyderabad,1
+ENQ-1213,AI/ML,Website,2.27,3,Other,1
+ENQ-1214,AI/ML,Walk-in,0.38,2,Other,1
+ENQ-1215,Java,Instagram,6.92,1,Bengaluru,1
+ENQ-1216,AI/ML,Website,6.13,1,Bengaluru,0
+ENQ-1217,Java,Google Ads,3.73,2,Bengaluru,0
+ENQ-1218,AI/ML,Instagram,5.76,1,Hyderabad,0
+ENQ-1219,Data Science,Google Ads,18.92,6,Bengaluru,0
+ENQ-1220,Python,Google Ads,0.5,2,Hyderabad,0
+ENQ-1221,Python,Google Ads,10.16,1,Hyderabad,1
+ENQ-1222,Java,Website,1.79,2,Chennai,1
+ENQ-1223,Full Stack Development,Website,1.03,4,Hyderabad,1
+ENQ-1224,Data Science,Website,3.39,4,Hyderabad,1
+ENQ-1225,Python,Instagram,19.86,3,Chennai,0
+ENQ-1226,Full Stack Development,Website,6.6,1,Bengaluru,0
+ENQ-1227,AI/ML,Website,2.16,5,Hyderabad,1
+ENQ-1228,AI/ML,Instagram,13.73,0,Hyderabad,0
+ENQ-1229,Digital Marketing,Walk-in,0.87,7,Hyderabad,1
+ENQ-1230,Python,Referral,2.26,3,Hyderabad,1
+ENQ-1231,Java,Referral,1.27,4,Pune,1
+ENQ-1232,Data Science,Instagram,2.81,0,Other,0
+ENQ-1233,Python,Referral,5.45,2,Bengaluru,1
+ENQ-1234,Data Science,Instagram,5.24,0,Bengaluru,0
+ENQ-1235,Java,Instagram,1.82,2,Vijayawada,1
+ENQ-1236,Python,Instagram,0.93,4,Chennai,1
+ENQ-1237,Java,Facebook,13.11,2,Hyderabad,1
+ENQ-1238,AI/ML,Google Ads,3.08,1,Hyderabad,1
+ENQ-1239,Python,Google Ads,7.74,1,Bengaluru,1
+ENQ-1240,Python,Google Ads,20.12,2,Chennai,0
+ENQ-1241,Full Stack Development,Facebook,1.38,1,Hyderabad,1
+ENQ-1242,Java,Walk-in,1.16,6,Bengaluru,0
+ENQ-1243,AI/ML,Facebook,4.58,0,Bengaluru,0
+ENQ-1244,Python,Google Ads,8.16,4,Bengaluru,1
+ENQ-1245,Java,Instagram,20.11,5,Bengaluru,0
+ENQ-1246,Java,Walk-in,1.14,4,Vijayawada,0
+ENQ-1247,Data Science,Google Ads,9.96,1,Chennai,1
+ENQ-1248,Java,Website,6.55,1,Hyderabad,1
+ENQ-1249,Full Stack Development,Facebook,4.5,1,Hyderabad,0
+ENQ-1250,Digital Marketing,Referral,2.16,4,Pune,1
+ENQ-1251,Python,Facebook,8.49,4,Bengaluru,1
+ENQ-1252,Python,Walk-in,1.38,3,Hyderabad,1
+ENQ-1253,Python,Google Ads,10.09,3,Hyderabad,0
+ENQ-1254,Data Science,Referral,4.19,3,Pune,1
+ENQ-1255,Python,Instagram,1.95,2,Pune,0
+ENQ-1256,Full Stack Development,Website,6.3,1,Pune,1
+ENQ-1257,Data Science,Instagram,18.64,2,Chennai,0
+ENQ-1258,Full Stack Development,Google Ads,6.66,3,Bengaluru,0
+ENQ-1259,AI/ML,Walk-in,1.26,2,Bengaluru,1
+ENQ-1260,Digital Marketing,Instagram,4.85,5,Hyderabad,0
+ENQ-1261,Python,Instagram,6.71,3,Vijayawada,1
+ENQ-1262,AI/ML,Website,0.83,3,Chennai,1
+ENQ-1263,Java,Instagram,3.75,4,Hyderabad,0
+ENQ-1264,Digital Marketing,Referral,0.64,3,Other,0
+ENQ-1265,AI/ML,Google Ads,10.36,1,Bengaluru,0
+ENQ-1266,Full Stack Development,Google Ads,6.52,2,Hyderabad,0
+ENQ-1267,Python,Instagram,0.97,6,Bengaluru,0
+ENQ-1268,Digital Marketing,Website,3.43,2,Pune,0
+ENQ-1269,AI/ML,Facebook,5.16,0,Other,0
+ENQ-1270,AI/ML,Instagram,9.41,1,Chennai,1
+ENQ-1271,Digital Marketing,Facebook,3.63,0,Other,0
+ENQ-1272,AI/ML,Walk-in,0.73,5,Pune,1
+ENQ-1273,AI/ML,Walk-in,0.2,4,Pune,1
+ENQ-1274,Data Science,Website,1.48,2,Pune,1
+ENQ-1275,Python,Website,2.5,4,Bengaluru,1
+ENQ-1276,Java,Website,2.83,0,Pune,0
+ENQ-1277,Python,Referral,2.05,1,Chennai,1
+ENQ-1278,Python,Referral,1.65,2,Vijayawada,0
+ENQ-1279,Full Stack Development,Google Ads,3.78,4,Hyderabad,1
+ENQ-1280,Data Science,Instagram,72.0,3,Vijayawada,0
+ENQ-1281,Java,Website,1.18,8,Other,0
+ENQ-1282,AI/ML,Instagram,3.05,2,Bengaluru,0
+ENQ-1283,AI/ML,Google Ads,72.0,2,Other,0
+ENQ-1284,Data Science,Instagram,8.52,1,Bengaluru,0
+ENQ-1285,Digital Marketing,Instagram,1.29,5,Hyderabad,0
+ENQ-1286,Digital Marketing,Walk-in,0.56,4,Hyderabad,1
+ENQ-1287,AI/ML,Walk-in,0.17,2,Pune,1
+ENQ-1288,Java,Referral,5.83,0,Chennai,1
+ENQ-1289,AI/ML,Instagram,4.39,4,Bengaluru,0
+ENQ-1290,AI/ML,Referral,1.62,3,Chennai,1
+ENQ-1291,AI/ML,Google Ads,29.65,4,Bengaluru,1
+ENQ-1292,Data Science,Website,4.21,5,Bengaluru,1
+ENQ-1293,AI/ML,Walk-in,1.46,2,Pune,1
+ENQ-1294,Java,Referral,3.72,2,Vijayawada,1
+ENQ-1295,Java,Referral,1.61,0,Pune,1
+ENQ-1296,AI/ML,Facebook,10.4,3,Chennai,0
+ENQ-1297,Python,Website,7.76,1,Other,0
+ENQ-1298,Python,Referral,2.8,2,Hyderabad,1
+ENQ-1299,Data Science,Referral,13.62,0,Bengaluru,0
+ENQ-1300,AI/ML,Instagram,13.37,5,Hyderabad,0
+ENQ-1301,Java,Facebook,6.84,2,Chennai,0
+ENQ-1302,AI/ML,Google Ads,7.13,3,Chennai,0
+ENQ-1303,Data Science,Google Ads,6.32,2,Vijayawada,1
+ENQ-1304,Java,Facebook,1.47,1,Bengaluru,0
+ENQ-1305,Full Stack Development,Website,2.26,3,Hyderabad,1
+ENQ-1306,Digital Marketing,Instagram,6.91,3,Vijayawada,0
+ENQ-1307,Data Science,Instagram,3.54,2,Other,1
+ENQ-1308,Data Science,Instagram,7.8,3,Bengaluru,0
+ENQ-1309,Python,Walk-in,1.33,5,Hyderabad,1
+ENQ-1310,Digital Marketing,Instagram,12.33,1,Bengaluru,0
+ENQ-1311,AI/ML,Facebook,10.98,4,Bengaluru,1
+ENQ-1312,Digital Marketing,Facebook,6.52,1,Hyderabad,1
+ENQ-1313,AI/ML,Walk-in,0.58,4,Bengaluru,1
+ENQ-1314,Python,Walk-in,0.77,3,Vijayawada,1
+ENQ-1315,Python,Google Ads,4.72,0,Bengaluru,1
+ENQ-1316,Data Science,Instagram,5.03,2,Bengaluru,0
+ENQ-1317,AI/ML,Website,1.78,3,Hyderabad,1
+ENQ-1318,Python,Instagram,3.28,4,Other,1
+ENQ-1319,Data Science,Instagram,27.7,2,Bengaluru,0
+ENQ-1320,Full Stack Development,Google Ads,23.46,4,Bengaluru,1
+ENQ-1321,AI/ML,Instagram,8.73,0,Hyderabad,0
+ENQ-1322,AI/ML,Referral,2.22,2,Vijayawada,1
+ENQ-1323,Python,Website,4.43,4,Pune,1
+ENQ-1324,Full Stack Development,Website,2.64,2,Hyderabad,1
+ENQ-1325,Java,Walk-in,0.49,3,Hyderabad,1
+ENQ-1326,Full Stack Development,Website,3.39,2,Hyderabad,1
+ENQ-1327,AI/ML,Referral,1.62,4,Chennai,1
+ENQ-1328,AI/ML,Website,3.13,4,Other,1
+ENQ-1329,Java,Referral,2.99,3,Bengaluru,0
+ENQ-1330,Python,Google Ads,10.31,1,Bengaluru,1
+ENQ-1331,Full Stack Development,Facebook,2.86,2,Pune,0
+ENQ-1332,AI/ML,Google Ads,11.54,2,Vijayawada,0
+ENQ-1333,AI/ML,Instagram,2.11,5,Hyderabad,0
+ENQ-1334,Digital Marketing,Google Ads,3.0,4,Hyderabad,0
+ENQ-1335,Digital Marketing,Google Ads,3.14,5,Bengaluru,1
+ENQ-1336,Full Stack Development,Google Ads,1.78,4,Pune,0
+ENQ-1337,Python,Referral,6.46,3,Vijayawada,1
+ENQ-1338,Data Science,Facebook,1.98,1,Vijayawada,1
+ENQ-1339,Full Stack Development,Google Ads,2.63,2,Pune,0
+ENQ-1340,AI/ML,Referral,8.11,4,Bengaluru,1
+ENQ-1341,Python,Google Ads,3.01,5,Bengaluru,0
+ENQ-1342,Full Stack Development,Website,2.06,2,Hyderabad,0
+ENQ-1343,AI/ML,Instagram,1.89,3,Pune,1
+ENQ-1344,AI/ML,Instagram,13.13,1,Chennai,0
+ENQ-1345,Digital Marketing,Referral,5.5,4,Bengaluru,1
+ENQ-1346,Data Science,Website,4.96,2,Hyderabad,0
+ENQ-1347,AI/ML,Website,4.1,2,Vijayawada,1
+ENQ-1348,AI/ML,Walk-in,0.63,2,Vijayawada,1
+ENQ-1349,AI/ML,Website,1.49,2,Vijayawada,1
+ENQ-1350,Python,Google Ads,2.33,2,Hyderabad,1
+ENQ-1351,Full Stack Development,Instagram,21.21,3,Other,0
+ENQ-1352,Full Stack Development,Instagram,12.22,4,Pune,0
+ENQ-1353,Java,Instagram,2.64,1,Vijayawada,0
+ENQ-1354,Java,Google Ads,5.71,3,Vijayawada,1
+ENQ-1355,Full Stack Development,Referral,1.85,3,Other,1
+ENQ-1356,Python,Google Ads,1.67,1,Other,1
+ENQ-1357,AI/ML,Walk-in,0.47,2,Chennai,1
+ENQ-1358,AI/ML,Referral,1.66,4,Bengaluru,1
+ENQ-1359,Data Science,Website,1.0,0,Bengaluru,1
+ENQ-1360,Python,Website,0.6,2,Pune,1
+ENQ-1361,Data Science,Google Ads,1.06,4,Vijayawada,1
+ENQ-1362,AI/ML,Google Ads,3.71,4,Hyderabad,1
+ENQ-1363,Data Science,Walk-in,0.65,6,Hyderabad,1
+ENQ-1364,Python,Walk-in,0.55,5,Other,1
+ENQ-1365,AI/ML,Google Ads,10.84,2,Other,0
+ENQ-1366,AI/ML,Google Ads,5.11,1,Other,0
+ENQ-1367,Java,Website,4.25,3,Bengaluru,0
+ENQ-1368,Python,Walk-in,0.82,2,Pune,1
+ENQ-1369,Python,Instagram,2.4,3,Pune,0
+ENQ-1370,Java,Referral,2.74,1,Bengaluru,1
+ENQ-1371,Python,Facebook,1.45,1,Hyderabad,0
+ENQ-1372,Digital Marketing,Instagram,9.64,2,Other,0
+ENQ-1373,AI/ML,Website,1.01,6,Hyderabad,0
+ENQ-1374,Full Stack Development,Instagram,14.36,4,Chennai,0
+ENQ-1375,Digital Marketing,Referral,1.78,4,Vijayawada,1
+ENQ-1376,Python,Referral,6.75,3,Vijayawada,1
+ENQ-1377,Data Science,Instagram,1.68,4,Hyderabad,1
+ENQ-1378,Full Stack Development,Facebook,2.69,2,Vijayawada,1
+ENQ-1379,Data Science,Referral,3.53,3,Hyderabad,0
+ENQ-1380,AI/ML,Facebook,18.71,2,Pune,0
+ENQ-1381,AI/ML,Google Ads,31.5,4,Hyderabad,0
+ENQ-1382,Python,Facebook,5.72,1,Vijayawada,0
+ENQ-1383,AI/ML,Facebook,37.7,2,Pune,0
+ENQ-1384,Digital Marketing,Walk-in,0.24,4,Hyderabad,0
+ENQ-1385,Digital Marketing,Instagram,17.35,1,Hyderabad,0
+ENQ-1386,Python,Website,1.0,1,Pune,1
+ENQ-1387,Data Science,Walk-in,0.5,3,Hyderabad,1
+ENQ-1388,Java,Facebook,0.47,5,Hyderabad,1
+ENQ-1389,Digital Marketing,Referral,0.85,5,Bengaluru,1
+ENQ-1390,Python,Google Ads,8.94,1,Other,0
+ENQ-1391,Digital Marketing,Instagram,1.38,1,Chennai,1
+ENQ-1392,Full Stack Development,Website,3.69,3,Bengaluru,1
+ENQ-1393,Python,Facebook,14.18,4,Other,0
+ENQ-1394,Python,Instagram,3.23,2,Bengaluru,1
+ENQ-1395,Full Stack Development,Website,0.98,7,Bengaluru,0
+ENQ-1396,Python,Facebook,3.33,1,Bengaluru,0
+ENQ-1397,AI/ML,Instagram,1.99,3,Bengaluru,0
+ENQ-1398,Digital Marketing,Instagram,4.92,2,Bengaluru,1
+ENQ-1399,AI/ML,Website,2.71,0,Vijayawada,0
+ENQ-1400,AI/ML,Walk-in,0.71,4,Hyderabad,1
+ENQ-1401,AI/ML,Instagram,31.76,2,Vijayawada,1
+ENQ-1402,Python,Website,1.24,1,Hyderabad,0
+ENQ-1403,Digital Marketing,Referral,9.22,1,Bengaluru,0
+ENQ-1404,Java,Facebook,1.83,3,Hyderabad,0
+ENQ-1405,Python,Facebook,5.91,5,Chennai,0
+ENQ-1406,Java,Website,7.57,2,Vijayawada,0
+ENQ-1407,Digital Marketing,Referral,7.21,1,Bengaluru,0
+ENQ-1408,Python,Google Ads,3.52,3,Hyderabad,1
+ENQ-1409,Full Stack Development,Referral,4.17,3,Hyderabad,1
+ENQ-1410,Data Science,Instagram,8.52,0,Pune,0
+ENQ-1411,Full Stack Development,Walk-in,1.0,5,Bengaluru,1
+ENQ-1412,Digital Marketing,Instagram,10.45,2,Pune,0
+ENQ-1413,Full Stack Development,Referral,14.43,2,Bengaluru,1
+ENQ-1414,Digital Marketing,Instagram,8.98,2,Hyderabad,0
+ENQ-1415,Python,Google Ads,9.92,0,Vijayawada,1
+ENQ-1416,Full Stack Development,Google Ads,11.09,3,Bengaluru,1
+ENQ-1417,AI/ML,Walk-in,1.44,3,Hyderabad,1
+ENQ-1418,AI/ML,Website,3.81,1,Other,0
+ENQ-1419,Full Stack Development,Instagram,1.88,4,Hyderabad,1
+ENQ-1420,Digital Marketing,Website,1.4,4,Bengaluru,1
+ENQ-1421,Data Science,Facebook,52.99,2,Bengaluru,0
+ENQ-1422,AI/ML,Google Ads,4.2,3,Chennai,1
+ENQ-1423,AI/ML,Walk-in,0.77,2,Pune,1
+ENQ-1424,AI/ML,Referral,7.35,3,Hyderabad,1
+ENQ-1425,AI/ML,Instagram,2.02,4,Other,0
+ENQ-1426,AI/ML,Referral,1.61,3,Vijayawada,1
+ENQ-1427,Python,Instagram,20.32,3,Other,0
+ENQ-1428,Python,Facebook,5.73,3,Pune,0
+ENQ-1429,Full Stack Development,Facebook,1.06,3,Other,0
+ENQ-1430,AI/ML,Website,4.12,2,Chennai,1
+ENQ-1431,Digital Marketing,Walk-in,1.19,1,Bengaluru,0
+ENQ-1432,Data Science,Walk-in,0.94,0,Bengaluru,1
+ENQ-1433,Python,Facebook,2.9,3,Vijayawada,1
+ENQ-1434,Python,Google Ads,16.51,3,Bengaluru,0
+ENQ-1435,Java,Instagram,35.32,2,Vijayawada,1
+ENQ-1436,Digital Marketing,Walk-in,0.75,5,Hyderabad,1
+ENQ-1437,Java,Google Ads,4.47,2,Pune,0
+ENQ-1438,AI/ML,Google Ads,8.23,2,Hyderabad,1
+ENQ-1439,Digital Marketing,Instagram,2.23,1,Other,1
+ENQ-1440,Digital Marketing,Walk-in,0.48,4,Hyderabad,1
+ENQ-1441,Java,Google Ads,4.32,3,Hyderabad,0
+ENQ-1442,Python,Instagram,4.23,5,Pune,0
+ENQ-1443,Python,Instagram,5.76,1,Pune,0
+ENQ-1444,Python,Google Ads,5.9,1,Vijayawada,0
+ENQ-1445,Python,Facebook,6.5,3,Other,1
+ENQ-1446,AI/ML,Google Ads,2.92,0,Bengaluru,1
+ENQ-1447,Digital Marketing,Website,1.45,3,Pune,1
+ENQ-1448,AI/ML,Website,2.2,2,Bengaluru,1
+ENQ-1449,Data Science,Google Ads,5.22,5,Chennai,1
+ENQ-1450,Java,Website,1.62,3,Bengaluru,0
+ENQ-1451,Full Stack Development,Website,3.35,2,Hyderabad,0
+ENQ-1452,Data Science,Walk-in,1.43,5,Chennai,0
+ENQ-1453,Full Stack Development,Instagram,2.54,4,Vijayawada,1
+ENQ-1454,Digital Marketing,Instagram,4.08,3,Hyderabad,1
+ENQ-1455,Java,Facebook,2.23,3,Other,1
+ENQ-1456,Python,Website,11.56,2,Chennai,0
+ENQ-1457,Java,Facebook,5.58,2,Hyderabad,1
+ENQ-1458,AI/ML,Facebook,6.59,1,Vijayawada,0
+ENQ-1459,Digital Marketing,Instagram,3.3,3,Hyderabad,0
+ENQ-1460,AI/ML,Website,2.42,1,Hyderabad,0
+ENQ-1461,Full Stack Development,Referral,0.78,2,Vijayawada,1
+ENQ-1462,AI/ML,Website,2.09,1,Hyderabad,0
+ENQ-1463,Python,Instagram,2.05,1,Hyderabad,0
+ENQ-1464,Java,Google Ads,4.09,1,Vijayawada,1
+ENQ-1465,Data Science,Website,0.22,3,Hyderabad,1
+ENQ-1466,Data Science,Website,0.84,3,Pune,1
+ENQ-1467,AI/ML,Walk-in,1.29,6,Pune,1
+ENQ-1468,Java,Google Ads,13.09,2,Hyderabad,1
+ENQ-1469,Data Science,Google Ads,21.87,2,Chennai,0
+ENQ-1470,Python,Facebook,23.5,0,Hyderabad,0
+ENQ-1471,Digital Marketing,Referral,4.66,3,Vijayawada,1
+ENQ-1472,Python,Referral,1.6,5,Hyderabad,1
+ENQ-1473,Python,Walk-in,1.08,2,Other,1
+ENQ-1474,AI/ML,Referral,7.31,2,Hyderabad,1
+ENQ-1475,AI/ML,Walk-in,0.82,2,Vijayawada,1
+ENQ-1476,AI/ML,Referral,26.29,6,Hyderabad,0
+ENQ-1477,AI/ML,Website,1.74,3,Hyderabad,1
+ENQ-1478,Digital Marketing,Facebook,43.45,2,Bengaluru,1
+ENQ-1479,AI/ML,Facebook,4.64,4,Chennai,1
+ENQ-1480,AI/ML,Walk-in,0.18,4,Other,1
+ENQ-1481,AI/ML,Referral,12.33,2,Hyderabad,1
+ENQ-1482,Python,Website,0.93,1,Hyderabad,1
+ENQ-1483,Data Science,Website,1.55,2,Bengaluru,1
+ENQ-1484,Java,Walk-in,0.37,5,Bengaluru,1
+ENQ-1485,Data Science,Website,0.76,3,Other,0
+ENQ-1486,Python,Website,4.64,1,Other,0
+ENQ-1487,Digital Marketing,Website,2.04,0,Other,1
+ENQ-1488,AI/ML,Website,2.59,1,Hyderabad,1
+ENQ-1489,Full Stack Development,Instagram,9.82,4,Bengaluru,0
+ENQ-1490,AI/ML,Referral,0.42,5,Vijayawada,1
+ENQ-1491,Python,Walk-in,0.22,4,Bengaluru,1
+ENQ-1492,Full Stack Development,Instagram,3.79,4,Vijayawada,1
+ENQ-1493,Data Science,Website,4.08,2,Hyderabad,1
+ENQ-1494,Full Stack Development,Walk-in,0.57,4,Bengaluru,1
+ENQ-1495,AI/ML,Instagram,23.09,2,Pune,0
+ENQ-1496,Data Science,Website,2.23,0,Hyderabad,1
+ENQ-1497,Full Stack Development,Website,0.33,3,Other,0
+ENQ-1498,Data Science,Website,2.6,3,Bengaluru,0
+ENQ-1499,Java,Google Ads,6.76,4,Hyderabad,0
+ENQ-1500,Data Science,Website,0.92,2,Hyderabad,1
+ENQ-1501,Data Science,Referral,2.83,0,Hyderabad,0
+ENQ-1502,Digital Marketing,Walk-in,1.01,3,Chennai,1
+ENQ-1503,AI/ML,Instagram,1.34,2,Hyderabad,1
+ENQ-1504,AI/ML,Walk-in,0.87,3,Chennai,1
+ENQ-1505,Full Stack Development,Website,1.44,3,Pune,0
+ENQ-1506,AI/ML,Walk-in,0.84,2,Bengaluru,1
+ENQ-1507,Data Science,Referral,1.58,2,Hyderabad,1
+ENQ-1508,AI/ML,Website,7.95,3,Bengaluru,1
+ENQ-1509,Java,Website,2.37,2,Pune,1
+ENQ-1510,Data Science,Google Ads,5.95,1,Chennai,0
+ENQ-1511,Python,Facebook,3.45,0,Hyderabad,0
+ENQ-1512,Python,Website,3.82,3,Chennai,0
+ENQ-1513,Data Science,Facebook,22.57,2,Bengaluru,0
+ENQ-1514,Data Science,Facebook,10.81,2,Bengaluru,1
+ENQ-1515,Full Stack Development,Facebook,11.26,2,Hyderabad,1
+ENQ-1516,Java,Website,4.38,2,Other,1
+ENQ-1517,Python,Walk-in,0.55,4,Hyderabad,1
+ENQ-1518,Digital Marketing,Instagram,2.18,4,Hyderabad,0
+ENQ-1519,Python,Walk-in,1.35,3,Hyderabad,0
+ENQ-1520,Python,Website,1.23,5,Chennai,1
+ENQ-1521,Java,Referral,0.89,3,Bengaluru,1
+ENQ-1522,AI/ML,Facebook,0.77,2,Hyderabad,1
+ENQ-1523,Full Stack Development,Instagram,1.33,5,Bengaluru,1
+ENQ-1524,Full Stack Development,Google Ads,4.18,2,Vijayawada,1
+ENQ-1525,Data Science,Referral,2.3,2,Bengaluru,1
+ENQ-1526,Python,Referral,1.16,2,Other,1
+ENQ-1527,Java,Instagram,5.95,2,Bengaluru,0
+ENQ-1528,AI/ML,Instagram,3.47,4,Hyderabad,1
+ENQ-1529,Python,Website,6.93,1,Other,1
+ENQ-1530,Java,Referral,2.11,2,Pune,0
+ENQ-1531,Java,Instagram,11.37,0,Bengaluru,0
+ENQ-1532,Python,Instagram,6.78,2,Pune,0
+ENQ-1533,AI/ML,Referral,0.65,2,Chennai,0
+ENQ-1534,Data Science,Instagram,4.98,1,Bengaluru,1
+ENQ-1535,Python,Website,0.76,2,Pune,1
+ENQ-1536,AI/ML,Website,2.22,3,Pune,1
+ENQ-1537,Full Stack Development,Google Ads,2.5,3,Bengaluru,0
+ENQ-1538,Data Science,Walk-in,0.13,5,Chennai,1
+ENQ-1539,Full Stack Development,Instagram,1.34,1,Bengaluru,1
+ENQ-1540,AI/ML,Google Ads,5.56,6,Hyderabad,0
+ENQ-1541,Full Stack Development,Facebook,9.98,4,Other,0
+ENQ-1542,Java,Walk-in,1.21,0,Chennai,0
+ENQ-1543,AI/ML,Facebook,2.45,2,Chennai,0
+ENQ-1544,Python,Google Ads,5.58,7,Chennai,0
+ENQ-1545,AI/ML,Google Ads,6.64,2,Chennai,1
+ENQ-1546,AI/ML,Referral,10.69,3,Bengaluru,1
+ENQ-1547,Java,Referral,0.6,2,Other,1
+ENQ-1548,Data Science,Facebook,2.1,2,Chennai,1
+ENQ-1549,Java,Instagram,72.0,0,Vijayawada,0
+ENQ-1550,Java,Website,1.9,1,Bengaluru,1
+ENQ-1551,Python,Facebook,0.75,6,Bengaluru,0
+ENQ-1552,AI/ML,Walk-in,1.24,1,Hyderabad,1
+ENQ-1553,Java,Google Ads,0.3,3,Bengaluru,1
+ENQ-1554,AI/ML,Referral,3.09,2,Hyderabad,0
+ENQ-1555,Java,Google Ads,12.81,1,Vijayawada,1
+ENQ-1556,Full Stack Development,Website,1.03,2,Pune,1
+ENQ-1557,Digital Marketing,Referral,1.57,1,Bengaluru,0
+ENQ-1558,AI/ML,Facebook,14.44,0,Bengaluru,0
+ENQ-1559,Data Science,Walk-in,1.5,1,Vijayawada,0
+ENQ-1560,Full Stack Development,Referral,0.7,3,Hyderabad,1
+ENQ-1561,Digital Marketing,Website,1.98,8,Other,1
+ENQ-1562,Data Science,Referral,1.2,1,Bengaluru,1
+ENQ-1563,Full Stack Development,Facebook,4.02,1,Hyderabad,0
+ENQ-1564,Digital Marketing,Instagram,1.45,1,Hyderabad,0
+ENQ-1565,Full Stack Development,Facebook,6.86,3,Other,1
+ENQ-1566,AI/ML,Website,2.13,2,Hyderabad,1
+ENQ-1567,Python,Facebook,9.74,1,Vijayawada,0
+ENQ-1568,Python,Referral,2.98,1,Hyderabad,1
+ENQ-1569,AI/ML,Website,2.99,4,Hyderabad,1
+ENQ-1570,AI/ML,Google Ads,1.2,4,Pune,1
+ENQ-1571,AI/ML,Website,3.93,1,Hyderabad,1
+ENQ-1572,AI/ML,Instagram,3.87,2,Hyderabad,1
+ENQ-1573,AI/ML,Google Ads,4.6,6,Chennai,1
+ENQ-1574,Full Stack Development,Referral,6.66,0,Pune,0
+ENQ-1575,Python,Google Ads,2.57,2,Bengaluru,0
+ENQ-1576,Java,Google Ads,22.62,2,Hyderabad,0
+ENQ-1577,Full Stack Development,Website,9.7,3,Other,0
+ENQ-1578,Full Stack Development,Google Ads,12.07,1,Vijayawada,0
+ENQ-1579,Digital Marketing,Website,0.97,1,Pune,1
+ENQ-1580,Full Stack Development,Instagram,0.55,3,Pune,0
+ENQ-1581,Full Stack Development,Website,6.85,2,Vijayawada,0
+ENQ-1582,Java,Website,2.73,3,Bengaluru,1
+ENQ-1583,AI/ML,Referral,1.21,5,Bengaluru,1
+ENQ-1584,Java,Website,7.5,3,Vijayawada,0
+ENQ-1585,Data Science,Facebook,2.22,3,Vijayawada,1
+ENQ-1586,Digital Marketing,Website,1.64,5,Other,0
+ENQ-1587,Java,Google Ads,9.5,2,Chennai,1
+ENQ-1588,AI/ML,Referral,0.85,2,Bengaluru,1
+ENQ-1589,Java,Website,2.22,3,Chennai,0
+ENQ-1590,Python,Google Ads,17.18,3,Chennai,0
+ENQ-1591,Python,Website,3.01,3,Bengaluru,0
+ENQ-1592,Python,Google Ads,20.28,2,Pune,0
+ENQ-1593,Digital Marketing,Website,7.22,3,Chennai,0
+ENQ-1594,AI/ML,Instagram,5.52,2,Hyderabad,0
+ENQ-1595,Full Stack Development,Instagram,0.47,2,Chennai,0
+ENQ-1596,Data Science,Facebook,1.71,2,Vijayawada,0
+ENQ-1597,Python,Facebook,12.2,3,Other,0
+ENQ-1598,Python,Facebook,1.07,1,Bengaluru,1
+ENQ-1599,Full Stack Development,Facebook,3.88,5,Chennai,0
+ENQ-1600,Java,Referral,3.39,1,Bengaluru,0
+ENQ-1601,Digital Marketing,Google Ads,25.61,1,Chennai,0
+ENQ-1602,Python,Instagram,2.99,2,Hyderabad,0
+ENQ-1603,Data Science,Referral,1.33,4,Other,1
+ENQ-1604,Full Stack Development,Google Ads,5.18,3,Other,1
+ENQ-1605,Java,Facebook,7.91,2,Chennai,0
+ENQ-1606,Java,Instagram,4.66,4,Chennai,1
+ENQ-1607,Digital Marketing,Instagram,16.47,1,Hyderabad,0
+ENQ-1608,Java,Google Ads,2.37,2,Chennai,1
+ENQ-1609,AI/ML,Instagram,6.21,3,Bengaluru,0
+ENQ-1610,AI/ML,Google Ads,8.74,2,Vijayawada,0
+ENQ-1611,Java,Walk-in,0.16,1,Hyderabad,1
+ENQ-1612,Full Stack Development,Google Ads,13.22,4,Vijayawada,1
+ENQ-1613,Full Stack Development,Walk-in,1.17,1,Bengaluru,1
+ENQ-1614,AI/ML,Facebook,12.53,1,Vijayawada,0
+ENQ-1615,Full Stack Development,Walk-in,1.19,1,Chennai,1
+ENQ-1616,Java,Website,3.52,2,Hyderabad,1
+ENQ-1617,Python,Google Ads,2.82,3,Bengaluru,1
+ENQ-1618,AI/ML,Instagram,2.82,4,Pune,1
+ENQ-1619,Digital Marketing,Google Ads,19.8,2,Chennai,1
+ENQ-1620,Python,Facebook,10.67,1,Hyderabad,0
+ENQ-1621,Java,Walk-in,1.41,3,Bengaluru,0
+ENQ-1622,AI/ML,Google Ads,6.62,2,Bengaluru,1
+ENQ-1623,Full Stack Development,Referral,0.26,3,Vijayawada,1
+ENQ-1624,Python,Website,1.43,4,Chennai,1
+ENQ-1625,AI/ML,Website,6.13,0,Hyderabad,1
+ENQ-1626,Data Science,Walk-in,0.99,5,Chennai,1
+ENQ-1627,AI/ML,Facebook,6.2,1,Vijayawada,0
+ENQ-1628,Python,Website,0.2,3,Pune,1
+ENQ-1629,Python,Walk-in,0.34,7,Hyderabad,1
+ENQ-1630,AI/ML,Instagram,7.81,2,Bengaluru,0
+ENQ-1631,AI/ML,Instagram,8.92,5,Bengaluru,1
+ENQ-1632,Full Stack Development,Facebook,15.04,1,Hyderabad,1
+ENQ-1633,Data Science,Walk-in,0.84,3,Bengaluru,1
+ENQ-1634,Data Science,Referral,2.1,4,Hyderabad,1
+ENQ-1635,Digital Marketing,Walk-in,1.45,2,Hyderabad,1
+ENQ-1636,AI/ML,Instagram,4.42,2,Vijayawada,1
+ENQ-1637,AI/ML,Website,0.74,1,Bengaluru,1
+ENQ-1638,Digital Marketing,Instagram,0.79,5,Vijayawada,0
+ENQ-1639,Java,Website,0.88,3,Hyderabad,1
+ENQ-1640,Data Science,Referral,10.31,0,Chennai,1
+ENQ-1641,Data Science,Google Ads,4.12,1,Bengaluru,1
+ENQ-1642,Python,Instagram,6.9,5,Pune,0
+ENQ-1643,AI/ML,Website,1.51,4,Pune,1
+ENQ-1644,Java,Instagram,0.84,3,Bengaluru,1
+ENQ-1645,Python,Instagram,14.63,2,Chennai,0
+ENQ-1646,AI/ML,Website,0.31,3,Hyderabad,0
+ENQ-1647,Java,Google Ads,3.06,2,Chennai,1
+ENQ-1648,Full Stack Development,Google Ads,5.17,1,Hyderabad,0
+ENQ-1649,Digital Marketing,Google Ads,6.97,3,Bengaluru,0
+ENQ-1650,Full Stack Development,Website,1.23,4,Hyderabad,1
+ENQ-1651,Java,Google Ads,0.79,3,Other,1
+ENQ-1652,Java,Instagram,2.36,3,Bengaluru,0
+ENQ-1653,Java,Google Ads,2.49,5,Chennai,0
+ENQ-1654,Python,Instagram,2.43,6,Bengaluru,0
+ENQ-1655,Digital Marketing,Google Ads,15.16,3,Bengaluru,0
+ENQ-1656,AI/ML,Instagram,1.53,2,Hyderabad,1
+ENQ-1657,Java,Instagram,7.51,1,Other,1
+ENQ-1658,Full Stack Development,Referral,2.86,0,Pune,0
+ENQ-1659,AI/ML,Facebook,15.01,2,Hyderabad,1
+ENQ-1660,Python,Instagram,4.76,2,Vijayawada,0
+ENQ-1661,Python,Instagram,12.56,1,Bengaluru,1
+ENQ-1662,Data Science,Facebook,4.57,1,Hyderabad,0
+ENQ-1663,Full Stack Development,Facebook,8.64,1,Chennai,0
+ENQ-1664,Java,Website,0.59,2,Hyderabad,1
+ENQ-1665,Digital Marketing,Google Ads,0.34,2,Hyderabad,1
+ENQ-1666,Full Stack Development,Referral,3.52,0,Vijayawada,1
+ENQ-1667,Full Stack Development,Instagram,8.61,2,Hyderabad,0
+ENQ-1668,Java,Instagram,9.02,1,Other,0
+ENQ-1669,Python,Google Ads,3.15,1,Vijayawada,1
+ENQ-1670,Full Stack Development,Walk-in,0.43,2,Pune,1
+ENQ-1671,Java,Google Ads,3.38,3,Chennai,1
+ENQ-1672,Data Science,Walk-in,0.16,3,Pune,1
+ENQ-1673,Data Science,Google Ads,10.22,2,Bengaluru,0
+ENQ-1674,Python,Google Ads,33.27,2,Chennai,0
+ENQ-1675,Full Stack Development,Website,1.82,5,Chennai,0
+ENQ-1676,Digital Marketing,Facebook,2.76,4,Other,1
+ENQ-1677,Data Science,Google Ads,1.14,5,Hyderabad,0
+ENQ-1678,AI/ML,Walk-in,1.31,4,Chennai,1
+ENQ-1679,Full Stack Development,Google Ads,8.52,3,Pune,1
+ENQ-1680,AI/ML,Instagram,8.81,4,Bengaluru,1
+ENQ-1681,Data Science,Website,47.51,4,Pune,0
+ENQ-1682,Full Stack Development,Instagram,7.7,3,Bengaluru,0
+ENQ-1683,Data Science,Referral,0.71,3,Hyderabad,1
+ENQ-1684,Java,Referral,2.04,2,Chennai,1
+ENQ-1685,Python,Instagram,1.97,5,Bengaluru,1
+ENQ-1686,Java,Instagram,3.61,2,Hyderabad,0
+ENQ-1687,AI/ML,Google Ads,3.59,4,Hyderabad,1
+ENQ-1688,AI/ML,Facebook,2.96,3,Hyderabad,1
+ENQ-1689,Data Science,Walk-in,0.57,3,Pune,1
+ENQ-1690,AI/ML,Google Ads,29.14,3,Other,0
+ENQ-1691,Full Stack Development,Instagram,7.49,1,Chennai,1
+ENQ-1692,Digital Marketing,Walk-in,0.66,1,Hyderabad,1
+ENQ-1693,Java,Instagram,12.13,3,Chennai,0
+ENQ-1694,Data Science,Walk-in,0.72,2,Pune,1
+ENQ-1695,Data Science,Website,3.2,0,Vijayawada,0
+ENQ-1696,AI/ML,Referral,4.71,3,Bengaluru,0
+ENQ-1697,Python,Google Ads,6.3,5,Hyderabad,0
+ENQ-1698,Full Stack Development,Instagram,11.06,5,Other,1
+ENQ-1699,Digital Marketing,Instagram,12.07,1,Pune,0
+ENQ-1700,Data Science,Referral,2.87,3,Hyderabad,1
+ENQ-1701,Digital Marketing,Facebook,4.34,0,Pune,0
+ENQ-1702,Digital Marketing,Google Ads,27.3,1,Hyderabad,1
+ENQ-1703,Java,Walk-in,0.86,6,Hyderabad,1
+ENQ-1704,Data Science,Website,3.57,2,Pune,1
+ENQ-1705,AI/ML,Instagram,8.45,4,Chennai,0
+ENQ-1706,Digital Marketing,Instagram,2.89,3,Bengaluru,0
+ENQ-1707,Python,Google Ads,2.34,2,Other,1
+ENQ-1708,AI/ML,Website,1.76,1,Pune,1
+ENQ-1709,Full Stack Development,Referral,1.54,4,Hyderabad,1
+ENQ-1710,Java,Website,0.62,4,Chennai,1
+ENQ-1711,Full Stack Development,Facebook,2.76,1,Pune,1
+ENQ-1712,AI/ML,Website,3.17,2,Chennai,1
+ENQ-1713,Digital Marketing,Facebook,20.68,5,Other,0
+ENQ-1714,Full Stack Development,Website,4.16,1,Vijayawada,0
+ENQ-1715,Java,Website,0.21,3,Hyderabad,1
+ENQ-1716,Full Stack Development,Website,4.52,2,Hyderabad,1
+ENQ-1717,Java,Website,1.45,4,Pune,0
+ENQ-1718,Data Science,Website,3.78,3,Other,1
+ENQ-1719,Data Science,Facebook,5.39,2,Hyderabad,0
+ENQ-1720,Full Stack Development,Referral,2.05,3,Hyderabad,1
+ENQ-1721,Python,Walk-in,0.99,4,Pune,0
+ENQ-1722,Java,Referral,2.41,1,Hyderabad,1
+ENQ-1723,Data Science,Website,8.82,3,Hyderabad,1
+ENQ-1724,AI/ML,Referral,2.41,2,Other,1
+ENQ-1725,AI/ML,Website,6.9,1,Pune,0
+ENQ-1726,Python,Website,6.01,2,Other,0
+ENQ-1727,Java,Facebook,11.03,4,Vijayawada,0
+ENQ-1728,Full Stack Development,Google Ads,0.84,4,Bengaluru,1
+ENQ-1729,Python,Website,7.11,4,Other,0
+ENQ-1730,AI/ML,Website,1.59,4,Bengaluru,1
+ENQ-1731,Digital Marketing,Facebook,11.61,5,Bengaluru,0
+ENQ-1732,Python,Facebook,1.97,2,Other,1
+ENQ-1733,Data Science,Walk-in,0.38,2,Vijayawada,1
+ENQ-1734,Java,Walk-in,1.32,8,Other,1
+ENQ-1735,Full Stack Development,Instagram,2.0,2,Hyderabad,1
+ENQ-1736,Data Science,Facebook,18.24,3,Other,1
+ENQ-1737,Full Stack Development,Google Ads,6.2,4,Chennai,1
+ENQ-1738,Java,Website,1.65,3,Vijayawada,1
+ENQ-1739,AI/ML,Website,2.36,1,Other,0
+ENQ-1740,Full Stack Development,Referral,0.71,6,Bengaluru,1
+ENQ-1741,Java,Instagram,5.4,4,Vijayawada,0
+ENQ-1742,Java,Instagram,1.76,5,Vijayawada,0
+ENQ-1743,Python,Website,1.69,2,Pune,1
+ENQ-1744,Digital Marketing,Referral,5.92,1,Other,0
+ENQ-1745,Data Science,Instagram,7.15,2,Vijayawada,1
+ENQ-1746,Data Science,Website,0.6,3,Hyderabad,1
+ENQ-1747,Data Science,Google Ads,13.38,0,Hyderabad,0
+ENQ-1748,AI/ML,Facebook,5.43,8,Other,1
+ENQ-1749,AI/ML,Google Ads,3.1,2,Other,0
+ENQ-1750,AI/ML,Instagram,11.99,4,Other,0
+ENQ-1751,Data Science,Instagram,4.59,3,Hyderabad,1
+ENQ-1752,Java,Referral,0.81,5,Bengaluru,1
+ENQ-1753,Full Stack Development,Referral,14.23,4,Pune,0
+ENQ-1754,Full Stack Development,Website,2.42,4,Pune,1
+ENQ-1755,Java,Referral,2.28,5,Hyderabad,1
+ENQ-1756,AI/ML,Google Ads,3.58,0,Chennai,0
+ENQ-1757,Python,Google Ads,18.9,4,Hyderabad,1
+ENQ-1758,Digital Marketing,Google Ads,3.15,0,Chennai,0
+ENQ-1759,Digital Marketing,Facebook,1.08,2,Hyderabad,1
+ENQ-1760,Digital Marketing,Instagram,2.68,1,Hyderabad,0
+ENQ-1761,Java,Facebook,22.05,2,Hyderabad,0
+ENQ-1762,Python,Google Ads,13.11,6,Other,0
+ENQ-1763,Java,Instagram,4.19,3,Vijayawada,1
+ENQ-1764,Python,Google Ads,23.15,2,Other,0
+ENQ-1765,Python,Instagram,12.01,3,Bengaluru,0
+ENQ-1766,Python,Website,1.91,2,Bengaluru,1
+ENQ-1767,Digital Marketing,Referral,2.1,1,Bengaluru,0
+ENQ-1768,Python,Google Ads,7.74,0,Chennai,0
+ENQ-1769,Python,Website,1.12,3,Bengaluru,1
+ENQ-1770,Full Stack Development,Walk-in,0.45,4,Vijayawada,1
+ENQ-1771,Data Science,Facebook,7.57,2,Pune,1
+ENQ-1772,Full Stack Development,Facebook,0.93,2,Pune,1
+ENQ-1773,Data Science,Website,2.05,4,Hyderabad,0
+ENQ-1774,Full Stack Development,Website,1.84,3,Chennai,1
+ENQ-1775,Data Science,Website,6.53,4,Hyderabad,1
+ENQ-1776,AI/ML,Referral,0.43,1,Hyderabad,1
+ENQ-1777,Data Science,Website,1.71,1,Vijayawada,0
+ENQ-1778,AI/ML,Instagram,3.3,2,Chennai,1
+ENQ-1779,Java,Website,6.12,2,Vijayawada,0
+ENQ-1780,AI/ML,Facebook,5.23,5,Hyderabad,0
+ENQ-1781,Python,Instagram,36.09,6,Other,0
+ENQ-1782,Full Stack Development,Website,4.61,4,Other,0
+ENQ-1783,Java,Facebook,3.56,4,Bengaluru,0
+ENQ-1784,Python,Google Ads,7.04,4,Pune,1
+ENQ-1785,Java,Referral,1.76,2,Hyderabad,1
+ENQ-1786,Full Stack Development,Facebook,13.5,6,Vijayawada,0
+ENQ-1787,Java,Facebook,1.35,4,Pune,1
+ENQ-1788,Data Science,Instagram,2.31,3,Pune,1
+ENQ-1789,Full Stack Development,Google Ads,8.83,4,Pune,0
+ENQ-1790,Python,Website,7.88,2,Bengaluru,0
+ENQ-1791,Full Stack Development,Google Ads,0.54,3,Pune,1
+ENQ-1792,Java,Google Ads,23.18,3,Vijayawada,0
+ENQ-1793,Java,Instagram,4.72,2,Hyderabad,0
+ENQ-1794,Data Science,Instagram,0.76,3,Hyderabad,1
+ENQ-1795,Digital Marketing,Walk-in,1.14,5,Pune,1
+ENQ-1796,Java,Walk-in,0.56,4,Chennai,1
+ENQ-1797,AI/ML,Walk-in,1.33,3,Chennai,1
+ENQ-1798,Java,Website,2.31,2,Other,0
+ENQ-1799,AI/ML,Referral,4.49,3,Vijayawada,1
+ENQ-1800,Data Science,Google Ads,3.07,1,Bengaluru,1
+ENQ-1801,Data Science,Instagram,1.71,4,Bengaluru,1
+ENQ-1802,Data Science,Instagram,3.55,4,Chennai,0
+ENQ-1803,Python,Google Ads,5.67,1,Pune,0
+ENQ-1804,Data Science,Instagram,6.97,3,Chennai,0
+ENQ-1805,Data Science,Instagram,2.39,2,Chennai,0
+ENQ-1806,Data Science,Instagram,14.1,1,Vijayawada,0
+ENQ-1807,Python,Website,1.36,4,Vijayawada,1
+ENQ-1808,AI/ML,Walk-in,1.28,0,Pune,1
+ENQ-1809,AI/ML,Facebook,3.1,0,Hyderabad,0
+ENQ-1810,Python,Website,6.83,2,Pune,0
+ENQ-1811,Java,Walk-in,0.47,3,Chennai,1
+ENQ-1812,AI/ML,Instagram,2.64,2,Hyderabad,1
+ENQ-1813,Data Science,Walk-in,0.38,1,Vijayawada,1
+ENQ-1814,Java,Instagram,51.93,2,Vijayawada,0
+ENQ-1815,Full Stack Development,Referral,3.0,3,Chennai,1
+ENQ-1816,AI/ML,Google Ads,20.0,2,Pune,0
+ENQ-1817,Full Stack Development,Referral,6.58,7,Bengaluru,0
+ENQ-1818,AI/ML,Google Ads,2.9,5,Hyderabad,0
+ENQ-1819,AI/ML,Website,2.52,3,Bengaluru,1
+ENQ-1820,Data Science,Website,0.73,4,Bengaluru,1
+ENQ-1821,Digital Marketing,Website,2.02,1,Vijayawada,0
+ENQ-1822,AI/ML,Walk-in,0.36,3,Pune,1
+ENQ-1823,AI/ML,Referral,1.68,4,Vijayawada,1
+ENQ-1824,Data Science,Instagram,2.49,1,Hyderabad,1
+ENQ-1825,Data Science,Website,1.87,4,Bengaluru,1
+ENQ-1826,Python,Walk-in,0.16,5,Hyderabad,1
+ENQ-1827,AI/ML,Google Ads,4.83,1,Vijayawada,0
+ENQ-1828,AI/ML,Google Ads,0.77,2,Hyderabad,1
+ENQ-1829,Digital Marketing,Facebook,2.5,1,Chennai,0
+ENQ-1830,AI/ML,Walk-in,0.27,5,Pune,1
+ENQ-1831,AI/ML,Referral,3.1,4,Vijayawada,1
+ENQ-1832,Digital Marketing,Walk-in,1.19,1,Bengaluru,1
+ENQ-1833,AI/ML,Referral,3.14,2,Bengaluru,1
+ENQ-1834,Python,Referral,1.16,2,Vijayawada,1
+ENQ-1835,Java,Google Ads,7.09,0,Chennai,0
+ENQ-1836,Python,Referral,1.57,1,Hyderabad,1
+ENQ-1837,Python,Website,0.83,2,Pune,1
+ENQ-1838,AI/ML,Instagram,11.93,3,Chennai,0
+ENQ-1839,Full Stack Development,Website,5.35,2,Bengaluru,1
+ENQ-1840,Data Science,Google Ads,14.83,2,Hyderabad,0
+ENQ-1841,Python,Website,1.38,3,Bengaluru,0
+ENQ-1842,AI/ML,Walk-in,0.41,2,Bengaluru,1
+ENQ-1843,Python,Walk-in,1.09,5,Bengaluru,1
+ENQ-1844,Digital Marketing,Walk-in,1.02,2,Chennai,1
+ENQ-1845,Python,Facebook,3.2,2,Bengaluru,0
+ENQ-1846,Data Science,Referral,1.99,7,Other,1
+ENQ-1847,Java,Website,0.25,2,Other,1
+ENQ-1848,Data Science,Website,1.85,1,Hyderabad,0
+ENQ-1849,AI/ML,Google Ads,6.02,3,Hyderabad,1
+ENQ-1850,Data Science,Google Ads,3.56,3,Pune,0
+ENQ-1851,Java,Referral,13.04,0,Other,0
+ENQ-1852,Digital Marketing,Google Ads,1.62,3,Pune,1
+ENQ-1853,AI/ML,Google Ads,3.03,0,Hyderabad,1
+ENQ-1854,Data Science,Google Ads,2.12,4,Hyderabad,1
+ENQ-1855,Full Stack Development,Walk-in,0.6,3,Hyderabad,1
+ENQ-1856,Digital Marketing,Instagram,16.17,2,Pune,1
+ENQ-1857,Java,Website,10.02,5,Chennai,0
+ENQ-1858,Java,Referral,1.26,4,Chennai,1
+ENQ-1859,Java,Website,1.24,1,Chennai,1
+ENQ-1860,Java,Instagram,1.62,2,Hyderabad,0
+ENQ-1861,Data Science,Referral,8.51,0,Chennai,1
+ENQ-1862,Digital Marketing,Instagram,17.76,4,Hyderabad,0
+ENQ-1863,Digital Marketing,Website,2.22,4,Vijayawada,1
+ENQ-1864,AI/ML,Google Ads,1.26,1,Vijayawada,1
+ENQ-1865,Data Science,Facebook,1.39,1,Vijayawada,0
+ENQ-1866,Full Stack Development,Google Ads,6.55,5,Bengaluru,1
+ENQ-1867,Digital Marketing,Walk-in,0.68,3,Pune,1
+ENQ-1868,Java,Google Ads,0.63,3,Vijayawada,1
+ENQ-1869,AI/ML,Walk-in,1.36,1,Hyderabad,1
+ENQ-1870,Full Stack Development,Referral,11.44,2,Hyderabad,1
+ENQ-1871,Java,Google Ads,4.36,6,Vijayawada,1
+ENQ-1872,AI/ML,Instagram,26.16,3,Bengaluru,1
+ENQ-1873,Digital Marketing,Instagram,10.82,2,Hyderabad,0
+ENQ-1874,Digital Marketing,Instagram,1.75,3,Hyderabad,0
+ENQ-1875,Digital Marketing,Facebook,4.03,2,Hyderabad,1
+ENQ-1876,Full Stack Development,Referral,2.18,1,Bengaluru,0
+ENQ-1877,Java,Instagram,2.01,2,Chennai,1
+ENQ-1878,Java,Facebook,1.98,2,Hyderabad,0
+ENQ-1879,AI/ML,Instagram,26.63,4,Vijayawada,0
+ENQ-1880,AI/ML,Referral,0.97,4,Bengaluru,1
+ENQ-1881,AI/ML,Website,6.85,2,Bengaluru,1
+ENQ-1882,Data Science,Facebook,3.46,2,Hyderabad,1
+ENQ-1883,AI/ML,Website,2.4,5,Pune,1
+ENQ-1884,Data Science,Referral,4.19,4,Other,1
+ENQ-1885,Java,Facebook,2.92,6,Chennai,0
+ENQ-1886,Java,Instagram,9.94,7,Hyderabad,0
+ENQ-1887,Python,Facebook,0.64,2,Bengaluru,1
+ENQ-1888,Python,Website,3.73,0,Hyderabad,1
+ENQ-1889,Full Stack Development,Facebook,0.41,2,Pune,1
+ENQ-1890,AI/ML,Google Ads,4.31,4,Hyderabad,1
+ENQ-1891,Java,Instagram,13.42,2,Other,0
+ENQ-1892,Data Science,Website,4.44,1,Chennai,1
+ENQ-1893,AI/ML,Referral,0.72,4,Chennai,0
+ENQ-1894,Python,Referral,0.81,7,Pune,0
+ENQ-1895,Java,Facebook,2.66,2,Hyderabad,1
+ENQ-1896,Python,Walk-in,0.61,1,Pune,0
+ENQ-1897,Data Science,Google Ads,21.5,0,Hyderabad,0
+ENQ-1898,Java,Referral,2.94,1,Pune,0
+ENQ-1899,Python,Instagram,0.65,4,Chennai,1
+ENQ-1900,Python,Instagram,5.4,2,Hyderabad,1
+ENQ-1901,Data Science,Instagram,7.59,7,Pune,0
+ENQ-1902,Python,Website,1.88,4,Hyderabad,0
+ENQ-1903,Full Stack Development,Website,4.05,1,Hyderabad,0
+ENQ-1904,Python,Referral,3.04,2,Pune,1
+ENQ-1905,Data Science,Google Ads,3.1,0,Bengaluru,1
+ENQ-1906,AI/ML,Website,0.39,2,Other,0
+ENQ-1907,AI/ML,Website,2.79,3,Vijayawada,1
+ENQ-1908,Python,Facebook,2.01,3,Chennai,0
+ENQ-1909,Full Stack Development,Walk-in,1.27,6,Bengaluru,1
+ENQ-1910,Full Stack Development,Website,3.88,2,Hyderabad,1
+ENQ-1911,Python,Referral,9.45,8,Other,0
+ENQ-1912,Python,Referral,2.37,3,Hyderabad,1
+ENQ-1913,Digital Marketing,Facebook,9.79,2,Chennai,0
+ENQ-1914,AI/ML,Google Ads,1.2,1,Bengaluru,1
+ENQ-1915,Python,Google Ads,7.08,3,Bengaluru,0
+ENQ-1916,Java,Google Ads,5.14,5,Chennai,0
+ENQ-1917,Data Science,Referral,7.91,4,Pune,1
+ENQ-1918,Data Science,Walk-in,1.09,1,Pune,1
+ENQ-1919,Data Science,Website,1.96,3,Pune,1
+ENQ-1920,Digital Marketing,Referral,6.73,4,Bengaluru,1
+ENQ-1921,AI/ML,Instagram,4.97,3,Bengaluru,0
+ENQ-1922,Java,Facebook,1.71,6,Hyderabad,1
+ENQ-1923,AI/ML,Google Ads,72.0,1,Vijayawada,0
+ENQ-1924,Java,Facebook,1.76,1,Bengaluru,1
+ENQ-1925,Java,Instagram,5.11,2,Chennai,1
+ENQ-1926,Python,Walk-in,0.31,2,Hyderabad,1
+ENQ-1927,Java,Referral,3.17,4,Pune,1
+ENQ-1928,Data Science,Website,2.05,1,Pune,0
+ENQ-1929,Python,Instagram,4.51,2,Pune,0
+ENQ-1930,AI/ML,Facebook,4.28,1,Hyderabad,0
+ENQ-1931,Data Science,Referral,0.85,3,Other,1
+ENQ-1932,Data Science,Walk-in,1.44,3,Hyderabad,0
+ENQ-1933,Full Stack Development,Referral,2.0,8,Bengaluru,1
+ENQ-1934,Full Stack Development,Instagram,10.24,4,Hyderabad,0
+ENQ-1935,Data Science,Referral,1.79,4,Bengaluru,0
+ENQ-1936,Python,Google Ads,3.77,2,Chennai,1
+ENQ-1937,AI/ML,Google Ads,3.39,4,Hyderabad,1
+ENQ-1938,Data Science,Walk-in,1.46,2,Bengaluru,0
+ENQ-1939,Java,Referral,2.11,2,Vijayawada,1
+ENQ-1940,Python,Instagram,3.57,2,Pune,1
+ENQ-1941,Java,Instagram,18.73,3,Vijayawada,0
+ENQ-1942,AI/ML,Instagram,1.56,2,Chennai,1
+ENQ-1943,AI/ML,Instagram,2.99,2,Hyderabad,0
+ENQ-1944,Python,Walk-in,1.3,2,Pune,1
+ENQ-1945,Full Stack Development,Instagram,10.53,2,Hyderabad,0
+ENQ-1946,Digital Marketing,Facebook,2.13,3,Bengaluru,1
+ENQ-1947,Java,Instagram,24.89,2,Hyderabad,1
+ENQ-1948,Digital Marketing,Instagram,2.2,3,Vijayawada,0
+ENQ-1949,Python,Facebook,9.88,6,Bengaluru,0
+ENQ-1950,Digital Marketing,Google Ads,15.16,4,Vijayawada,0
+ENQ-1951,Digital Marketing,Referral,2.14,2,Bengaluru,1
+ENQ-1952,Python,Facebook,1.29,5,Bengaluru,1
+ENQ-1953,Full Stack Development,Facebook,1.31,2,Bengaluru,1
+ENQ-1954,Digital Marketing,Website,5.57,2,Hyderabad,0
+ENQ-1955,Digital Marketing,Instagram,1.46,2,Bengaluru,0
+ENQ-1956,Digital Marketing,Walk-in,1.36,3,Vijayawada,1
+ENQ-1957,AI/ML,Facebook,6.17,2,Chennai,0
+ENQ-1958,Python,Facebook,8.13,2,Hyderabad,0
+ENQ-1959,Full Stack Development,Instagram,8.98,3,Vijayawada,1
+ENQ-1960,Data Science,Google Ads,2.05,4,Bengaluru,0
+ENQ-1961,Data Science,Google Ads,1.97,5,Hyderabad,0
+ENQ-1962,AI/ML,Instagram,11.6,6,Hyderabad,0
+ENQ-1963,AI/ML,Website,1.35,3,Chennai,1
+ENQ-1964,Python,Google Ads,0.3,0,Bengaluru,0
+ENQ-1965,Data Science,Google Ads,10.82,2,Vijayawada,1
+ENQ-1966,Python,Instagram,1.84,4,Hyderabad,0
+ENQ-1967,Data Science,Referral,3.83,1,Pune,1
+ENQ-1968,Full Stack Development,Instagram,23.63,3,Bengaluru,0
+ENQ-1969,AI/ML,Referral,2.5,1,Chennai,1
+ENQ-1970,AI/ML,Instagram,15.57,4,Pune,1
+ENQ-1971,Java,Facebook,6.43,4,Bengaluru,1
+ENQ-1972,Digital Marketing,Instagram,28.99,1,Hyderabad,0
+ENQ-1973,Data Science,Referral,0.9,4,Chennai,1
+ENQ-1974,AI/ML,Instagram,5.43,2,Other,0
+ENQ-1975,Python,Instagram,11.1,3,Other,0
+ENQ-1976,Java,Instagram,4.48,0,Hyderabad,0
+ENQ-1977,AI/ML,Instagram,18.35,2,Pune,0
+ENQ-1978,Digital Marketing,Instagram,3.48,0,Bengaluru,0
+ENQ-1979,Data Science,Referral,17.56,1,Hyderabad,1
+ENQ-1980,Java,Walk-in,0.78,2,Vijayawada,1
+ENQ-1981,Full Stack Development,Instagram,7.36,3,Chennai,0
+ENQ-1982,AI/ML,Referral,4.16,3,Chennai,1
+ENQ-1983,Full Stack Development,Walk-in,1.45,3,Pune,0
+ENQ-1984,Java,Google Ads,1.57,3,Bengaluru,1
+ENQ-1985,Data Science,Google Ads,1.38,1,Vijayawada,0
+ENQ-1986,Digital Marketing,Instagram,20.48,1,Bengaluru,0
+ENQ-1987,Java,Google Ads,7.3,2,Hyderabad,0
+ENQ-1988,Data Science,Referral,1.98,7,Bengaluru,1
+ENQ-1989,Digital Marketing,Facebook,5.54,1,Other,1
+ENQ-1990,Python,Facebook,0.45,0,Chennai,0
+ENQ-1991,Python,Facebook,4.48,1,Hyderabad,0
+ENQ-1992,Data Science,Referral,1.2,2,Vijayawada,0
+ENQ-1993,Java,Instagram,14.35,6,Other,0
+ENQ-1994,Python,Google Ads,15.56,2,Other,0
+ENQ-1995,AI/ML,Google Ads,10.03,1,Chennai,1
+ENQ-1996,Data Science,Instagram,8.29,1,Bengaluru,0
+ENQ-1997,Java,Instagram,1.14,3,Chennai,1
+ENQ-1998,Java,Referral,4.31,2,Pune,1
+ENQ-1999,Full Stack Development,Google Ads,10.6,1,Pune,0
+ENQ-2000,AI/ML,Instagram,20.24,2,Pune,1

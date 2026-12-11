@@ -1,0 +1,518 @@
+{
+  "dataset_rows": 2000,
+  "train_rows": 1600,
+  "test_rows": 400,
+  "selected_model": "RandomForest",
+  "selection_criterion": "5-fold Stratified CV ROC-AUC on training split",
+  "cv_results": {
+    "LogisticRegression": {
+      "accuracy": 0.6713,
+      "precision": 0.6885,
+      "recall": 0.7212,
+      "f1": 0.7036,
+      "roc_auc": 0.7309
+    },
+    "RandomForest": {
+      "accuracy": 0.6962,
+      "precision": 0.7174,
+      "recall": 0.7293,
+      "f1": 0.7229,
+      "roc_auc": 0.7607
+    }
+  },
+  "holdout_test_results": {
+    "LogisticRegression": {
+      "accuracy": 0.6625,
+      "precision": 0.705,
+      "recall": 0.6498,
+      "f1_score": 0.6763,
+      "roc_auc": 0.7328,
+      "brier_score": 0.2087,
+      "confusion_matrix": [
+        [
+          124,
+          59
+        ],
+        [
+          76,
+          141
+        ]
+      ],
+      "support": 400
+    },
+    "RandomForest": {
+      "accuracy": 0.665,
+      "precision": 0.7219,
+      "recall": 0.6221,
+      "f1_score": 0.6683,
+      "roc_auc": 0.7442,
+      "brier_score": 0.207,
+      "confusion_matrix": [
+        [
+          131,
+          52
+        ],
+        [
+          82,
+          135
+        ]
+      ],
+      "support": 400
+    }
+  },
+  "independent_evaluation": {
+    "metrics": {
+      "count": 30,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "roc_auc": 1.0,
+      "confusion_matrix": [
+        [
+          13,
+          0
+        ],
+        [
+          0,
+          17
+        ]
+      ]
+    },
+    "cases": [
+      {
+        "case_id": "EVAL-01",
+        "expected_outcome": 1,
+        "predicted_outcome": 1,
+        "lead_score": 84,
+        "lead_category": "Hot",
+        "next_action": "Call today",
+        "reasons": [
+          "Fast response time (0.5 hrs) increased the lead score",
+          "Referral source positively influenced the conversion score",
+          "Follow-up engagement (3 follow-ups) positively influenced the score"
+        ],
+        "warnings": []
+      },
+      {
+        "case_id": "EVAL-02",
+        "expected_outcome": 1,
+        "predicted_outcome": 1,
+        "lead_score": 84,
+        "lead_category": "Hot",
+        "next_action": "Call today",
+        "reasons": [
+          "Fast response time (0.2 hrs) increased the lead score",
+          "Walk-in source positively influenced the conversion score",
+          "Follow-up engagement (2 follow-ups) positively influenced the score"
+        ],
+        "warnings": []
+      },
+      {
+        "case_id": "EVAL-03",
+        "expected_outcome": 1,
+        "predicted_outcome": 1,
+        "lead_score": 88,
+        "lead_category": "Hot",
+        "next_action": "Call today",
+        "reasons": [
+          "Fast response time (0.5 hrs) increased the lead score",
+          "Walk-in source positively influenced the conversion score",
+          "Follow-up engagement (3 follow-ups) positively influenced the score"
+        ],
+        "warnings": []
+      },
+      {
+        "case_id": "EVAL-04",
+        "expected_outcome": 1,
+        "predicted_outcome": 1,
+        "lead_score": 84,
+        "lead_category": "Hot",
+        "next_action": "Call today",
+        "reasons": [
+          "Fast response time (1.0 hrs) increased the lead score",
+          "Referral source positively influenced the conversion score",
+          "Follow-up engagement (3 follow-ups) positively influenced the score"
+        ],
+        "warnings": []
+      },
+      {
+        "case_id": "EVAL-05",
+        "expected_outcome": 1,
+        "predicted_outcome": 1,
+        "lead_score": 76,
+        "lead_category": "Warm",
+        "next_action": "Send fee details",
+        "reasons": [
+          "Follow-up engagement (3 follow-ups) positively influenced the score",
+          "Course demand (AI/ML) positively contributed to the score",
+          "Fast response time (1.5 hrs) increased the lead score"
+        ],
+        "warnings": []
+      },
+      {
+        "case_id": "EVAL-06",
+        "expected_outcome": 1,
+        "predicted_outcome": 1,
+        "lead_score": 74,
+        "lead_category": "Warm",
+        "next_action": "Send fee details",
+        "reasons": [
+          "Fast response time (1.0 hrs) increased the lead score",
+          "Follow-up engagement (2 follow-ups) positively influenced the score",
+          "Course selection (Python) had a modest negative impact on conversion"
+        ],
+        "warnings": []
+      },
+      {
+        "case_id": "EVAL-07",
+        "expected_outcome": 1,
+        "predicted_outcome": 1,
+        "lead_score": 80,
+        "lead_category": "Hot",
+        "next_action": "Call today",
+        "reasons": [
+          "Fast response time (0.5 hrs) increased the lead score",
+          "Walk-in source positively influenced the conversion score",
+          "Location (Chennai) slightly lowered predicted conversion probability"
+        ],
+        "warnings": []
+      },
+      {
+        "case_id": "EVAL-08",
+        "expected_outcome": 1,
+        "predicted_outcome": 1,
+        "lead_score": 84,
+        "lead_category": "Hot",
+        "next_action": "Call today",
+        "reasons": [
+          "Referral source positively influenced the conversion score",
+          "Fast response time (1.2 hrs) increased the lead score",
+          "Follow-up engagement (4 follow-ups) positively influenced the score"
+        ],
+        "warnings": []
+      },
+      {
+        "case_id": "EVAL-09",
+        "expected_outcome": 1,
+        "predicted_outcome": 1,
+        "lead_score": 83,
+        "lead_category": "Hot",
+        "next_action": "Call today",
+        "reasons": [
+          "Fast response time (0.1 hrs) increased the lead score",
+          "Walk-in source positively influenced the conversion score",
+          "Limited follow-up engagement (1 follow-up) reduced the score"
+        ],
+        "warnings": []
+      },
+      {
+        "case_id": "EVAL-10",
+        "expected_outcome": 1,
+        "predicted_outcome": 1,
+        "lead_score": 65,
+        "lead_category": "Warm",
+        "next_action": "Send fee details",
+        "reasons": [
+          "Fast response time (1.5 hrs) increased the lead score",
+          "Follow-up engagement (2 follow-ups) positively influenced the score",
+          "Website source positively influenced the conversion score"
+        ],
+        "warnings": []
+      },
+      {
+        "case_id": "EVAL-11",
+        "expected_outcome": 0,
+        "predicted_outcome": 0,
+        "lead_score": 12,
+        "lead_category": "Cold",
+        "next_action": "Follow up in 3 days",
+        "reasons": [
+          "Instagram source lowered conversion probability relative to direct channels",
+          "Delayed response time (36.0 hrs) reduced conversion probability",
+          "Zero follow-ups recorded so far reduced the score"
+        ],
+        "warnings": []
+      },
+      {
+        "case_id": "EVAL-12",
+        "expected_outcome": 0,
+        "predicted_outcome": 0,
+        "lead_score": 22,
+        "lead_category": "Cold",
+        "next_action": "Follow up in 3 days",
+        "reasons": [
+          "Zero follow-ups recorded so far reduced the score",
+          "Delayed response time (24.0 hrs) reduced conversion probability",
+          "Facebook source lowered conversion probability relative to direct channels"
+        ],
+        "warnings": []
+      },
+      {
+        "case_id": "EVAL-13",
+        "expected_outcome": 0,
+        "predicted_outcome": 0,
+        "lead_score": 20,
+        "lead_category": "Cold",
+        "next_action": "Follow up in 3 days",
+        "reasons": [
+          "Instagram source lowered conversion probability relative to direct channels",
+          "Delayed response time (18.0 hrs) reduced conversion probability",
+          "Limited follow-up engagement (1 follow-up) reduced the score"
+        ],
+        "warnings": []
+      },
+      {
+        "case_id": "EVAL-14",
+        "expected_outcome": 0,
+        "predicted_outcome": 0,
+        "lead_score": 17,
+        "lead_category": "Cold",
+        "next_action": "Follow up in 3 days",
+        "reasons": [
+          "Zero follow-ups recorded so far reduced the score",
+          "Delayed response time (48.0 hrs) reduced conversion probability",
+          "Facebook source lowered conversion probability relative to direct channels"
+        ],
+        "warnings": []
+      },
+      {
+        "case_id": "EVAL-15",
+        "expected_outcome": 0,
+        "predicted_outcome": 0,
+        "lead_score": 26,
+        "lead_category": "Cold",
+        "next_action": "Follow up in 3 days",
+        "reasons": [
+          "Delayed response time (30.0 hrs) reduced conversion probability",
+          "Limited follow-up engagement (1 follow-up) reduced the score",
+          "Course selection (Digital Marketing) had a modest negative impact on conversion"
+        ],
+        "warnings": []
+      },
+      {
+        "case_id": "EVAL-16",
+        "expected_outcome": 0,
+        "predicted_outcome": 0,
+        "lead_score": 29,
+        "lead_category": "Cold",
+        "next_action": "Follow up in 3 days",
+        "reasons": [
+          "Delayed response time (28.0 hrs) reduced conversion probability",
+          "Instagram source lowered conversion probability relative to direct channels",
+          "Course demand (AI/ML) positively contributed to the score"
+        ],
+        "warnings": []
+      },
+      {
+        "case_id": "EVAL-17",
+        "expected_outcome": 0,
+        "predicted_outcome": 0,
+        "lead_score": 22,
+        "lead_category": "Cold",
+        "next_action": "Follow up in 3 days",
+        "reasons": [
+          "Delayed response time (20.0 hrs) reduced conversion probability",
+          "Instagram source lowered conversion probability relative to direct channels",
+          "Course selection (Java) had a modest negative impact on conversion"
+        ],
+        "warnings": []
+      },
+      {
+        "case_id": "EVAL-18",
+        "expected_outcome": 0,
+        "predicted_outcome": 0,
+        "lead_score": 21,
+        "lead_category": "Cold",
+        "next_action": "Follow up in 3 days",
+        "reasons": [
+          "Delayed response time (16.0 hrs) reduced conversion probability",
+          "Zero follow-ups recorded so far reduced the score",
+          "Facebook source lowered conversion probability relative to direct channels"
+        ],
+        "warnings": []
+      },
+      {
+        "case_id": "EVAL-19",
+        "expected_outcome": 0,
+        "predicted_outcome": 0,
+        "lead_score": 21,
+        "lead_category": "Cold",
+        "next_action": "Follow up in 3 days",
+        "reasons": [
+          "Zero follow-ups recorded so far reduced the score",
+          "Delayed response time (24.0 hrs) reduced conversion probability",
+          "Location (Chennai) slightly lowered predicted conversion probability"
+        ],
+        "warnings": []
+      },
+      {
+        "case_id": "EVAL-20",
+        "expected_outcome": 0,
+        "predicted_outcome": 0,
+        "lead_score": 32,
+        "lead_category": "Cold",
+        "next_action": "Follow up in 3 days",
+        "reasons": [
+          "Delayed response time (40.0 hrs) reduced conversion probability",
+          "Location (Other) slightly lowered predicted conversion probability",
+          "Course selection (Digital Marketing) had a modest negative impact on conversion"
+        ],
+        "warnings": []
+      },
+      {
+        "case_id": "EVAL-21",
+        "expected_outcome": 1,
+        "predicted_outcome": 1,
+        "lead_score": 63,
+        "lead_category": "Warm",
+        "next_action": "Send fee details",
+        "reasons": [
+          "Course demand (AI/ML) positively contributed to the score",
+          "Follow-up engagement (2 follow-ups) positively influenced the score",
+          "Fast response time (3.5 hrs) increased the lead score"
+        ],
+        "warnings": []
+      },
+      {
+        "case_id": "EVAL-22",
+        "expected_outcome": 1,
+        "predicted_outcome": 1,
+        "lead_score": 55,
+        "lead_category": "Warm",
+        "next_action": "Send fee details",
+        "reasons": [
+          "Location (Chennai) slightly lowered predicted conversion probability",
+          "Follow-up engagement (2 follow-ups) positively influenced the score",
+          "Website source positively influenced the conversion score"
+        ],
+        "warnings": []
+      },
+      {
+        "case_id": "EVAL-23",
+        "expected_outcome": 1,
+        "predicted_outcome": 1,
+        "lead_score": 64,
+        "lead_category": "Warm",
+        "next_action": "Send fee details",
+        "reasons": [
+          "Referral source positively influenced the conversion score",
+          "Delayed response time (6.0 hrs) reduced conversion probability",
+          "Follow-up engagement (2 follow-ups) positively influenced the score"
+        ],
+        "warnings": []
+      },
+      {
+        "case_id": "EVAL-24",
+        "expected_outcome": 0,
+        "predicted_outcome": 0,
+        "lead_score": 45,
+        "lead_category": "Cold",
+        "next_action": "Follow up in 3 days",
+        "reasons": [
+          "Limited follow-up engagement (1 follow-up) reduced the score",
+          "Delayed response time (8.0 hrs) reduced conversion probability",
+          "Location (Hyderabad) positively influenced enrollment likelihood"
+        ],
+        "warnings": []
+      },
+      {
+        "case_id": "EVAL-25",
+        "expected_outcome": 0,
+        "predicted_outcome": 0,
+        "lead_score": 36,
+        "lead_category": "Cold",
+        "next_action": "Follow up in 3 days",
+        "reasons": [
+          "Delayed response time (10.0 hrs) reduced conversion probability",
+          "Limited follow-up engagement (1 follow-up) reduced the score",
+          "Course selection (Digital Marketing) had a modest negative impact on conversion"
+        ],
+        "warnings": []
+      },
+      {
+        "case_id": "EVAL-26",
+        "expected_outcome": 1,
+        "predicted_outcome": 1,
+        "lead_score": 75,
+        "lead_category": "Warm",
+        "next_action": "Send fee details",
+        "reasons": [
+          "Fast response time (0.0 hrs) increased the lead score",
+          "Walk-in source positively influenced the conversion score",
+          "Zero follow-ups recorded so far reduced the score"
+        ],
+        "warnings": []
+      },
+      {
+        "case_id": "EVAL-27",
+        "expected_outcome": 0,
+        "predicted_outcome": 0,
+        "lead_score": 13,
+        "lead_category": "Cold",
+        "next_action": "Follow up in 3 days",
+        "reasons": [
+          "Instagram source lowered conversion probability relative to direct channels",
+          "Delayed response time (720.0 hrs) reduced conversion probability",
+          "Zero follow-ups recorded so far reduced the score"
+        ],
+        "warnings": []
+      },
+      {
+        "case_id": "EVAL-28",
+        "expected_outcome": 1,
+        "predicted_outcome": 1,
+        "lead_score": 86,
+        "lead_category": "Hot",
+        "next_action": "Call today",
+        "reasons": [
+          "Fast response time (1.0 hrs) increased the lead score",
+          "Referral source positively influenced the conversion score",
+          "Follow-up engagement (3 follow-ups) positively influenced the score"
+        ],
+        "warnings": [
+          "Unseen course 'Cloud Computing' handled via fallback encoding."
+        ]
+      },
+      {
+        "case_id": "EVAL-29",
+        "expected_outcome": 1,
+        "predicted_outcome": 1,
+        "lead_score": 79,
+        "lead_category": "Warm",
+        "next_action": "Send fee details",
+        "reasons": [
+          "Fast response time (1.0 hrs) increased the lead score",
+          "Follow-up engagement (3 follow-ups) positively influenced the score",
+          "Location (Hyderabad) positively influenced enrollment likelihood"
+        ],
+        "warnings": [
+          "Unseen source 'LinkedIn' handled via fallback encoding."
+        ]
+      },
+      {
+        "case_id": "EVAL-30",
+        "expected_outcome": 1,
+        "predicted_outcome": 1,
+        "lead_score": 88,
+        "lead_category": "Hot",
+        "next_action": "Call today",
+        "reasons": [
+          "Fast response time (0.5 hrs) increased the lead score",
+          "Walk-in source positively influenced the conversion score",
+          "Follow-up engagement (3 follow-ups) positively influenced the score"
+        ],
+        "warnings": [
+          "Unseen location 'Kochi' handled via fallback encoding."
+        ]
+      }
+    ]
+  },
+  "performance_and_cost": {
+    "external_llm_api_cost_per_100_requests_usd": 0.0,
+    "avg_prediction_latency_ms": 76.695,
+    "approx_throughput_req_per_sec": 13.0,
+    "estimated_infra_cost_per_100_requests_usd": 2.071e-05,
+    "infra_assumption": "Single-instance CPU hosting at $7/month ($0.0000027/sec) running sequentially"
+  }
+}

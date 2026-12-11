@@ -1,0 +1,31 @@
+case_id,course,source,response_time_hours,number_of_followups,location,expected_outcome,notes
+EVAL-01,AI/ML,Referral,0.5,3,Hyderabad,1,High intent referral + fast response + optimal follow-ups
+EVAL-02,Python,Walk-in,0.2,2,Bengaluru,1,Walk-in enquiry with immediate attention
+EVAL-03,Data Science,Walk-in,0.5,3,Hyderabad,1,Walk-in + Data Science + optimal follow-ups
+EVAL-04,Full Stack Development,Referral,1.0,3,Pune,1,Referral + fast response + 3 follow-ups
+EVAL-05,AI/ML,Website,1.5,3,Hyderabad,1,Website lead with fast response and 3 follow-ups
+EVAL-06,Python,Google Ads,1.0,2,Bengaluru,1,Fast Google Ads response in Bengaluru
+EVAL-07,Java,Walk-in,0.5,2,Chennai,1,Walk-in in Chennai with 2 follow-ups
+EVAL-08,Data Science,Referral,1.2,4,Bengaluru,1,Referral with 4 follow-ups
+EVAL-09,AI/ML,Walk-in,0.1,1,Hyderabad,1,Immediate walk-in in Hyderabad
+EVAL-10,Full Stack Development,Website,1.5,2,Bengaluru,1,Fast Website lead in Bengaluru
+EVAL-11,Digital Marketing,Instagram,36.0,0,Other,0,Cold Instagram lead with 36h delay and 0 follow-ups
+EVAL-12,Java,Facebook,24.0,0,Other,0,Slow Facebook lead with 0 follow-ups
+EVAL-13,Python,Instagram,18.0,1,Vijayawada,0,Slow Instagram response with only 1 follow-up
+EVAL-14,Data Science,Facebook,48.0,0,Chennai,0,48h delay and zero follow-ups
+EVAL-15,Digital Marketing,Google Ads,30.0,1,Other,0,Very slow response in Other location
+EVAL-16,AI/ML,Instagram,28.0,7,Other,0,Slow response and excessive 7 follow-ups
+EVAL-17,Java,Instagram,20.0,6,Vijayawada,0,Delayed Instagram lead with 6 stalled follow-ups
+EVAL-18,Full Stack Development,Facebook,16.0,0,Pune,0,16h delay and 0 follow-ups
+EVAL-19,Python,Google Ads,24.0,0,Chennai,0,24h delay and 0 follow-ups
+EVAL-20,Digital Marketing,Facebook,40.0,7,Other,0,40h delay and 7 follow-ups
+EVAL-21,AI/ML,Google Ads,3.5,2,Pune,1,Medium-high: fastish Google Ads + AI/ML + 2 follow-ups
+EVAL-22,Python,Website,3.0,2,Chennai,1,Medium-high: Website + 3h response + 2 follow-ups
+EVAL-23,Java,Referral,6.0,2,Vijayawada,1,Referral offsets 6h response time
+EVAL-24,Data Science,Google Ads,8.0,1,Hyderabad,0,8h delay + only 1 follow-up
+EVAL-25,Digital Marketing,Website,10.0,1,Vijayawada,0,10h delay + 1 follow-up + Digital Marketing
+EVAL-26,AI/ML,Walk-in,0.0,0,Hyderabad,1,Boundary: 0.0 hours response time walk-in
+EVAL-27,Python,Instagram,720.0,0,Other,0,Boundary: max 720 hours response time
+EVAL-28,Cloud Computing,Referral,1.0,3,Hyderabad,1,Unseen course category handled gracefully
+EVAL-29,AI/ML,LinkedIn,1.0,3,Hyderabad,1,Unseen source category handled gracefully
+EVAL-30,Python,Walk-in,0.5,3,Kochi,1,Unseen location category handled gracefully
