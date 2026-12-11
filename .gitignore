@@ -1,6 +1,11 @@
 # Secrets & Environment
 .env
 .env.local
+.streamlit/secrets.toml
+
+# Private interview & walkthrough notes (kept locally only)
+docs/interview_preparation.md
+docs/demo_script.md
 
 # Confidential assignment PDFs
 *.pdf

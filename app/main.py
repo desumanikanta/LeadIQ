@@ -121,8 +121,16 @@ def root():
 
 @app.get("/health", response_model=HealthResponse)
 def health():
-    loaded = _predictor is not None or settings.model_path.exists()
-    model_type = _predictor.model_type if _predictor is not None else None
+    global _predictor
+    if _predictor is None:
+        try:
+            load_predictor()
+        except Exception as exc:
+            logger.error("Health check failed while loading model: %s", exc)
+            _predictor = None
+
+    loaded = _predictor is not None and getattr(_predictor, "pipeline", None) is not None
+    model_type = _predictor.model_type if loaded else None
     return HealthResponse(
         status="ok" if loaded else "degraded",
         app_name=settings.app_name,

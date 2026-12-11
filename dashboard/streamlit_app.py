@@ -44,7 +44,18 @@ from dashboard.components import (  # noqa: E402
 from dashboard.styles import build_css, get_theme  # noqa: E402
 from app.services.explainer import compute_top_reasons  # noqa: E402
 
-BACKEND_URL = os.getenv("BACKEND_URL", "http://127.0.0.1:8000").rstrip("/")
+def resolve_backend_url() -> str:
+    """Resolve BACKEND_URL from Streamlit Secrets, env var, or localhost fallback."""
+    try:
+        secret_url = st.secrets.get("BACKEND_URL", "")
+        if isinstance(secret_url, str) and secret_url.strip():
+            return secret_url.strip().rstrip("/")
+    except Exception:
+        pass
+    return os.getenv("BACKEND_URL", "http://127.0.0.1:8000").strip().rstrip("/")
+
+
+BACKEND_URL = resolve_backend_url()
 DATA_PATH = ROOT_DIR / "data" / "student_enquiries.csv"
 MODEL_PATH = ROOT_DIR / "models" / "lead_scoring_model.joblib"
 PLOTLY_CFG = {"displayModeBar": False, "responsive": True}
@@ -71,14 +82,14 @@ t = get_theme(st.session_state["theme"])
 st.markdown(build_css(t), unsafe_allow_html=True)
 
 
-def api_get(path: str):
-    resp = requests.get(f"{BACKEND_URL}{path}", timeout=15)
+def api_get(path: str, timeout: int = 45):
+    resp = requests.get(f"{BACKEND_URL}{path}", timeout=timeout)
     resp.raise_for_status()
     return resp.json()
 
 
-def api_post(path: str, payload: dict):
-    resp = requests.post(f"{BACKEND_URL}{path}", json=payload, timeout=60)
+def api_post(path: str, payload: dict, timeout: int = 60):
+    resp = requests.post(f"{BACKEND_URL}{path}", json=payload, timeout=timeout)
     resp.raise_for_status()
     return resp.json()
 
@@ -138,13 +149,19 @@ def compute_holdout_diagnostics():
 
 
 backend_ok = False
+backend_error = None
 model_name = "Unavailable"
-try:
-    health = api_get("/health")
-    backend_ok = bool(health.get("model_loaded"))
-    model_name = str(health.get("model_type") or "Loaded")
-except Exception:
-    health = {}
+with st.spinner("Connecting to LeadIQ AI engine (cold starts may take ~30–45s)..."):
+    try:
+        health = api_get("/health", timeout=45)
+        backend_ok = bool(health.get("model_loaded"))
+        model_name = str(health.get("model_type") or "Loaded")
+    except requests.exceptions.Timeout:
+        health = {}
+        backend_error = "Backend timed out while waking up from cold start."
+    except Exception as exc:
+        health = {}
+        backend_error = str(exc)
 
 PAGES = [
     ("Overview", "Overview"),
@@ -195,7 +212,14 @@ with st.sidebar:
     )
 
 if not backend_ok:
-    st.error(f"FastAPI backend is offline at `{BACKEND_URL}`. Start it with `uvicorn app.main:app --port 8000`.")
+    st.warning(
+        f"LeadIQ AI backend at `{BACKEND_URL}` is currently waking up or unreachable. "
+        f"If deployed on Render free tier, initial cold start takes ~30–45 seconds."
+    )
+    if backend_error:
+        st.caption(f"Connection detail: {backend_error}")
+    if st.button("Retry Connection", type="primary"):
+        st.rerun()
     st.stop()
 
 df = fetch_enquiries()
