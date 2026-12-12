@@ -6,6 +6,17 @@ LeadIQ helps coaching institutes prioritize student enquiries by predicting enro
 
 > **Note:** All datasets, metrics, and dashboard views are based on **synthetic, non-PII data** (`n=2,000`). Core inference runs 100% locally with **$0.00 external LLM API cost**.
 
+## Live Application
+
+| Service | Link |
+| :--- | :--- |
+| **Interactive Dashboard (Streamlit Cloud)** | [Launch LeadIQ](https://leadiq-gxsfo5uelcyffshcnh9rrq.streamlit.app/) |
+| **FastAPI Backend (Render)** | [https://leadiq-api.onrender.com](https://leadiq-api.onrender.com) |
+| **Swagger API Docs** | [https://leadiq-api.onrender.com/docs](https://leadiq-api.onrender.com/docs) |
+| **API Health Check** | [https://leadiq-api.onrender.com/health](https://leadiq-api.onrender.com/health) |
+
+> *The backend is hosted on Render's free tier; initial requests after inactivity may experience cold-start delays.*
+
 ---
 
 ## Key Features
