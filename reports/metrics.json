@@ -2,51 +2,94 @@
   "dataset_rows": 2000,
   "train_rows": 1600,
   "test_rows": 400,
-  "selected_model": "RandomForest",
-  "selection_criterion": "5-fold Stratified CV ROC-AUC on training split",
+  "selected_model": "SplineLogisticRegression",
+  "selection_criterion": "5-fold Stratified CV ROC-AUC, Calibration (Brier), Latency & Zero Extra Dependencies",
   "cv_results": {
-    "LogisticRegression": {
-      "accuracy": 0.6713,
-      "precision": 0.6885,
-      "recall": 0.7212,
-      "f1": 0.7036,
-      "roc_auc": 0.7309
-    },
-    "RandomForest": {
-      "accuracy": 0.6962,
-      "precision": 0.7174,
-      "recall": 0.7293,
-      "f1": 0.7229,
-      "roc_auc": 0.7607
+    "SplineLogisticRegression": {
+      "accuracy": {
+        "mean": 0.7144,
+        "std": 0.0236
+      },
+      "precision": {
+        "mean": 0.734,
+        "std": 0.0261
+      },
+      "recall": {
+        "mean": 0.7443,
+        "std": 0.0251
+      },
+      "f1_score": {
+        "mean": 0.7388,
+        "std": 0.0203
+      },
+      "roc_auc": {
+        "mean": 0.7727,
+        "std": 0.0252
+      },
+      "pr_auc": {
+        "mean": 0.7934,
+        "std": 0.0245
+      },
+      "brier_score": {
+        "mean": 0.1938,
+        "std": 0.0089
+      },
+      "precision_at_10pct": {
+        "mean": 0.8812,
+        "std": 0.0415
+      },
+      "precision_at_20pct": {
+        "mean": 0.8438,
+        "std": 0.0474
+      },
+      "lift_at_10pct": {
+        "mean": 1.6245,
+        "std": 0.0773
+      },
+      "lift_at_20pct": {
+        "mean": 1.5553,
+        "std": 0.0883
+      }
     }
   },
   "holdout_test_results": {
-    "LogisticRegression": {
-      "accuracy": 0.6625,
-      "precision": 0.705,
-      "recall": 0.6498,
-      "f1_score": 0.6763,
-      "roc_auc": 0.7328,
-      "brier_score": 0.2087,
+    "SplineLogisticRegression": {
+      "support": 400,
+      "accuracy": 0.6825,
+      "precision": 0.7273,
+      "recall": 0.6636,
+      "f1_score": 0.694,
+      "roc_auc": 0.7583,
+      "pr_auc": 0.796,
+      "brier_score": 0.1988,
+      "precision_at_10pct": 0.95,
+      "precision_at_20pct": 0.8625,
+      "lift_at_10pct": 1.751,
+      "lift_at_20pct": 1.59,
       "confusion_matrix": [
         [
-          124,
-          59
+          129,
+          54
         ],
         [
-          76,
-          141
+          73,
+          144
         ]
-      ],
-      "support": 400
+      ]
     },
-    "RandomForest": {
+    "RandomForest (Baseline)": {
+      "support": 400,
       "accuracy": 0.665,
       "precision": 0.7219,
       "recall": 0.6221,
       "f1_score": 0.6683,
       "roc_auc": 0.7442,
+      "pr_auc": 0.777,
       "brier_score": 0.207,
+      "precision_at_10pct": 0.9,
+      "precision_at_20pct": 0.825,
+      "lift_at_10pct": 1.659,
+      "lift_at_20pct": 1.521,
       "confusion_matrix": [
         [
           131,
@@ -56,18 +99,101 @@
           82,
           135
         ]
-      ],
-      "support": 400
+      ]
+    }
+  },
+  "confirmation_evaluations": {
+    "seed_2026_n2000": {
+      "SplineLogisticRegression": {
+        "support": 2000,
+        "accuracy": 0.6905,
+        "precision": 0.699,
+        "recall": 0.7326,
+        "f1_score": 0.7154,
+        "roc_auc": 0.7571,
+        "pr_auc": 0.7634,
+        "brier_score": 0.1997,
+        "precision_at_10pct": 0.885,
+        "precision_at_20pct": 0.8325,
+        "lift_at_10pct": 1.667,
+        "lift_at_20pct": 1.568,
+        "confusion_matrix": [
+          [
+            603,
+            335
+          ],
+          [
+            284,
+            778
+          ]
+        ]
+      }
+    },
+    "seed_7777_n2000": {
+      "SplineLogisticRegression": {
+        "support": 2000,
+        "accuracy": 0.703,
+        "precision": 0.711,
+        "recall": 0.73,
+        "f1_score": 0.7203,
+        "roc_auc": 0.7668,
+        "pr_auc": 0.7677,
+        "brier_score": 0.1964,
+        "precision_at_10pct": 0.875,
+        "precision_at_20pct": 0.8475,
+        "lift_at_10pct": 1.67,
+        "lift_at_20pct": 1.617,
+        "confusion_matrix": [
+          [
+            641,
+            311
+          ],
+          [
+            283,
+            765
+          ]
+        ]
+      },
+      "RandomForest (Baseline)": {
+        "support": 2000,
+        "accuracy": 0.691,
+        "precision": 0.7079,
+        "recall": 0.6985,
+        "f1_score": 0.7032,
+        "roc_auc": 0.7534,
+        "pr_auc": 0.7523,
+        "brier_score": 0.2027,
+        "precision_at_10pct": 0.855,
+        "precision_at_20pct": 0.8125,
+        "lift_at_10pct": 1.632,
+        "lift_at_20pct": 1.551,
+        "confusion_matrix": [
+          [
+            650,
+            302
+          ],
+          [
+            316,
+            732
+          ]
+        ]
+      }
     }
   },
   "independent_evaluation": {
     "metrics": {
-      "count": 30,
+      "support": 30,
       "accuracy": 1.0,
       "precision": 1.0,
       "recall": 1.0,
       "f1_score": 1.0,
       "roc_auc": 1.0,
+      "pr_auc": 1.0,
+      "brier_score": 0.0386,
+      "precision_at_10pct": 1.0,
+      "precision_at_20pct": 1.0,
+      "lift_at_10pct": 1.765,
+      "lift_at_20pct": 1.765,
       "confusion_matrix": [
         [
           13,
@@ -77,14 +203,15 @@
           0,
           17
         ]
-      ]
+      ],
+      "count": 30
     },
     "cases": [
       {
         "case_id": "EVAL-01",
         "expected_outcome": 1,
         "predicted_outcome": 1,
-        "lead_score": 84,
+        "lead_score": 94,
         "lead_category": "Hot",
         "next_action": "Call today",
         "reasons": [
@@ -98,7 +225,7 @@
         "case_id": "EVAL-02",
         "expected_outcome": 1,
         "predicted_outcome": 1,
-        "lead_score": 84,
+        "lead_score": 91,
         "lead_category": "Hot",
         "next_action": "Call today",
         "reasons": [
@@ -112,7 +239,7 @@
         "case_id": "EVAL-03",
         "expected_outcome": 1,
         "predicted_outcome": 1,
-        "lead_score": 88,
+        "lead_score": 93,
         "lead_category": "Hot",
         "next_action": "Call today",
         "reasons": [
@@ -126,7 +253,7 @@
         "case_id": "EVAL-04",
         "expected_outcome": 1,
         "predicted_outcome": 1,
-        "lead_score": 84,
+        "lead_score": 91,
         "lead_category": "Hot",
         "next_action": "Call today",
         "reasons": [
@@ -140,13 +267,13 @@
         "case_id": "EVAL-05",
         "expected_outcome": 1,
         "predicted_outcome": 1,
-        "lead_score": 76,
-        "lead_category": "Warm",
-        "next_action": "Send fee details",
+        "lead_score": 80,
+        "lead_category": "Hot",
+        "next_action": "Call today",
         "reasons": [
           "Follow-up engagement (3 follow-ups) positively influenced the score",
           "Course demand (AI/ML) positively contributed to the score",
-          "Fast response time (1.5 hrs) increased the lead score"
+          "Location (Hyderabad) positively influenced enrollment likelihood"
         ],
         "warnings": []
       },
@@ -154,13 +281,13 @@
         "case_id": "EVAL-06",
         "expected_outcome": 1,
         "predicted_outcome": 1,
-        "lead_score": 74,
-        "lead_category": "Warm",
-        "next_action": "Send fee details",
+        "lead_score": 81,
+        "lead_category": "Hot",
+        "next_action": "Call today",
         "reasons": [
           "Fast response time (1.0 hrs) increased the lead score",
           "Follow-up engagement (2 follow-ups) positively influenced the score",
-          "Course selection (Python) had a modest negative impact on conversion"
+          "Location (Bengaluru) positively influenced enrollment likelihood"
         ],
         "warnings": []
       },
@@ -168,13 +295,13 @@
         "case_id": "EVAL-07",
         "expected_outcome": 1,
         "predicted_outcome": 1,
-        "lead_score": 80,
+        "lead_score": 86,
         "lead_category": "Hot",
         "next_action": "Call today",
         "reasons": [
           "Fast response time (0.5 hrs) increased the lead score",
           "Walk-in source positively influenced the conversion score",
-          "Location (Chennai) slightly lowered predicted conversion probability"
+          "Follow-up engagement (2 follow-ups) positively influenced the score"
         ],
         "warnings": []
       },
@@ -182,13 +309,13 @@
         "case_id": "EVAL-08",
         "expected_outcome": 1,
         "predicted_outcome": 1,
-        "lead_score": 84,
+        "lead_score": 87,
         "lead_category": "Hot",
         "next_action": "Call today",
         "reasons": [
           "Referral source positively influenced the conversion score",
-          "Fast response time (1.2 hrs) increased the lead score",
-          "Follow-up engagement (4 follow-ups) positively influenced the score"
+          "Follow-up engagement (4 follow-ups) positively influenced the score",
+          "Fast response time (1.2 hrs) increased the lead score"
         ],
         "warnings": []
       },
@@ -196,7 +323,7 @@
         "case_id": "EVAL-09",
         "expected_outcome": 1,
         "predicted_outcome": 1,
-        "lead_score": 83,
+        "lead_score": 90,
         "lead_category": "Hot",
         "next_action": "Call today",
         "reasons": [
@@ -210,13 +337,13 @@
         "case_id": "EVAL-10",
         "expected_outcome": 1,
         "predicted_outcome": 1,
-        "lead_score": 65,
+        "lead_score": 67,
         "lead_category": "Warm",
         "next_action": "Send fee details",
         "reasons": [
-          "Fast response time (1.5 hrs) increased the lead score",
           "Follow-up engagement (2 follow-ups) positively influenced the score",
-          "Website source positively influenced the conversion score"
+          "Fast response time (1.5 hrs) increased the lead score",
+          "Location (Bengaluru) positively influenced enrollment likelihood"
         ],
         "warnings": []
       },
@@ -224,13 +351,13 @@
         "case_id": "EVAL-11",
         "expected_outcome": 0,
         "predicted_outcome": 0,
-        "lead_score": 12,
+        "lead_score": 3,
         "lead_category": "Cold",
         "next_action": "Follow up in 3 days",
         "reasons": [
-          "Instagram source lowered conversion probability relative to direct channels",
+          "Zero follow-ups recorded so far reduced the score",
           "Delayed response time (36.0 hrs) reduced conversion probability",
-          "Zero follow-ups recorded so far reduced the score"
+          "Instagram source lowered conversion probability relative to direct channels"
         ],
         "warnings": []
       },
@@ -238,13 +365,13 @@
         "case_id": "EVAL-12",
         "expected_outcome": 0,
         "predicted_outcome": 0,
-        "lead_score": 22,
+        "lead_score": 7,
         "lead_category": "Cold",
         "next_action": "Follow up in 3 days",
         "reasons": [
           "Zero follow-ups recorded so far reduced the score",
           "Delayed response time (24.0 hrs) reduced conversion probability",
-          "Facebook source lowered conversion probability relative to direct channels"
+          "Location (Other) slightly lowered predicted conversion probability"
         ],
         "warnings": []
       },
@@ -252,12 +379,12 @@
         "case_id": "EVAL-13",
         "expected_outcome": 0,
         "predicted_outcome": 0,
-        "lead_score": 20,
+        "lead_score": 12,
         "lead_category": "Cold",
         "next_action": "Follow up in 3 days",
         "reasons": [
-          "Instagram source lowered conversion probability relative to direct channels",
           "Delayed response time (18.0 hrs) reduced conversion probability",
+          "Instagram source lowered conversion probability relative to direct channels",
           "Limited follow-up engagement (1 follow-up) reduced the score"
         ],
         "warnings": []
@@ -266,7 +393,7 @@
         "case_id": "EVAL-14",
         "expected_outcome": 0,
         "predicted_outcome": 0,
-        "lead_score": 17,
+        "lead_score": 8,
         "lead_category": "Cold",
         "next_action": "Follow up in 3 days",
         "reasons": [
@@ -280,13 +407,13 @@
         "case_id": "EVAL-15",
         "expected_outcome": 0,
         "predicted_outcome": 0,
-        "lead_score": 26,
+        "lead_score": 16,
         "lead_category": "Cold",
         "next_action": "Follow up in 3 days",
         "reasons": [
           "Delayed response time (30.0 hrs) reduced conversion probability",
           "Limited follow-up engagement (1 follow-up) reduced the score",
-          "Course selection (Digital Marketing) had a modest negative impact on conversion"
+          "Location (Other) slightly lowered predicted conversion probability"
         ],
         "warnings": []
       },
@@ -294,13 +421,13 @@
         "case_id": "EVAL-16",
         "expected_outcome": 0,
         "predicted_outcome": 0,
-        "lead_score": 29,
+        "lead_score": 13,
         "lead_category": "Cold",
         "next_action": "Follow up in 3 days",
         "reasons": [
           "Delayed response time (28.0 hrs) reduced conversion probability",
           "Instagram source lowered conversion probability relative to direct channels",
-          "Course demand (AI/ML) positively contributed to the score"
+          "Excessive follow-ups (7) without enrollment lowered conversion odds"
         ],
         "warnings": []
       },
@@ -308,13 +435,13 @@
         "case_id": "EVAL-17",
         "expected_outcome": 0,
         "predicted_outcome": 0,
-        "lead_score": 22,
+        "lead_score": 12,
         "lead_category": "Cold",
         "next_action": "Follow up in 3 days",
         "reasons": [
           "Delayed response time (20.0 hrs) reduced conversion probability",
           "Instagram source lowered conversion probability relative to direct channels",
-          "Course selection (Java) had a modest negative impact on conversion"
+          "Excessive follow-ups (6) without enrollment lowered conversion odds"
         ],
         "warnings": []
       },
@@ -322,12 +449,12 @@
         "case_id": "EVAL-18",
         "expected_outcome": 0,
         "predicted_outcome": 0,
-        "lead_score": 21,
+        "lead_score": 8,
         "lead_category": "Cold",
         "next_action": "Follow up in 3 days",
         "reasons": [
-          "Delayed response time (16.0 hrs) reduced conversion probability",
           "Zero follow-ups recorded so far reduced the score",
+          "Delayed response time (16.0 hrs) reduced conversion probability",
           "Facebook source lowered conversion probability relative to direct channels"
         ],
         "warnings": []
@@ -336,7 +463,7 @@
         "case_id": "EVAL-19",
         "expected_outcome": 0,
         "predicted_outcome": 0,
-        "lead_score": 21,
+        "lead_score": 9,
         "lead_category": "Cold",
         "next_action": "Follow up in 3 days",
         "reasons": [
@@ -350,13 +477,13 @@
         "case_id": "EVAL-20",
         "expected_outcome": 0,
         "predicted_outcome": 0,
-        "lead_score": 32,
+        "lead_score": 14,
         "lead_category": "Cold",
         "next_action": "Follow up in 3 days",
         "reasons": [
           "Delayed response time (40.0 hrs) reduced conversion probability",
-          "Location (Other) slightly lowered predicted conversion probability",
-          "Course selection (Digital Marketing) had a modest negative impact on conversion"
+          "Excessive follow-ups (7) without enrollment lowered conversion odds",
+          "Location (Other) slightly lowered predicted conversion probability"
         ],
         "warnings": []
       },
@@ -364,12 +491,12 @@
         "case_id": "EVAL-21",
         "expected_outcome": 1,
         "predicted_outcome": 1,
-        "lead_score": 63,
+        "lead_score": 68,
         "lead_category": "Warm",
         "next_action": "Send fee details",
         "reasons": [
-          "Course demand (AI/ML) positively contributed to the score",
           "Follow-up engagement (2 follow-ups) positively influenced the score",
+          "Course demand (AI/ML) positively contributed to the score",
           "Fast response time (3.5 hrs) increased the lead score"
         ],
         "warnings": []
@@ -378,13 +505,13 @@
         "case_id": "EVAL-22",
         "expected_outcome": 1,
         "predicted_outcome": 1,
-        "lead_score": 55,
+        "lead_score": 54,
         "lead_category": "Warm",
         "next_action": "Send fee details",
         "reasons": [
-          "Location (Chennai) slightly lowered predicted conversion probability",
           "Follow-up engagement (2 follow-ups) positively influenced the score",
-          "Website source positively influenced the conversion score"
+          "Location (Chennai) slightly lowered predicted conversion probability",
+          "Fast response time (3.0 hrs) increased the lead score"
         ],
         "warnings": []
       },
@@ -392,7 +519,7 @@
         "case_id": "EVAL-23",
         "expected_outcome": 1,
         "predicted_outcome": 1,
-        "lead_score": 64,
+        "lead_score": 68,
         "lead_category": "Warm",
         "next_action": "Send fee details",
         "reasons": [
@@ -406,12 +533,12 @@
         "case_id": "EVAL-24",
         "expected_outcome": 0,
         "predicted_outcome": 0,
-        "lead_score": 45,
+        "lead_score": 43,
         "lead_category": "Cold",
         "next_action": "Follow up in 3 days",
         "reasons": [
-          "Limited follow-up engagement (1 follow-up) reduced the score",
           "Delayed response time (8.0 hrs) reduced conversion probability",
+          "Limited follow-up engagement (1 follow-up) reduced the score",
           "Location (Hyderabad) positively influenced enrollment likelihood"
         ],
         "warnings": []
@@ -420,7 +547,7 @@
         "case_id": "EVAL-25",
         "expected_outcome": 0,
         "predicted_outcome": 0,
-        "lead_score": 36,
+        "lead_score": 31,
         "lead_category": "Cold",
         "next_action": "Follow up in 3 days",
         "reasons": [
@@ -434,13 +561,13 @@
         "case_id": "EVAL-26",
         "expected_outcome": 1,
         "predicted_outcome": 1,
-        "lead_score": 75,
+        "lead_score": 77,
         "lead_category": "Warm",
         "next_action": "Send fee details",
         "reasons": [
+          "Zero follow-ups recorded so far reduced the score",
           "Fast response time (0.0 hrs) increased the lead score",
-          "Walk-in source positively influenced the conversion score",
-          "Zero follow-ups recorded so far reduced the score"
+          "Walk-in source positively influenced the conversion score"
         ],
         "warnings": []
       },
@@ -448,13 +575,13 @@
         "case_id": "EVAL-27",
         "expected_outcome": 0,
         "predicted_outcome": 0,
-        "lead_score": 13,
+        "lead_score": 4,
         "lead_category": "Cold",
         "next_action": "Follow up in 3 days",
         "reasons": [
-          "Instagram source lowered conversion probability relative to direct channels",
+          "Zero follow-ups recorded so far reduced the score",
           "Delayed response time (720.0 hrs) reduced conversion probability",
-          "Zero follow-ups recorded so far reduced the score"
+          "Instagram source lowered conversion probability relative to direct channels"
         ],
         "warnings": []
       },
@@ -462,7 +589,7 @@
         "case_id": "EVAL-28",
         "expected_outcome": 1,
         "predicted_outcome": 1,
-        "lead_score": 86,
+        "lead_score": 93,
         "lead_category": "Hot",
         "next_action": "Call today",
         "reasons": [
@@ -478,13 +605,13 @@
         "case_id": "EVAL-29",
         "expected_outcome": 1,
         "predicted_outcome": 1,
-        "lead_score": 79,
-        "lead_category": "Warm",
-        "next_action": "Send fee details",
+        "lead_score": 86,
+        "lead_category": "Hot",
+        "next_action": "Call today",
         "reasons": [
           "Fast response time (1.0 hrs) increased the lead score",
           "Follow-up engagement (3 follow-ups) positively influenced the score",
-          "Location (Hyderabad) positively influenced enrollment likelihood"
+          "LinkedIn source lowered conversion probability relative to direct channels"
         ],
         "warnings": [
           "Unseen source 'LinkedIn' handled via fallback encoding."
@@ -494,7 +621,7 @@
         "case_id": "EVAL-30",
         "expected_outcome": 1,
         "predicted_outcome": 1,
-        "lead_score": 88,
+        "lead_score": 91,
         "lead_category": "Hot",
         "next_action": "Call today",
         "reasons": [
@@ -508,11 +635,463 @@
       }
     ]
   },
+  "model_comparison_15": {
+    "cv_5fold_1600": [
+      {
+        "model": "Logistic Regression (baseline)",
+        "stage": "Baseline (Raw)",
+        "is_production": false,
+        "accuracy": 0.6713,
+        "precision": 0.6879,
+        "recall": 0.7212,
+        "f1_score": 0.7042,
+        "roc_auc": 0.7286,
+        "pr_auc": 0.7494,
+        "brier_score": 0.2104,
+        "precision_at_10pct": null,
+        "precision_at_20pct": null,
+        "lift_at_10pct": null,
+        "lift_at_20pct": null,
+        "latency_ms": null
+      },
+      {
+        "model": "Random Forest (baseline)",
+        "stage": "Baseline (Raw)",
+        "is_production": false,
+        "accuracy": 0.6963,
+        "precision": 0.7161,
+        "recall": 0.7293,
+        "f1_score": 0.7226,
+        "roc_auc": 0.7581,
+        "pr_auc": 0.7776,
+        "brier_score": 0.2002,
+        "precision_at_10pct": null,
+        "precision_at_20pct": null,
+        "lift_at_10pct": null,
+        "lift_at_20pct": null,
+        "latency_ms": 67.47
+      },
+      {
+        "model": "Extra Trees",
+        "stage": "Baseline (Raw)",
+        "is_production": false,
+        "accuracy": 0.6731,
+        "precision": 0.6954,
+        "recall": 0.7074,
+        "f1_score": 0.7013,
+        "roc_auc": 0.7317,
+        "pr_auc": 0.7497,
+        "brier_score": 0.2093,
+        "precision_at_10pct": null,
+        "precision_at_20pct": null,
+        "lift_at_10pct": null,
+        "lift_at_20pct": null,
+        "latency_ms": null
+      },
+      {
+        "model": "Gradient Boosting",
+        "stage": "Baseline (Raw)",
+        "is_production": false,
+        "accuracy": 0.7056,
+        "precision": 0.729,
+        "recall": 0.7281,
+        "f1_score": 0.7285,
+        "roc_auc": 0.7557,
+        "pr_auc": 0.7616,
+        "brier_score": 0.1996,
+        "precision_at_10pct": null,
+        "precision_at_20pct": null,
+        "lift_at_10pct": null,
+        "lift_at_20pct": null,
+        "latency_ms": null
+      },
+      {
+        "model": "XGBoost",
+        "stage": "Baseline (Raw)",
+        "is_production": false,
+        "accuracy": 0.6994,
+        "precision": 0.7201,
+        "recall": 0.7293,
+        "f1_score": 0.7247,
+        "roc_auc": 0.7584,
+        "pr_auc": 0.7732,
+        "brier_score": 0.1991,
+        "precision_at_10pct": null,
+        "precision_at_20pct": null,
+        "lift_at_10pct": null,
+        "lift_at_20pct": null,
+        "latency_ms": null
+      },
+      {
+        "model": "LightGBM",
+        "stage": "Baseline (Raw)",
+        "is_production": false,
+        "accuracy": 0.6863,
+        "precision": 0.7042,
+        "recall": 0.727,
+        "f1_score": 0.7154,
+        "roc_auc": 0.7415,
+        "pr_auc": 0.7599,
+        "brier_score": 0.2084,
+        "precision_at_10pct": null,
+        "precision_at_20pct": null,
+        "lift_at_10pct": null,
+        "lift_at_20pct": null,
+        "latency_ms": null
+      },
+      {
+        "model": "CatBoost",
+        "stage": "Baseline (Raw)",
+        "is_production": false,
+        "accuracy": 0.7013,
+        "precision": 0.7247,
+        "recall": 0.7247,
+        "f1_score": 0.7247,
+        "roc_auc": 0.762,
+        "pr_auc": 0.7706,
+        "brier_score": 0.1974,
+        "precision_at_10pct": null,
+        "precision_at_20pct": null,
+        "lift_at_10pct": null,
+        "lift_at_20pct": null,
+        "latency_ms": null
+      },
+      {
+        "model": "HistGradientBoosting",
+        "stage": "Baseline (Raw)",
+        "is_production": false,
+        "accuracy": 0.6844,
+        "precision": 0.7019,
+        "recall": 0.727,
+        "f1_score": 0.7142,
+        "roc_auc": 0.7394,
+        "pr_auc": 0.7604,
+        "brier_score": 0.2097,
+        "precision_at_10pct": null,
+        "precision_at_20pct": null,
+        "lift_at_10pct": null,
+        "lift_at_20pct": null,
+        "latency_ms": null
+      },
+      {
+        "model": "Optimized Logistic Regression",
+        "stage": "Engineered + Tuned",
+        "is_production": false,
+        "accuracy": 0.7125,
+        "precision": 0.7317,
+        "recall": 0.7431,
+        "f1_score": 0.7371,
+        "roc_auc": 0.7708,
+        "pr_auc": 0.7904,
+        "brier_score": 0.1945,
+        "precision_at_10pct": 0.875,
+        "precision_at_20pct": 0.85,
+        "lift_at_10pct": 1.613,
+        "lift_at_20pct": 1.5669,
+        "latency_ms": 5.893
+      },
+      {
+        "model": "Tuned CatBoost",
+        "stage": "Engineered + Tuned",
+        "is_production": false,
+        "accuracy": 0.7081,
+        "precision": 0.7303,
+        "recall": 0.7339,
+        "f1_score": 0.7318,
+        "roc_auc": 0.7661,
+        "pr_auc": 0.7847,
+        "brier_score": 0.1967,
+        "precision_at_10pct": 0.8812,
+        "precision_at_20pct": 0.8531,
+        "lift_at_10pct": 1.6246,
+        "lift_at_20pct": 1.5727,
+        "latency_ms": 9.409
+      },
+      {
+        "model": "Spline Logistic Regression",
+        "stage": "Selected Production",
+        "is_production": true,
+        "accuracy": 0.7144,
+        "precision": 0.734,
+        "recall": 0.7443,
+        "f1_score": 0.7388,
+        "roc_auc": 0.7727,
+        "pr_auc": 0.7934,
+        "brier_score": 0.1938,
+        "precision_at_10pct": 0.8812,
+        "precision_at_20pct": 0.8438,
+        "lift_at_10pct": 1.6245,
+        "lift_at_20pct": 1.5553,
+        "latency_ms": 6.798
+      },
+      {
+        "model": "LR + CatBoost",
+        "stage": "Ensemble",
+        "is_production": false,
+        "accuracy": 0.7113,
+        "precision": 0.7306,
+        "recall": 0.742,
+        "f1_score": 0.7361,
+        "roc_auc": 0.7716,
+        "pr_auc": 0.7916,
+        "brier_score": 0.194,
+        "precision_at_10pct": 0.8812,
+        "precision_at_20pct": 0.85,
+        "lift_at_10pct": 1.6245,
+        "lift_at_20pct": 1.5669,
+        "latency_ms": 13.482
+      },
+      {
+        "model": "LR + Gradient Boosting",
+        "stage": "Ensemble",
+        "is_production": false,
+        "accuracy": 0.7144,
+        "precision": 0.7353,
+        "recall": 0.7408,
+        "f1_score": 0.7379,
+        "roc_auc": 0.7725,
+        "pr_auc": 0.7921,
+        "brier_score": 0.1939,
+        "precision_at_10pct": 0.8938,
+        "precision_at_20pct": 0.8531,
+        "lift_at_10pct": 1.6475,
+        "lift_at_20pct": 1.5727,
+        "latency_ms": 16.179
+      },
+      {
+        "model": "LR + CatBoost + XGBoost",
+        "stage": "Ensemble",
+        "is_production": false,
+        "accuracy": 0.7119,
+        "precision": 0.7319,
+        "recall": 0.7408,
+        "f1_score": 0.7362,
+        "roc_auc": 0.7719,
+        "pr_auc": 0.7922,
+        "brier_score": 0.194,
+        "precision_at_10pct": 0.8938,
+        "precision_at_20pct": 0.8562,
+        "lift_at_10pct": 1.6475,
+        "lift_at_20pct": 1.5784,
+        "latency_ms": 32.354
+      },
+      {
+        "model": "Stacking Ensemble",
+        "stage": "Ensemble",
+        "is_production": false,
+        "accuracy": 0.7175,
+        "precision": 0.7347,
+        "recall": 0.7512,
+        "f1_score": 0.7427,
+        "roc_auc": 0.7707,
+        "pr_auc": 0.7912,
+        "brier_score": 0.1947,
+        "precision_at_10pct": 0.875,
+        "precision_at_20pct": 0.8625,
+        "lift_at_10pct": 1.613,
+        "lift_at_20pct": 1.5899,
+        "latency_ms": 28.888
+      }
+    ],
+    "holdout_400": [
+      {
+        "model": "Random Forest (baseline)",
+        "stage": "Baseline (Raw)",
+        "is_production": false,
+        "accuracy": 0.665,
+        "precision": 0.7219,
+        "recall": 0.6221,
+        "f1_score": 0.6683,
+        "roc_auc": 0.7442,
+        "pr_auc": 0.777,
+        "brier_score": 0.207,
+        "precision_at_10pct": 0.9,
+        "precision_at_20pct": 0.825,
+        "lift_at_10pct": 1.659,
+        "lift_at_20pct": 1.521,
+        "latency_ms": 67.47
+      },
+      {
+        "model": "Optimized Logistic Regression",
+        "stage": "Engineered + Tuned",
+        "is_production": false,
+        "accuracy": 0.685,
+        "precision": 0.7333,
+        "recall": 0.659,
+        "f1_score": 0.6942,
+        "roc_auc": 0.7574,
+        "pr_auc": 0.7943,
+        "brier_score": 0.1992,
+        "precision_at_10pct": null,
+        "precision_at_20pct": null,
+        "lift_at_10pct": null,
+        "lift_at_20pct": null,
+        "latency_ms": 13.62
+      },
+      {
+        "model": "Spline Logistic Regression",
+        "stage": "Selected Production",
+        "is_production": true,
+        "accuracy": 0.6825,
+        "precision": 0.7273,
+        "recall": 0.6636,
+        "f1_score": 0.694,
+        "roc_auc": 0.7583,
+        "pr_auc": 0.796,
+        "brier_score": 0.1988,
+        "precision_at_10pct": 0.95,
+        "precision_at_20pct": 0.8625,
+        "lift_at_10pct": 1.751,
+        "lift_at_20pct": 1.59,
+        "latency_ms": 6.798
+      }
+    ],
+    "confirmation_seed7777_2000": [
+      {
+        "model": "Random Forest (baseline)",
+        "stage": "Baseline (Raw)",
+        "is_production": false,
+        "accuracy": 0.691,
+        "precision": 0.7079,
+        "recall": 0.6985,
+        "f1_score": 0.7032,
+        "roc_auc": 0.7534,
+        "pr_auc": 0.7523,
+        "brier_score": 0.2027,
+        "precision_at_10pct": 0.855,
+        "precision_at_20pct": 0.8125,
+        "lift_at_10pct": 1.632,
+        "lift_at_20pct": 1.551,
+        "latency_ms": 67.47
+      },
+      {
+        "model": "Optimized Logistic Regression",
+        "stage": "Engineered + Tuned",
+        "is_production": false,
+        "accuracy": 0.708,
+        "precision": 0.7156,
+        "recall": 0.7347,
+        "f1_score": 0.725,
+        "roc_auc": 0.7653,
+        "pr_auc": 0.7665,
+        "brier_score": 0.1968,
+        "precision_at_10pct": 0.88,
+        "precision_at_20pct": 0.835,
+        "lift_at_10pct": 1.6794,
+        "lift_at_20pct": 1.5935,
+        "latency_ms": 5.893
+      },
+      {
+        "model": "Tuned CatBoost",
+        "stage": "Engineered + Tuned",
+        "is_production": false,
+        "accuracy": 0.6975,
+        "precision": 0.71,
+        "recall": 0.7147,
+        "f1_score": 0.7123,
+        "roc_auc": 0.756,
+        "pr_auc": 0.7533,
+        "brier_score": 0.2009,
+        "precision_at_10pct": 0.835,
+        "precision_at_20pct": 0.8175,
+        "lift_at_10pct": 1.5935,
+        "lift_at_20pct": 1.5601,
+        "latency_ms": 9.409
+      },
+      {
+        "model": "Spline Logistic Regression",
+        "stage": "Selected Production",
+        "is_production": true,
+        "accuracy": 0.703,
+        "precision": 0.711,
+        "recall": 0.73,
+        "f1_score": 0.7203,
+        "roc_auc": 0.7668,
+        "pr_auc": 0.7677,
+        "brier_score": 0.1964,
+        "precision_at_10pct": 0.875,
+        "precision_at_20pct": 0.8475,
+        "lift_at_10pct": 1.6698,
+        "lift_at_20pct": 1.6174,
+        "latency_ms": 6.798
+      },
+      {
+        "model": "LR + CatBoost",
+        "stage": "Ensemble",
+        "is_production": false,
+        "accuracy": 0.702,
+        "precision": 0.7128,
+        "recall": 0.7223,
+        "f1_score": 0.7175,
+        "roc_auc": 0.765,
+        "pr_auc": 0.7646,
+        "brier_score": 0.197,
+        "precision_at_10pct": 0.89,
+        "precision_at_20pct": 0.8325,
+        "lift_at_10pct": 1.6985,
+        "lift_at_20pct": 1.5887,
+        "latency_ms": 13.482
+      },
+      {
+        "model": "LR + Gradient Boosting",
+        "stage": "Ensemble",
+        "is_production": false,
+        "accuracy": 0.703,
+        "precision": 0.7129,
+        "recall": 0.7252,
+        "f1_score": 0.719,
+        "roc_auc": 0.7642,
+        "pr_auc": 0.7649,
+        "brier_score": 0.1975,
+        "precision_at_10pct": 0.87,
+        "precision_at_20pct": 0.835,
+        "lift_at_10pct": 1.6603,
+        "lift_at_20pct": 1.5935,
+        "latency_ms": 16.179
+      },
+      {
+        "model": "LR + CatBoost + XGBoost",
+        "stage": "Ensemble",
+        "is_production": false,
+        "accuracy": 0.704,
+        "precision": 0.7147,
+        "recall": 0.7242,
+        "f1_score": 0.7194,
+        "roc_auc": 0.7648,
+        "pr_auc": 0.7651,
+        "brier_score": 0.1972,
+        "precision_at_10pct": 0.89,
+        "precision_at_20pct": 0.8325,
+        "lift_at_10pct": 1.6985,
+        "lift_at_20pct": 1.5887,
+        "latency_ms": 32.354
+      },
+      {
+        "model": "Stacking Ensemble",
+        "stage": "Ensemble",
+        "is_production": false,
+        "accuracy": 0.7025,
+        "precision": 0.7123,
+        "recall": 0.7252,
+        "f1_score": 0.7187,
+        "roc_auc": 0.7633,
+        "pr_auc": 0.7627,
+        "brier_score": 0.1978,
+        "precision_at_10pct": 0.88,
+        "precision_at_20pct": 0.8325,
+        "lift_at_10pct": 1.6794,
+        "lift_at_20pct": 1.5887,
+        "latency_ms": 28.888
+      }
+    ],
+    "selection_rationale": "Spline Logistic Regression was selected as the production model over Stacking Ensemble (which achieved slightly higher 5-fold CV accuracy: 0.7175 vs. 0.7144) because Spline LR achieved higher CV ROC-AUC (0.7727 vs. 0.7707), higher untouched seed-7777 ROC-AUC (0.7668 vs. 0.7633), superior probability calibration (Brier 0.1938 vs. 0.1947 CV; 0.1964 vs. 0.1978 confirmation), 4.2\u00d7 lower inference latency (6.80 ms vs. 28.89 ms), zero extra tree/boosting dependencies (no CatBoost/XGBoost in production), and exact additive log-odds explainability."
+  },
   "performance_and_cost": {
     "external_llm_api_cost_per_100_requests_usd": 0.0,
-    "avg_prediction_latency_ms": 76.695,
-    "approx_throughput_req_per_sec": 13.0,
-    "estimated_infra_cost_per_100_requests_usd": 2.071e-05,
+    "avg_prediction_latency_ms": 84.189,
+    "approx_throughput_req_per_sec": 11.9,
+    "estimated_infra_cost_per_100_requests_usd": 2.274e-05,
+    "process_memory_mb": 11.4,
     "infra_assumption": "Single-instance CPU hosting at $7/month ($0.0000027/sec) running sequentially"
   }
 }

@@ -249,7 +249,7 @@ def show_lead_detail_dialog(lead: dict) -> None:
         f"**Source:** `{lead['source']}` · **Location:** `{lead['location']}` · "
         f"**Response Time:** `{lead['response_time_hours']} hrs` · **Follow-ups:** `{int(lead['number_of_followups'])}`"
     )
-    st.markdown("**Top 3 SHAP Prediction Reasons:**")
+    st.markdown("**Top 3 Additive Log-Odds Reasons:**")
     for idx, r in enumerate(lead["reasons"], start=1):
         st.markdown(f"{idx}. {r}")
     outcome_label = "Joined (1)" if int(lead["actual_outcome"]) == 1 else "Not Joined (0)"

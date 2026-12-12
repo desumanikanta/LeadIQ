@@ -28,4 +28,4 @@ flowchart LR
 
 - **No LLM Dependency**: Zero external API keys or per-token costs; deterministic, low-latency local inference.
 - **No Data Leakage**: All features (`course`, `source`, `response_time_hours`, `number_of_followups`, `location`) are known at scoring time; the 20% holdout test set is never touched during model selection.
-- **Mathematically Faithful Explanations**: Uses exact coefficient log-odds contributions (Logistic Regression) or SHAP TreeExplainer (Random Forest), grouped back to original feature names.
+- **Mathematically Faithful Explanations**: Uses exact additive log-odds contributions (`(x - baseline) * coef`) over `SplineTransformer` basis functions, one-hot categoricals, binary indicators, and `source × course` interactions, aggregated back to the 5 original features.
