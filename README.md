@@ -1,206 +1,410 @@
 
-# LeadIQ — Intelligent Student Enquiry Scoring System
+<div align="center">
 
-![Python](https://img.shields.io/badge/Python-3.11-blue)
-![FastAPI](https://img.shields.io/badge/FastAPI-Backend-009688)
-![Streamlit](https://img.shields.io/badge/Streamlit-Dashboard-FF4B4B)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-Machine%20Learning-orange)
-![Tests](https://img.shields.io/badge/Tests-14%2F14%20Passed-brightgreen)
-![Deployment](https://img.shields.io/badge/Deployment-Live-brightgreen)
-![Models](https://img.shields.io/badge/Models%20Evaluated-15-purple)
+# ◈ LeadIQ
 
-**4ARKS AI/ML Engineer Intern Take-Home Assignment | Task AI-C**
+### Intelligent Student Enquiry Scoring System
 
-LeadIQ is an end-to-end machine learning application designed to help coaching institutes identify high-potential student enquiries, prioritize counselor outreach, and make data-driven enrollment decisions.
+**Predict Enrollment · Explain Every Score · Prioritize the Next Action**
 
-The system predicts enrollment probability, generates a **0–100 Lead Score**, provides **three explainable feature-level reasons**, and recommends the next best action.
+[![Live Demo](https://img.shields.io/badge/Launch%20Live%20Demo-6366F1?style=for-the-badge&logo=streamlit&logoColor=white)](https://leadiq-gxsfo5uelcyffshcnh9rrq.streamlit.app/)
+[![API Docs](https://img.shields.io/badge/Explore%20API-009688?style=for-the-badge&logo=fastapi&logoColor=white)](https://leadiq-api.onrender.com/docs)
+[![Evaluation](https://img.shields.io/badge/Evaluation%20Report-334155?style=for-the-badge&logo=readthedocs&logoColor=white)](reports/evaluation_report.md)
+
+<br/>
+
+![Python](https://img.shields.io/badge/Python-3.11-3776AB?style=flat-square&logo=python&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-ML-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-REST-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-UI-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![Plotly](https://img.shields.io/badge/Plotly-Analytics-3F4F75?style=flat-square&logo=plotly)
+![Tests](https://img.shields.io/badge/Tests-14%2F14-16A34A?style=flat-square)
+![Models](https://img.shields.io/badge/Models-15-7C3AED?style=flat-square)
+![Render](https://img.shields.io/badge/Render-Deployed-46E3B7?style=flat-square&logo=render)
+
+*4ARKS AI/ML Engineer Intern Take-Home Assignment · Task AI-C*
+
+</div>
 
 ---
 
-## Live Application
+## ✨ Overview
 
-| Service | Link |
+**LeadIQ** is an end-to-end machine learning application that helps coaching institutes identify high-potential student enquiries, prioritize counselor outreach, and make data-driven enrollment decisions.
+
+The system transforms enquiry information into an actionable enrollment prediction with a **0–100 lead score**, **three explainable feature-level reasons**, and a **recommended next action**.
+
+<table>
+<tr>
+<td align="center" width="25%">
+<h2>2,000</h2>
+Synthetic Enquiries
+</td>
+<td align="center" width="25%">
+<h2>15</h2>
+Models Evaluated
+</td>
+<td align="center" width="25%">
+<h2>87.50%</h2>
+Top-Decile Precision¹
+</td>
+<td align="center" width="25%">
+<h2>0.7668</h2>
+ROC-AUC¹
+</td>
+</tr>
+<tr>
+<td align="center">
+<h2>70.30%</h2>
+Confirmation Accuracy¹
+</td>
+<td align="center">
+<h2>38.31 ms</h2>
+Predictor Latency
+</td>
+<td align="center">
+<h2>14/14</h2>
+Tests Passed
+</td>
+<td align="center">
+<h2>$0.00</h2>
+External LLM Cost / 100 Requests
+</td>
+</tr>
+</table>
+
+<sub>¹ Independent synthetic confirmation dataset, seed 7777, n=2,000. These results do not establish real-world generalization.</sub>
+
+<br/>
+
+<div align="center">
+<img src="reports/figures/aurora_overview.png" alt="LeadIQ Dashboard" width="100%"/>
+</div>
+
+> [!NOTE]
+> LeadIQ uses synthetic, non-PII data. The application is a machine learning demonstration prototype and does not process real student records.
+
+---
+
+## 📑 Navigation
+
+<div align="center">
+
+[Live Demo](#-live-application) ·
+[Features](#-key-features) ·
+[Dashboard](#-dashboard-showcase) ·
+[Architecture](#-system-architecture) ·
+[Dataset](#-dataset) ·
+[Models](#-model-comparison) ·
+[Evaluation](#-evaluation-results) ·
+[API](#-rest-api) ·
+[Installation](#-getting-started)
+
+</div>
+
+---
+
+## 🌐 Live Application
+
+| Service | Access |
 |---|---|
-| Interactive Dashboard | [Launch LeadIQ](https://leadiq-gxsfo5uelcyffshcnh9rrq.streamlit.app/) |
-| FastAPI Backend | [Backend API](https://leadiq-api.onrender.com) |
-| Swagger Documentation | [API Documentation](https://leadiq-api.onrender.com/docs) |
-| Health Check | [API Health](https://leadiq-api.onrender.com/health) |
-| Evaluation Report | [View Report](reports/evaluation_report.md) |
-| Optimization Report | [View Experiments](reports/model_optimization_report.md) |
-| Final Model Comparison | [View Final Experiments](reports/final_controlled_report.md) |
+| 🖥️ Interactive Dashboard | [Launch LeadIQ](https://leadiq-gxsfo5uelcyffshcnh9rrq.streamlit.app/) |
+| ⚡ FastAPI Backend | [Backend Service](https://leadiq-api.onrender.com) |
+| 📘 Swagger Documentation | [Explore API](https://leadiq-api.onrender.com/docs) |
+| 💚 Health Check | [Check Service Health](https://leadiq-api.onrender.com/health) |
+| 📊 Evaluation Report | [View Report](reports/evaluation_report.md) |
+| 🧪 Optimization Experiments | [View Experiments](reports/model_optimization_report.md) |
+| 🏆 Final Model Comparison | [View Final Experiments](reports/final_controlled_report.md) |
 
-> The backend is hosted on Render's free tier. Initial requests after inactivity may experience cold-start delays.
-
----
-
-## Project Highlights
-
-| Metric | Result |
-|---|---:|
-| Original Synthetic Enquiries | 2,000 |
-| Model Variants Evaluated | 15 |
-| Selected Model | Spline Logistic Regression |
-| Cross-Validation Accuracy | 71.44% |
-| Independent Confirmation Accuracy | 70.30% |
-| Independent ROC-AUC | 0.7668 |
-| Precision@Top 10% | 87.50% |
-| Precision@Top 20% | 84.75% |
-| Complete Prediction Latency | 38.307 ms |
-| Automated Tests | 14/14 Passed |
-| External LLM API Cost | $0.00 |
-
-All evaluation datasets are synthetic and contain no real student personal information.
+> [!TIP]
+> The backend is hosted on Render's free tier. The first request after inactivity may take longer due to a cold start.
 
 ---
 
-## Problem Statement
+## 🎯 Problem Statement
 
-Coaching institutes receive enquiries from multiple channels, including social media, referrals and walk-ins.
+Coaching institutes receive student enquiries from multiple channels, including Instagram, referrals and walk-ins.
 
-Treating every enquiry equally can result in:
+Treating every enquiry equally can result in delayed responses, inefficient counselor allocation and missed enrollment opportunities.
 
-- Delayed responses to high-potential students.
-- Inefficient allocation of counselor time.
-- Missed enrollment opportunities.
-- Inconsistent follow-up decisions.
+LeadIQ addresses this problem through intelligent lead prioritization.
 
-LeadIQ addresses these challenges through predictive lead scoring, explainable recommendations and an interactive lead management dashboard.
-
----
-
-## Key Features
-
-- Reproducible synthetic dataset generation.
-- Automated exploratory data analysis.
-- Comparison of 15 machine learning model variants.
-- Hyperparameter optimization and feature engineering.
-- Explainable enrollment probability predictions.
-- Lead scores ranging from 0 to 100.
-- Three feature-level prediction reasons.
-- Automated next-action recommendations.
-- Single and batch prediction APIs.
-- Interactive lead management dashboard.
-- CSV-based batch scoring.
-- Model performance and ranking analytics.
-- Input validation and structured logging.
-- Light and dark dashboard themes.
-- Cloud deployment and release rollback support.
+<table>
+<tr>
+<th>Traditional Approach</th>
+<th>LeadIQ Approach</th>
+</tr>
+<tr>
+<td>Manual lead prioritization</td>
+<td>ML-powered enrollment scoring</td>
+</tr>
+<tr>
+<td>Subjective counselor decisions</td>
+<td>Feature-level explanations</td>
+</tr>
+<tr>
+<td>Identical follow-up strategy</td>
+<td>Score-based next actions</td>
+</tr>
+<tr>
+<td>Limited performance visibility</td>
+<td>Interactive analytics and evaluation</td>
+</tr>
+</table>
 
 ---
 
-## Dashboard Preview
+## 🚀 Key Features
 
-### Overview
+<table>
+<tr>
+<td width="50%">
 
-![LeadIQ Overview](reports/figures/aurora_overview.png)
+### 🎯 Intelligent Lead Scoring
 
-### Score a Lead
+Predict enrollment probability and generate a normalized 0–100 lead score.
 
-![Lead Scoring](reports/figures/aurora_score_lead.png)
+</td>
+<td width="50%">
 
-### Lead Management
+### 🧠 Explainable Machine Learning
 
-![Lead Management](reports/figures/aurora_lead_management.png)
+Provide three feature-level reasons using additive log-odds attribution.
 
-### Analytics
+</td>
+</tr>
+<tr>
+<td>
 
-![Analytics](reports/figures/aurora_analytics.png)
+### ⚡ Next Best Action
 
-### Model Performance
+Recommend immediate calls, fee details or scheduled follow-ups.
 
-![Model Performance](reports/figures/aurora_model_performance.png)
+</td>
+<td>
 
-### 15-Model Comparison
+### 📊 Advanced Analytics
 
-![Model Comparison](reports/figures/aurora_model_comparison_15.png)
+Explore conversion trends, lead distributions and model performance.
+
+</td>
+</tr>
+<tr>
+<td>
+
+### 🧪 15-Model Experimentation
+
+Compare classification models, ensembles and optimized pipelines.
+
+</td>
+<td>
+
+### 📁 Batch Lead Scoring
+
+Process multiple enquiries through CSV uploads and REST API requests.
+
+</td>
+</tr>
+<tr>
+<td>
+
+### 🎨 Aurora Dashboard
+
+Modern glassmorphism-inspired interface with light and dark themes.
+
+</td>
+<td>
+
+### ☁️ Cloud Deployment
+
+FastAPI backend and Streamlit frontend with health checks and rollback support.
+
+</td>
+</tr>
+</table>
 
 ---
 
-## Technology Stack
+## 🖥️ Dashboard Showcase
+
+LeadIQ features five interactive pages with a dedicated model comparison section.
+
+<table>
+<tr>
+<td width="50%" align="center">
+<strong>01 — Overview</strong>
+<br/><br/>
+<a href="reports/figures/aurora_overview.png">
+<img src="reports/figures/aurora_overview.png" width="100%" alt="Overview"/>
+</a>
+</td>
+<td width="50%" align="center">
+<strong>02 — Score a Lead</strong>
+<br/><br/>
+<a href="reports/figures/aurora_score_lead.png">
+<img src="reports/figures/aurora_score_lead.png" width="100%" alt="Lead Scoring"/>
+</a>
+</td>
+</tr>
+<tr>
+<td align="center">
+<strong>03 — Lead Management</strong>
+<br/><br/>
+<a href="reports/figures/aurora_lead_management.png">
+<img src="reports/figures/aurora_lead_management.png" width="100%" alt="Lead Management"/>
+</a>
+</td>
+<td align="center">
+<strong>04 — Analytics</strong>
+<br/><br/>
+<a href="reports/figures/aurora_analytics.png">
+<img src="reports/figures/aurora_analytics.png" width="100%" alt="Analytics"/>
+</a>
+</td>
+</tr>
+<tr>
+<td align="center">
+<strong>05 — Model Performance</strong>
+<br/><br/>
+<a href="reports/figures/aurora_model_performance.png">
+<img src="reports/figures/aurora_model_performance.png" width="100%" alt="Model Performance"/>
+</a>
+</td>
+<td align="center">
+<strong>06 — Model Comparison</strong>
+<br/><br/>
+<a href="reports/figures/aurora_model_comparison_15.png">
+<img src="reports/figures/aurora_model_comparison_15.png" width="100%" alt="Model Comparison"/>
+</a>
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+[![Launch Dashboard](https://img.shields.io/badge/Experience%20LeadIQ-Live%20Dashboard-6366F1?style=for-the-badge&logo=streamlit&logoColor=white)](https://leadiq-gxsfo5uelcyffshcnh9rrq.streamlit.app/)
+
+</div>
+
+---
+
+## 🛠️ Technology Stack
+
+<div align="center">
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+</div>
 
 | Layer | Technologies |
 |---|---|
-| Programming | Python |
 | Machine Learning | Scikit-learn |
-| Data Processing | Pandas, NumPy |
-| Experimentation | XGBoost, LightGBM, CatBoost |
+| Experimental Models | XGBoost, LightGBM, CatBoost |
 | Feature Engineering | SplineTransformer, OneHotEncoder, StandardScaler |
+| Data Processing | Pandas, NumPy |
 | Backend | FastAPI, Pydantic, Uvicorn |
 | Frontend | Streamlit |
 | Visualization | Plotly |
-| Model Serialization | Joblib |
+| Serialization | Joblib |
 | Testing | Pytest |
 | Deployment | Render, Streamlit Community Cloud |
-| Version Control | Git, GitHub |
-
-The selected production model does not require additional gradient boosting libraries.
 
 ---
 
-## System Architecture
+## 🏗️ System Architecture
 
 ```mermaid
 flowchart TD
-    A["Synthetic Dataset Generation"] --> B["Student Enquiries CSV"]
+    A["Synthetic Data Generation"] --> B[("2,000 Student Enquiries")]
     B --> C["Exploratory Data Analysis"]
-    B --> D["Data Preprocessing"]
-    D --> E["Feature Engineering"]
-    E --> F["Model Training and Optimization"]
-    F --> G["Model Evaluation"]
-    F --> H["Serialized Production Model"]
-    G --> I["Evaluation Reports"]
-    H --> J["FastAPI Backend"]
-    I --> J
-    J --> K["Prediction Engine"]
-    K --> L["Lead Score"]
-    K --> M["Feature-Level Explanations"]
-    K --> N["Next Best Action"]
-    L --> O["Streamlit Dashboard"]
-    M --> O
-    N --> O
+    B --> D["Feature Engineering"]
+    D --> E["15-Model Experimentation"]
+    E --> F["Model Selection"]
+    F --> G[("Spline Logistic Regression")]
+    F --> H["Evaluation Reports"]
+    G --> I["FastAPI Prediction Engine"]
+    H --> I
+    I --> J["0–100 Lead Score"]
+    I --> K["Top 3 Explanations"]
+    I --> L["Next Best Action"]
+    J --> M["Aurora Streamlit Dashboard"]
+    K --> M
+    L --> M
+
+    style A fill:#4338ca,color:#fff
+    style E fill:#7c3aed,color:#fff
+    style G fill:#059669,color:#fff
+    style I fill:#0f766e,color:#fff
+    style M fill:#4f46e5,color:#fff
+```
+
+### Prediction Workflow
+
+```mermaid
+flowchart LR
+    A["Student Enquiry"] --> B["Input Validation"]
+    B --> C["Feature Transformation"]
+    C --> D["ML Inference"]
+    D --> E["Probability"]
+    E --> F["Lead Score"]
+    D --> G["Log-Odds Attribution"]
+    F --> H["Action Recommendation"]
 ```
 
 ---
 
-## Dataset
+## 📂 Dataset
 
-The original dataset contains 2,000 synthetic student enquiries generated using a reproducible probabilistic log-odds process.
+The original dataset contains **2,000 synthetic student enquiries**, generated using a reproducible probabilistic log-odds model.
+
+### Dataset Summary
+
+| Attribute | Value |
+|---|---:|
+| Total Records | 2,000 |
+| Joined | 1,085 |
+| Not Joined | 915 |
+| Positive Class Rate | 54.25% |
+| Missing Values | 0 |
+| Duplicate Records | 0 |
+| Random Seed | 42 |
 
 ### Dataset Schema
 
-| Feature | Description |
+| Column | Description |
 |---|---|
-| enquiry_id | Unique enquiry identifier |
-| course | Course requested by the student |
-| source | Enquiry acquisition channel |
-| response_time_hours | Time taken to respond |
-| number_of_followups | Number of completed follow-ups |
-| location | Student location |
-| outcome | Joined or not joined |
-
-### Dataset Characteristics
-
-- Total records: 2,000
-- Joined: 1,085
-- Not joined: 915
-- Positive class rate: 54.25%
-- Missing values: 0
-- Duplicate records: 0
-- Random seed: 42
+| `enquiry_id` | Unique enquiry identifier |
+| `course` | Requested course |
+| `source` | Acquisition channel |
+| `response_time_hours` | Time taken to respond |
+| `number_of_followups` | Completed follow-ups |
+| `location` | Student location |
+| `outcome` | Joined or not joined |
 
 ### Synthetic Data Generation
 
-The dataset generation process simulates relationships between enrollment probability and enquiry characteristics.
+The generator simulates relationships between enrollment probability and enquiry characteristics.
 
-Gaussian noise is introduced into the underlying log-odds function before sampling enrollment outcomes.
+Gaussian noise is introduced into the underlying log-odds function before sampling outcomes.
 
-This prevents the dataset from becoming artificially deterministic and reflects the uncertainty involved in student enrollment decisions.
+This creates realistic uncertainty rather than artificially deterministic labels.
 
-No real student records or personally identifiable information are used.
+No real student information is used.
+
+[View Dataset](data/student_enquiries.csv) · [Generation Script](scripts/generate_dataset.py)
 
 ---
 
-## Feature Engineering
+## ⚙️ Feature Engineering
 
 The production pipeline incorporates:
 
@@ -208,62 +412,38 @@ The production pipeline incorporates:
 - Response-time regime indicators.
 - Follow-up regime indicators.
 - Source and course interactions.
-- One-hot encoding of categorical features.
-- Standardization of numerical features.
+- One-hot encoding.
+- Numerical feature standardization.
 - Nonlinear spline transformations.
 
-All preprocessing is integrated into the serialized machine learning pipeline.
+All preprocessing is integrated into the serialized model pipeline.
 
-Only information available at the defined prediction time is intended to be used.
-
----
-
-## Model Development
-
-The project initially used Random Forest as its production baseline.
-
-Subsequent optimization included:
-
-1. Exploratory data analysis.
-2. Stratified train-test splitting.
-3. Five-fold stratified cross-validation.
-4. Comparison of multiple classification algorithms.
-5. Hyperparameter tuning.
-6. Domain-specific feature engineering.
-7. Probability calibration analysis.
-8. Ensemble and stacking experiments.
-9. Independent synthetic confirmation datasets.
-10. Ranking, latency and memory evaluation.
-
-### Models Evaluated
-
-| No. | Model |
-|---:|---|
-| 1 | Logistic Regression |
-| 2 | Random Forest |
-| 3 | Extra Trees |
-| 4 | Gradient Boosting |
-| 5 | XGBoost |
-| 6 | LightGBM |
-| 7 | CatBoost |
-| 8 | HistGradientBoosting |
-| 9 | Optimized Logistic Regression |
-| 10 | Tuned CatBoost |
-| 11 | Spline Logistic Regression |
-| 12 | Logistic Regression + CatBoost |
-| 13 | Logistic Regression + Gradient Boosting |
-| 14 | Logistic Regression + CatBoost + XGBoost |
-| 15 | Stacking Ensemble |
+Only information available at the defined scoring time is intended to be used.
 
 ---
 
-## Model Comparison
+## 🧪 Model Development
 
-### Cross-Validation and Independent Confirmation
+The project evolved from a Random Forest baseline into an optimized, explainable Spline Logistic Regression pipeline.
 
-Cross-validation was performed on 1,600 training records.
+```mermaid
+flowchart LR
+    A["Random Forest Baseline"] --> B["8 Initial Algorithms"]
+    B --> C["Feature Engineering"]
+    C --> D["Hyperparameter Tuning"]
+    D --> E["Ensemble Experiments"]
+    E --> F["Spline Logistic Regression"]
 
-The final confirmation dataset contains 2,000 independently generated synthetic enquiries using seed 7777.
+    style F fill:#059669,color:#fff
+```
+
+The experimentation process included stratified cross-validation, hyperparameter tuning, calibration analysis, ensemble learning, ranking metrics and independent synthetic confirmation.
+
+---
+
+## 🏆 Model Comparison
+
+### All 15 Evaluated Model Variants
 
 | Model | CV Accuracy | CV ROC-AUC | Confirmation Accuracy | Confirmation ROC-AUC |
 |---|---:|---:|---:|---:|
@@ -277,23 +457,34 @@ The final confirmation dataset contains 2,000 independently generated synthetic 
 | HistGradientBoosting | 68.44% | 0.7394 | N/A | N/A |
 | Optimized Logistic Regression | 71.25% | 0.7708 | **70.80%** | 0.7653 |
 | Tuned CatBoost | 70.81% | 0.7661 | 69.75% | 0.7560 |
-| **Spline Logistic Regression** | **71.44%** | **0.7727** | **70.30%** | **0.7668** |
+| ⭐ **Spline Logistic Regression** | **71.44%** | **0.7727** | **70.30%** | **0.7668** |
 | LR + CatBoost | 71.13% | 0.7716 | 70.20% | 0.7650 |
 | LR + Gradient Boosting | 71.44% | 0.7725 | 70.30% | 0.7642 |
 | LR + CatBoost + XGBoost | 71.19% | 0.7719 | 70.40% | 0.7648 |
 | Stacking Ensemble | **71.75%** | 0.7707 | 70.25% | 0.7633 |
 
-N/A indicates that a metric was not measured for that model on the corresponding dataset.
+> Cross-validation uses 1,600 training records. Independent confirmation uses 2,000 newly generated synthetic records with seed 7777. N/A indicates an unavailable measurement. Baseline and optimized results originate from different documented experiment stages.
 
-Baseline and optimized CV results come from different experiment stages. Full experiment configurations and results are available in the reports directory.
+### Best Results by Metric
+
+| Metric | Best Model | Result |
+|---|---|---:|
+| Cross-Validation Accuracy | Stacking Ensemble | 71.75% |
+| Cross-Validation ROC-AUC | Spline Logistic Regression | 0.7727 |
+| Confirmation Accuracy | Optimized Logistic Regression | 70.80% |
+| Confirmation ROC-AUC | Spline Logistic Regression | 0.7668 |
 
 ---
 
-## Selected Production Model
+## ⭐ Selected Production Model
 
-### Spline Logistic Regression
+<div align="center">
 
-The final production model uses:
+![Selected](https://img.shields.io/badge/Selected%20Model-Spline%20Logistic%20Regression-059669?style=for-the-badge)
+
+</div>
+
+The production model combines nonlinear spline transformations with Logistic Regression.
 
 ```python
 SplineTransformer(n_knots=5, degree=3)
@@ -302,25 +493,22 @@ StandardScaler()
 LogisticRegression(C=0.05)
 ```
 
-Spline transformations allow Logistic Regression to capture nonlinear relationships while retaining an additive log-odds structure.
-
-### Why This Model Was Selected
+### Why Spline Logistic Regression?
 
 - Highest reported cross-validation ROC-AUC.
 - Strong independent confirmation ranking performance.
-- Better probability calibration than the Random Forest baseline.
-- Effective prioritization of high-potential leads.
-- Mathematically exact additive log-odds attribution.
+- Improved probability calibration.
+- Exact additive log-odds attribution.
 - Low computational overhead.
-- No additional production dependencies.
+- No additional boosting libraries required during production inference.
 
-Although regular Logistic Regression achieved slightly higher confirmation accuracy, Spline Logistic Regression was selected using cross-validation before evaluating the final confirmation dataset.
+Although optimized Logistic Regression achieved slightly higher confirmation accuracy, the spline model was selected using cross-validation before evaluating the final confirmation dataset.
 
 The selection prioritizes ranking, calibration, explainability and deployment efficiency rather than accuracy alone.
 
 ---
 
-## Final Evaluation Results
+## 📊 Evaluation Results
 
 ### Production Model Performance
 
@@ -335,13 +523,11 @@ The selection prioritizes ranking, calibration, explainability and deployment ef
 | Brier Score | 0.1988 | 0.1964 |
 | Precision@10% | 95.00% | 87.50% |
 | Precision@20% | 87.50% | 84.75% |
-| Lift@10% | 1.751x | 1.670x |
+| Lift@10% | 1.751× | 1.670× |
 
-The original holdout was examined during earlier experiments. The seed-7777 dataset was generated after the final model selection.
+### Baseline vs. Optimized Model
 
-### Baseline vs. Final Model
-
-Both models evaluated on the same seed-7777 confirmation dataset:
+Both models evaluated on the same seed-7777 confirmation dataset.
 
 | Metric | Random Forest | Spline Logistic Regression |
 |---|---:|---:|
@@ -350,76 +536,96 @@ Both models evaluated on the same seed-7777 confirmation dataset:
 | Recall | 71.47% | **73.00%** |
 | F1-Score | 70.83% | **72.03%** |
 | ROC-AUC | 0.7534 | **0.7668** |
-| Brier Score | 0.2027 | **0.1964** |
+| Brier Score ↓ | 0.2027 | **0.1964** |
 | Precision@10% | 85.50% | **87.50%** |
 | Precision@20% | 81.75% | **84.75%** |
 
-### Curated Scenario Testing
+### Business Interpretation
 
-The application correctly classified all 30 curated evaluation scenarios.
+On the independent synthetic confirmation dataset, 87.50% of the highest-scoring 10% of enquiries converted.
 
-**Result: 30/30 passed.**
+This demonstrates the potential usefulness of prioritizing counselor outreach by predicted enrollment probability.
 
-These scenarios are functional sanity checks and are not representative estimates of real-world generalization accuracy.
+### Curated Scenario Evaluation
+
+![Scenarios](https://img.shields.io/badge/Scenario%20Checks-30%2F30%20Passed-16A34A?style=for-the-badge)
+
+> [!IMPORTANT]
+> The 100% curated scenario result is a functional sanity check, not a generalization accuracy estimate. The original holdout was examined during earlier development. Independent synthetic confirmation does not establish performance on real student data.
+
+[Read Complete Evaluation Report](reports/evaluation_report.md)
 
 ---
 
-## Lead Scoring Logic
-
-The lead score is calculated from the predicted enrollment probability.
+## 🎯 Lead Scoring Logic
 
 ```text
 Lead Score = Round(Enrollment Probability × 100)
 ```
 
-| Lead Score | Category | Recommended Action |
-|---|---|---|
-| 80–100 | Hot | Call today |
-| 50–79 | Warm | Send fee details |
-| 0–49 | Cold | Follow up in 3 days |
+<table>
+<tr>
+<th>Score Range</th>
+<th>Category</th>
+<th>Recommended Action</th>
+</tr>
+<tr>
+<td>80–100</td>
+<td>🔴 <strong>HOT</strong></td>
+<td>📞 Call today</td>
+</tr>
+<tr>
+<td>50–79</td>
+<td>🟠 <strong>WARM</strong></td>
+<td>📧 Send fee details</td>
+</tr>
+<tr>
+<td>0–49</td>
+<td>🔵 <strong>COLD</strong></td>
+<td>📅 Follow up in 3 days</td>
+</tr>
+</table>
 
-These thresholds are prototype business assumptions and should be validated with actual enrollment data and counselor capacity.
+These thresholds are prototype business rules and should be validated using real enrollment outcomes and counselor capacity.
 
 ---
 
-## Explainable AI
+## 🧠 Explainable AI
 
-LeadIQ uses additive log-odds attribution to explain individual predictions.
-
-The transformed feature contributions are calculated as:
+LeadIQ uses mathematically exact additive log-odds attribution relative to a transformed reference baseline.
 
 ```text
 Contribution = (Transformed Feature - Reference Feature) × Coefficient
 ```
 
-The explanation engine aggregates contributions from:
+The explanation engine aggregates:
 
-- Spline basis features.
-- One-hot encoded categories.
+- Spline basis contributions.
+- One-hot encoded categorical contributions.
 - Binary regime indicators.
-- Engineered interaction features.
+- Engineered interaction contributions.
 
-Interaction contributions are allocated equally between their associated original features.
+Interaction contributions are allocated equally between the associated original features.
 
 The system returns the three most influential original features as understandable reasons.
 
-The attribution is exact relative to the selected transformed reference baseline in log-odds space. It does not imply causal relationships.
+> Feature attribution explains model behavior. It does not establish causality.
 
 ---
 
-## REST API
+## 🔌 REST API
 
 ### Available Endpoints
 
 | Method | Endpoint | Description |
 |---|---|---|
-| GET | / | API information |
-| GET | /health | Service and model health |
-| POST | /predict | Score a single enquiry |
-| POST | /predict/batch | Score multiple enquiries |
-| GET | /enquiries | Retrieve scored enquiries |
-| GET | /model/metrics | Retrieve evaluation metrics |
-| GET | /docs | Interactive Swagger documentation |
+| `GET` | `/` | API information |
+| `GET` | `/health` | Service and model health |
+| `POST` | `/predict` | Single enquiry scoring |
+| `POST` | `/predict/batch` | Batch enquiry scoring |
+| `GET` | `/enquiries` | Retrieve scored enquiries |
+| `GET` | `/model/metrics` | Model evaluation metrics |
+| `GET` | `/docs` | Swagger documentation |
 
 ### Example Prediction Request
 
@@ -445,11 +651,15 @@ The API returns:
 - Recommended next action.
 - Validation warnings, where applicable.
 
-Actual predictions depend on the submitted enquiry characteristics.
+<div align="center">
+
+[![Swagger](https://img.shields.io/badge/Try%20the%20API-Swagger%20UI-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)](https://leadiq-api.onrender.com/docs)
+
+</div>
 
 ---
 
-## Installation
+## 🚀 Getting Started
 
 ### Prerequisites
 
@@ -457,14 +667,17 @@ Actual predictions depend on the submitted enquiry characteristics.
 - Git
 - pip
 
-### Clone the Repository
+### 1. Clone Repository
 
 ```bash
 git clone https://github.com/desumanikanta/LeadIQ.git
 cd LeadIQ
 ```
 
-### Windows Setup
+### 2. Configure Environment
+
+<details open>
+<summary><strong>Windows — PowerShell</strong></summary>
 
 ```powershell
 python -m venv .venv
@@ -473,7 +686,10 @@ pip install -r requirements.txt
 copy .env.example .env
 ```
 
-### Linux / macOS Setup
+</details>
+
+<details>
+<summary><strong>Linux / macOS</strong></summary>
 
 ```bash
 python3 -m venv .venv
@@ -482,7 +698,9 @@ pip install -r requirements.txt
 cp .env.example .env
 ```
 
-### Generate Dataset and Train Model
+</details>
+
+### 3. Generate Data and Train Model
 
 ```bash
 python -m scripts.generate_dataset
@@ -491,21 +709,21 @@ python -m scripts.train_model
 python -m scripts.evaluate_model
 ```
 
-### Start Backend
+### 4. Start Backend
 
 ```bash
 uvicorn app.main:app --host 127.0.0.1 --port 8000
 ```
 
-### Start Frontend
+### 5. Start Frontend
 
-Open a separate terminal:
+Open a separate terminal and activate the virtual environment.
 
 ```bash
 streamlit run dashboard/streamlit_app.py --server.port 8501
 ```
 
-### Local URLs
+### Local Services
 
 | Service | URL |
 |---|---|
@@ -515,25 +733,33 @@ streamlit run dashboard/streamlit_app.py --server.port 8501
 
 ---
 
-## Project Structure
+## 📁 Project Structure
+
+<details>
+<summary><strong>Click to explore repository structure</strong></summary>
 
 ```text
 LeadIQ/
+│
 ├── app/
 │   ├── main.py
 │   └── services/
 │       ├── features.py
 │       ├── predictor.py
 │       └── explainer.py
+│
 ├── dashboard/
 │   ├── streamlit_app.py
 │   ├── components.py
 │   └── styles.py
+│
 ├── data/
 │   ├── student_enquiries.csv
 │   └── evaluation_cases.csv
+│
 ├── models/
 │   └── lead_scoring_model.joblib
+│
 ├── scripts/
 │   ├── generate_dataset.py
 │   ├── run_eda.py
@@ -541,6 +767,7 @@ LeadIQ/
 │   ├── evaluate_model.py
 │   ├── optimize_experiments.py
 │   └── final_controlled_experiments.py
+│
 ├── reports/
 │   ├── figures/
 │   ├── metrics.json
@@ -549,8 +776,10 @@ LeadIQ/
 │   ├── model_optimization_report.md
 │   ├── final_controlled_results.json
 │   └── final_controlled_report.md
+│
 ├── docs/
 │   └── architecture.md
+│
 ├── tests/
 ├── .streamlit/
 ├── .env.example
@@ -562,48 +791,85 @@ LeadIQ/
 └── README.md
 ```
 
+</details>
+
 ---
 
-## Testing
+## 🧪 Automated Testing
 
-Run the automated test suite:
+<div align="center">
+
+![Tests](https://img.shields.io/badge/Automated%20Tests-14%2F14%20Passed-16A34A?style=for-the-badge&logo=pytest&logoColor=white)
+
+</div>
+
+Run the test suite:
 
 ```bash
 pytest -v
 ```
 
-### Test Results
+Testing covers:
 
-**14/14 automated tests passed.**
-
-Testing covers model predictions, input validation, preprocessing, API functionality and additive log-odds explanation correctness.
+- Prediction correctness.
+- Input validation.
+- Preprocessing.
+- API functionality.
+- Additive log-odds attribution correctness.
 
 All five dashboard pages were also verified locally through browser-based testing.
 
 ---
 
-## Performance and Cost
+## ⚡ Performance and Cost
 
-| Metric | Measured Result |
-|---|---:|
-| Model-only Prediction Latency | 9.977 ms |
-| Complete Predictor Latency | 38.307 ms |
-| Estimated Sequential Predictor Throughput | 26.1 requests/sec |
-| Full Process RSS | 150.38 MB |
-| Peak Process Memory | 154.44 MB |
-| External LLM Cost per 100 Requests | $0.00 |
+<table>
+<tr>
+<td align="center" width="33%">
+<h2>9.98 ms</h2>
+Model-Only Latency
+</td>
+<td align="center" width="33%">
+<h2>38.31 ms</h2>
+Complete Predictor Latency
+</td>
+<td align="center" width="33%">
+<h2>26.1</h2>
+Sequential Predictions/sec
+</td>
+</tr>
+<tr>
+<td align="center">
+<h2>150.38 MB</h2>
+Process RSS
+</td>
+<td align="center">
+<h2>154.44 MB</h2>
+Peak Memory
+</td>
+<td align="center">
+<h2>$0.00</h2>
+External LLM Cost / 100 Requests
+</td>
+</tr>
+</table>
 
 Performance measurements were obtained using a warmed local benchmark.
 
-Complete predictor latency includes preprocessing, inference, explanations and response construction. It excludes cloud network latency and cold starts.
+Complete predictor latency includes feature engineering, inference, explanations and response construction.
 
-### Infrastructure Cost
+Cloud network latency and cold-start delays are excluded.
 
-The prototype uses Render and Streamlit Community Cloud free-tier hosting.
+### Infrastructure Cost Estimate
 
-There are no external LLM API calls during inference.
+| Component | Prototype Cost |
+|---|---|
+| External LLM API | $0.00 |
+| Render Backend | Free Tier |
+| Streamlit Frontend | Free Tier |
+| Model Inference | Local Scikit-learn |
 
-For paid infrastructure, an illustrative $7/month hosting plan processing 100,000 requests per month would cost approximately:
+For an illustrative $7/month hosting plan processing 100,000 requests per month:
 
 ```text
 Cost per 100 requests = ($7 / 100,000) × 100
@@ -614,27 +880,36 @@ Actual infrastructure costs depend on traffic, hosting plans and availability re
 
 ---
 
-## Deployment
+## ☁️ Deployment
 
-### Backend
+```mermaid
+flowchart LR
+    A["GitHub Repository"] --> B["Render"]
+    A --> C["Streamlit Community Cloud"]
+    C -->|"REST API Requests"| B
+    B --> D["Serialized ML Pipeline"]
 
-- Platform: Render
-- Runtime: Python 3.11.9
-- Framework: FastAPI
-- Health check: `/health`
-- Configuration: `render.yaml`
+    style A fill:#181717,color:#fff
+    style B fill:#059669,color:#fff
+    style C fill:#dc2626,color:#fff
+```
 
-### Frontend
+| Component | Configuration |
+|---|---|
+| Backend Hosting | Render |
+| Frontend Hosting | Streamlit Community Cloud |
+| Python Runtime | 3.11.9 |
+| Backend Health Check | `/health` |
+| Backend Configuration | `render.yaml` |
+| Frontend Entry Point | `dashboard/streamlit_app.py` |
 
-- Platform: Streamlit Community Cloud
-- Entry point: `dashboard/streamlit_app.py`
-- Backend configuration:
+### Streamlit Configuration
 
 ```toml
 BACKEND_URL = "https://leadiq-api.onrender.com"
 ```
 
-### Rollback Strategy
+### Release Rollback
 
 The previous Random Forest release is preserved using the Git tag:
 
@@ -642,13 +917,11 @@ The previous Random Forest release is preserved using the Git tag:
 v1.0-rf-baseline
 ```
 
-The complete tagged release can be restored and redeployed if required.
-
-Rollback restores the model, preprocessing, predictor, explainer and associated application code together.
+Rollback restores the complete previous release, including the model, predictor, explainer and associated application code.
 
 ---
 
-## Security and Data Privacy
+## 🔒 Security and Privacy
 
 - Synthetic data only.
 - No real student personal information.
@@ -659,11 +932,11 @@ Rollback restores the model, preprocessing, predictor, explainer and associated 
 - Secrets excluded from version control.
 - No external LLM dependency.
 
-This application is a demonstration prototype. Production use would require authentication, authorization, rate limiting, privacy controls and monitoring.
+Production use would require authentication, authorization, rate limiting, privacy controls and monitoring.
 
 ---
 
-## Business Assumptions
+## 📋 Business Assumptions
 
 - Historical enquiry behavior can provide useful enrollment signals.
 - Response time and follow-up count are measured at scoring time.
@@ -674,79 +947,100 @@ This application is a demonstration prototype. Production use would require auth
 
 ---
 
-## Limitations
+## ⚠️ Limitations
 
-- The model is trained on synthetic data rather than real enrollment records.
-- Synthetic label randomness limits achievable predictive performance.
-- Important real-world factors such as affordability, course fees and student intent are unavailable.
-- The original holdout has been examined during model development.
+<details open>
+<summary><strong>Model and deployment limitations</strong></summary>
+
+- Training and evaluation use synthetic data.
+- Randomness in synthetic outcomes limits achievable accuracy.
+- Important real-world factors such as affordability and student intent are unavailable.
+- The original holdout was examined during development.
 - Curated scenario results are not unbiased accuracy estimates.
-- Independent synthetic confirmation does not establish real-world generalization.
-- Feature attribution describes model behavior, not causality.
-- Free-tier cloud hosting may introduce cold-start delays.
+- Independent synthetic confirmation does not establish real-world performance.
+- Feature attribution describes model behavior rather than causality.
+- Free-tier cloud hosting may introduce cold starts.
+
+</details>
 
 ---
 
-## Future Improvements
+## 🔮 Future Roadmap
 
-With access to real coaching institute data, the next steps would be:
-
-1. Collect consented historical enquiry and enrollment records.
-2. Define a consistent prediction-time snapshot.
-3. Validate data quality and prevent temporal leakage.
-4. Introduce additional relevant student engagement features.
-5. Use time-based validation on actual enrollment outcomes.
-6. Recalibrate predicted probabilities.
-7. Optimize lead thresholds based on counselor capacity and conversion value.
-8. Monitor model drift and prediction quality.
-9. Integrate with CRM platforms.
-10. Introduce automated retraining and production monitoring.
+- [ ] Integrate consented real-world enrollment data.
+- [ ] Add time-based validation and temporal leakage checks.
+- [ ] Introduce additional student engagement features.
+- [ ] Recalibrate enrollment probabilities.
+- [ ] Optimize lead thresholds based on counselor capacity.
+- [ ] Integrate CRM platforms.
+- [ ] Add authentication and role-based access.
+- [ ] Introduce drift detection and model monitoring.
+- [ ] Implement automated retraining workflows.
 
 ---
 
-## Project Status
+## ✅ Project Completion
 
-| Requirement | Status |
+| Deliverable | Status |
 |---|---|
-| Synthetic Dataset Generation | Completed |
-| Exploratory Data Analysis | Completed |
-| Machine Learning Pipeline | Completed |
-| Model Optimization | Completed |
-| Explainable Lead Scoring | Completed |
-| Next Action Recommendation | Completed |
-| REST API | Completed |
-| Interactive Dashboard | Completed |
-| 15-Model Comparison | Completed |
-| Evaluation Report | Completed |
-| Automated Testing | Completed |
-| Cloud Deployment | Completed |
+| Synthetic Dataset | ✅ Completed |
+| Exploratory Data Analysis | ✅ Completed |
+| ML Model Training | ✅ Completed |
+| 15-Model Experimentation | ✅ Completed |
+| Explainable Lead Scoring | ✅ Completed |
+| Next Action Recommendation | ✅ Completed |
+| REST API | ✅ Completed |
+| Interactive Dashboard | ✅ Completed |
+| Evaluation Report | ✅ Completed |
+| Automated Testing | ✅ 14/14 Passed |
+| Cloud Deployment | ✅ Completed |
 
 ---
 
-## Documentation
+## 📚 Documentation
 
-- [Evaluation Report](reports/evaluation_report.md)
-- [Model Optimization Report](reports/model_optimization_report.md)
-- [Final Controlled Experiments](reports/final_controlled_report.md)
-- [System Architecture](docs/architecture.md)
-- [Evaluation Metrics](reports/metrics.json)
-- [Optimization Results](reports/optimization_results.json)
-- [Final Experiment Results](reports/final_controlled_results.json)
-
----
-
-## Author
-
-**Manikanta Naveen Kumar Desu**
-
-AI/ML & Generative AI Developer
-
-- B.Tech — Electronics and Communication Engineering
-- Former ML Data Associate at Amazon
-- Interested in Machine Learning, Generative AI, Agentic AI and AI-powered applications.
-
-[GitHub Profile](https://github.com/desumanikanta)
+| Document | Description |
+|---|---|
+| [Evaluation Report](reports/evaluation_report.md) | Final model evaluation and limitations |
+| [Optimization Report](reports/model_optimization_report.md) | Initial optimization experiments |
+| [Final Controlled Experiments](reports/final_controlled_report.md) | Final model selection |
+| [Architecture](docs/architecture.md) | System design |
+| [Evaluation Metrics](reports/metrics.json) | Machine-readable performance metrics |
+| [Optimization Results](reports/optimization_results.json) | Experimental results |
+| [Final Experiment Results](reports/final_controlled_results.json) | Final comparison data |
 
 ---
 
-**LeadIQ — Turning student enquiries into actionable enrollment intelligence.**
+## 👨‍💻 Author
+
+<div align="center">
+
+### Manikanta Naveen Kumar Desu
+
+**AI/ML & Generative AI Developer**
+
+B.Tech — Electronics and Communication Engineering
+
+Former ML Data Associate at Amazon
+
+Passionate about Machine Learning, Generative AI, Agentic AI and building intelligent applications.
+
+[![GitHub](https://img.shields.io/badge/GitHub-desumanikanta-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/desumanikanta)
+
+</div>
+
+---
+
+<div align="center">
+
+### ◈ LeadIQ
+
+**Turning student enquiries into actionable enrollment intelligence.**
+
+Built with Python, Machine Learning and Explainable AI.
+
+[![Live Demo](https://img.shields.io/badge/Explore%20LeadIQ-6366F1?style=for-the-badge&logo=streamlit&logoColor=white)](https://leadiq-gxsfo5uelcyffshcnh9rrq.streamlit.app/)
+
+<sub>Designed and developed for the 4ARKS AI/ML Engineer Intern Take-Home Assignment.</sub>
+
+</div>
