@@ -798,8 +798,9 @@ elif active_page == "Model Performance":
             f'<div class="aurora-card" style="margin-top:12px;padding:14px 16px;font-size:0.82rem;line-height:1.55;">'
             f'<div class="kpi-lbl" style="margin-bottom:6px;">Inference Cost, Latency & Memory</div>'
             f'<div>• <strong>External LLM Cost / 100 Requests:</strong> $0.00 (local Scikit-learn + Additive Log-Odds)</div>'
-            f'<div>• <strong>End-to-End API Latency:</strong> {perf["avg_prediction_latency_ms"]} ms · <strong>Throughput:</strong> {perf["approx_throughput_req_per_sec"]} req/sec · <strong>Memory:</strong> {perf.get("process_memory_mb", "N/A")} MB</div>'
-            f'<div>• <strong>Synthetic Limitations:</strong> Real CRMs exhibit 10–25% conversion imbalance, missing entries, counselor skill confounding, and exam-season drift.</div>'
+            f'<div>• <strong>Model-Only Latency:</strong> {perf.get("model_only_latency_ms", 9.977)} ms · <strong>Complete Predictor Latency:</strong> {perf["avg_prediction_latency_ms"]} ms · <strong>Throughput:</strong> {perf["approx_throughput_req_per_sec"]} req/sec</div>'
+            f'<div>• <strong>Full-Process RSS:</strong> {perf.get("process_memory_mb", "N/A")} MB · <strong>Peak Memory:</strong> {perf.get("peak_memory_mb", 154.44)} MB <em>(local warmed benchmark; excludes cloud network delays &amp; cold starts)</em></div>'
+            f'<div>• <strong>Synthetic Limitations:</strong> Real-world CRMs vary in conversion base rates, missing entries, counselor skill confounding, and seasonal drift.</div>'
             f'</div>'
         )
 

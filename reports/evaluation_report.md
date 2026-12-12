@@ -10,7 +10,7 @@
 - **Why Not Stacking Ensemble?** Even though `Stacking Ensemble` achieved slightly higher 5-fold CV accuracy (`0.7175` vs. `0.7144`), **`SplineLogisticRegression`** was selected because it achieved:
   1. **Higher ROC-AUC & PR-AUC** on both 5-fold CV (`0.7727` vs. `0.7707` AUC) and the untouched `seed=7777` confirmation set (`0.7668` vs. `0.7633` AUC).
   2. **Superior Probability Calibration**: Lowest Brier score (`0.1938` CV; `0.1964` on `seed=7777`).
-  3. **Low Latency & Minimal Memory**: `9.98 ms` model-only `predict_proba` (`6.80 ms` CV benchmark) / `38.31 ms` complete end-to-end `predict_one` (incl. feature engineering + additive log-odds explanations), `150.38 MB` full-process RSS (`154.44 MB` peak)—requiring **zero** `xgboost`/`catboost`/`lightgbm` dependencies in production.
+  3. **Low Latency & Minimal Memory**: `9.977 ms` model-only `predict_proba` (`6.80 ms` CV benchmark) / `38.307 ms` complete end-to-end `predict_one` (incl. feature engineering + additive log-odds explanations), `150.38 MB` full-process RSS (`154.44 MB` peak)—requiring **zero** `xgboost`/`catboost`/`lightgbm` dependencies in production.
   4. **Exact Additive Log-Odds Explainability**: Every spline basis, one-hot category, binary indicator, and `source × course` interaction (split 50/50) sums mathematically to the exact log-odds delta relative to the training mean.
 
 ---
@@ -65,10 +65,10 @@
 
 - **External LLM API Cost**: **$0.00 / 100 requests** (pure local Scikit-learn + Additive Log-Odds; no external LLM API calls).
 - **Infrastructure & Hosting Cost**: Separate from model inference—prototype hosting uses Render Free Web Service (512 MB RAM, subject to cold starts) and Streamlit Community Cloud free tier; always-on production SLAs require standard cloud compute (typically \$7–\$25/month).
-- **Model-Only Inference Latency (`pipeline.predict_proba`)**: `9.98 ms` per single-row request (~100.2 req/sec, 200-run warmed benchmark).
-- **Complete End-to-End Prediction Latency (`LeadPredictor.predict_one`, incl. feature engineering + top-3 additive log-odds explanations + Pydantic response)**: `38.31 ms` (`26.1 req/sec`).
+- **Model-Only Inference Latency (`pipeline.predict_proba`)**: `9.977 ms` per single-row request (~100.2 req/sec, 200-run warmed local benchmark).
+- **Complete End-to-End Prediction Latency (`LeadPredictor.predict_one`, incl. feature engineering + top-3 additive log-odds explanations + Pydantic response)**: `38.307 ms` (`26.1 req/sec`). Local benchmark latency excludes cloud network delays and cold starts.
 - **Full-Process Memory Consumption**: `150.38 MB` RSS (`WorkingSet64`), `154.44 MB` peak (`PeakWorkingSet64`)—comfortably within Render's 512 MB free-tier limit.
-- **Real-World Improvement Strategy**: Strip/hash PII before ingestion, add missingness indicators for CRM fields, recalibrate probabilities under 10–25% real-world base rates, validate temporally across exam seasons, and audit counselor confounding.
+- **Real-World Improvement Strategy**: Strip/hash PII before ingestion, add missingness indicators for CRM fields, recalibrate probabilities to observed real-world enrollment base rates, validate temporally across exam seasons, and audit counselor confounding.
 
 ---
 

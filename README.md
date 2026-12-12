@@ -45,7 +45,7 @@ The system predicts enrollment probability, generates a **0–100 Lead Score**, 
 | Independent ROC-AUC | 0.7668 |
 | Precision@Top 10% | 87.50% |
 | Precision@Top 20% | 84.75% |
-| Complete Prediction Latency | 38.31 ms |
+| Complete Prediction Latency | 38.307 ms |
 | Automated Tests | 14/14 Passed |
 | External LLM API Cost | $0.00 |
 
@@ -586,8 +586,8 @@ All five dashboard pages were also verified locally through browser-based testin
 
 | Metric | Measured Result |
 |---|---:|
-| Model-only Prediction Latency | 9.98 ms |
-| Complete Predictor Latency | 38.31 ms |
+| Model-only Prediction Latency | 9.977 ms |
+| Complete Predictor Latency | 38.307 ms |
 | Estimated Sequential Predictor Throughput | 26.1 requests/sec |
 | Full Process RSS | 150.38 MB |
 | Peak Process Memory | 154.44 MB |
