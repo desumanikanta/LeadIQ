@@ -109,5 +109,5 @@ streamlit run dashboard/streamlit_app.py --server.port 8501
 ## Testing & Deployment
 
 - **Automated Tests (`14 / 14` passing)**: `pytest -v`
-- **Cost & Memory**: `$0.00 / 100 requests` external LLM cost, `11.4 MB` RSS memory, `84.189 ms` end-to-end latency (incl. explanations).
-- **Deployment**: Configured for **Render** (`render.yaml`, `Python 3.11.9`, `/health` check) and **Streamlit Community Cloud** (`dashboard/streamlit_app.py` with `BACKEND_URL` secret).
+- **Cost, Latency & Memory**: `$0.00 / 100 requests` external LLM API cost (infrastructure/hosting priced separately from inference—e.g. Render 512 MB free tier / Streamlit Cloud free tier for prototypes, or ~\$7–\$25/mo for always-on compute); `9.98 ms` model-only `predict_proba` latency vs. `38.31 ms` complete end-to-end `predict_one` latency (`26.1 req/sec`, incl. feature engineering & additive log-odds explanations); `150.38 MB` full-process RSS (`154.44 MB` peak).
+- **Deployment & Rollback**: Configured for **Render** (`render.yaml`, `Python 3.11.9`, `/health` check) and **Streamlit Community Cloud** (`dashboard/streamlit_app.py` with `BACKEND_URL` secret). Full-release rollback to the previous Random Forest baseline (model, predictor, explainer, and scripts) is tagged at `v1.0-rf-baseline`.

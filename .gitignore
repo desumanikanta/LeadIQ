@@ -9,6 +9,7 @@ docs/demo_script.md
 
 # Confidential assignment PDFs
 *.pdf
+models/lead_scoring_model_rf_backup.joblib
 
 # Python
 __pycache__/
