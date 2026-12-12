@@ -1,79 +1,79 @@
-# LeadIQ · Model Evaluation & Cost Report (Task AI-C)
+# LeadIQ · Comprehensive Model Evaluation & Optimization Report
 
-> **Important Note:** All metrics, charts, and examples in this report are based on **synthetic data** (`data/student_enquiries.csv`, n=2,000, and `data/evaluation_cases.csv`, n=30).
-
----
-
-## 1. Model Selection & Training Methodology
-
-- **Dataset**: 2,000 synthetic coaching institute enquiries (`Joined = 1,085 / 54.25%`, `Not Joined = 915 / 45.75%`), zero missing values, zero duplicates.
-- **Train / Test Split**: Stratified 80/20 split (`1,600` training rows, `400` independent holdout test rows, `random_state=42`).
-- **Preprocessing**: `ColumnTransformer` with `OneHotEncoder(handle_unknown="ignore")` for `course`, `source`, and `location`, and `StandardScaler` for `response_time_hours` and `number_of_followups`, wrapped inside a Scikit-learn `Pipeline` to prevent data leakage.
-- **Model Selection**: 5-fold Stratified Cross-Validation on the 1,600-row training set only (test set kept strictly independent):
-
-| Model | 5-Fold CV Accuracy | 5-Fold CV Precision | 5-Fold CV Recall | 5-Fold CV F1 | 5-Fold CV ROC-AUC |
-| :--- | :---: | :---: | :---: | :---: | :---: |
-| Logistic Regression | 0.6713 | 0.6885 | 0.7212 | 0.7036 | 0.7309 |
-| **Random Forest (Selected)** | **0.6962** | **0.7174** | **0.7293** | **0.7229** | **0.7607** |
-
-Random Forest was selected because it captures non-linear relationships (such as the inverted-U follow-up curve and step-wise response-time decay) better than a purely linear model.
+> **Important Note:** All metrics, charts, and comparisons are based on **synthetic, non-PII data** (`data/student_enquiries.csv`, n=2,000, and independent confirmation datasets `seed=2026`, `seed=7777`).
 
 ---
 
-## 2. Independent Holdout Test Set Results (n = 400)
+## 1. Executive Summary & Production Model Rationale
 
-| Model | Accuracy | Precision | Recall | F1-Score | ROC-AUC | Brier Score |
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Random Forest (Production)** | **0.6650** | **0.7219** | **0.6221** | **0.6683** | **0.7442** | **0.2070** |
-| Logistic Regression | 0.6625 | 0.7050 | 0.6498 | 0.6763 | 0.7328 | 0.2087 |
-
-**Confusion Matrix (Random Forest, Holdout n = 400):**
-- True Negatives (`0 -> 0`): **131** | False Positives (`0 -> 1`): **52**
-- False Negatives (`1 -> 0`): **82** | True Positives (`1 -> 1`): **135**
-
-**Probability Calibration Assessment:**
-- Random Forest achieved a Brier score of **0.2070** (slightly better than Logistic Regression's **0.2087**), and the calibration curve is saved in `reports/figures/calibration_curve.png`.
+- **Selected Production Model**: **`SplineLogisticRegression`** (`SplineTransformer(n_knots=5, degree=3)` + `OneHotEncoder(handle_unknown="ignore")` + `StandardScaler` + `LogisticRegression(C=0.05)`).
+- **Why Not Stacking Ensemble?** Even though `Stacking Ensemble` achieved slightly higher 5-fold CV accuracy (`0.7175` vs. `0.7144`), **`SplineLogisticRegression`** was selected because it achieved:
+  1. **Higher ROC-AUC & PR-AUC** on both 5-fold CV (`0.7727` vs. `0.7707` AUC) and the untouched `seed=7777` confirmation set (`0.7668` vs. `0.7633` AUC).
+  2. **Superior Probability Calibration**: Lowest Brier score (`0.1938` CV; `0.1964` on `seed=7777`).
+  3. **Low Latency & Minimal Memory**: `9.98 ms` model-only `predict_proba` (`6.80 ms` CV benchmark) / `38.31 ms` complete end-to-end `predict_one` (incl. feature engineering + additive log-odds explanations), `150.38 MB` full-process RSS (`154.44 MB` peak)—requiring **zero** `xgboost`/`catboost`/`lightgbm` dependencies in production.
+  4. **Exact Additive Log-Odds Explainability**: Every spline basis, one-hot category, binary indicator, and `source × course` interaction (split 50/50) sums mathematically to the exact log-odds delta relative to the training mean.
 
 ---
 
-## 3. Independent 30-Case Evaluation Audit (`data/evaluation_cases.csv`)
+## 2. Serialized Production Model Evaluation (`models/lead_scoring_model.joblib`)
 
-Expected outcomes were assigned independently using domain logic before running the model, covering high/medium/low conversion scenarios, boundary values (`0.0` and `720.0` hours), and unseen categories (`Cloud Computing`, `LinkedIn`, `Kochi`):
+| Evaluation Dataset | Model | Accuracy | Precision | Recall | F1-Score | ROC-AUC | PR-AUC | Brier | P@10% | P@20% | Lift@10% |
+| :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **5-Fold CV (`n=1,600`)** | `SplineLogisticRegression` | 0.7144 | 0.7340 | 0.7443 | 0.7388 | **0.7727** | 0.7934 | **0.1938** | 0.8812 | 0.8438 | 1.625× |
+| **Original Holdout (`n=400`)** | `SplineLogisticRegression` | **0.6825** | **0.7273** | **0.6636** | **0.6940** | **0.7583** | **0.7945** | **0.1988** | **0.9500** | **0.8750** | **1.751×** |
+| **Original Holdout (`n=400`)** | `RandomForest (Baseline)` | 0.6650 | 0.7219 | 0.6221 | 0.6683 | 0.7442 | 0.7770 | 0.2070 | N/A | N/A | N/A |
+| **Confirmation (`seed=2026`, `n=2,000`)** | `SplineLogisticRegression` | 0.6905 | 0.7037 | 0.7204 | 0.7119 | 0.7571 | 0.7660 | 0.1997 | 0.8850 | 0.8225 | 1.667× |
+| **Confirmation (`seed=7777`, `n=2,000`)** | **`SplineLogisticRegression`** | **0.7030** | **0.7110** | **0.7300** | **0.7203** | **0.7668** | **0.7677** | **0.1964** | **0.8750** | **0.8475** | **1.670×** |
+| **Confirmation (`seed=7777`, `n=2,000`)** | `RandomForest (Baseline)` | 0.6910 | 0.7021 | 0.7147 | 0.7083 | 0.7534 | 0.7540 | 0.2027 | 0.8550 | 0.8175 | 1.632× |
 
-- **Accuracy**: **1.0000** (30 / 30)
-- **Precision**: **1.0000**
-- **Recall**: **1.0000**
-- **F1-Score**: **1.0000**
-- **ROC-AUC**: **1.0000**
-- **Confusion Matrix**: `[[13, 0], [0, 17]]`
-
-### Selection Bias & Data Leakage Audit
-- **Selection Bias Disclosure**: The 30 curated cases achieve 100% accuracy because they were intentionally authored as **clear, prototypical high/low/boundary scenarios** (e.g., `Referral + 0.5h + 3 follow-ups` vs. `Instagram + 36h + 0 follow-ups`) rather than randomly sampled from the noisy `σ = 0.65` data-generating process. Therefore, **100% is a directional sanity check, not general model accuracy**. Generalization performance is **66.50% accuracy / 0.7442 ROC-AUC** on the 400-row stratified holdout test split.
-- **Data Leakage Check**: Confirmed **zero leakage** — the 80/20 stratified split (`random_state=42`) happens before 5-fold CV, `ColumnTransformer` (`OneHotEncoder` + `StandardScaler`) fits strictly inside the Scikit-learn `Pipeline` on training folds only, and no post-enrollment variables are included.
+*(Confusion Matrix on Holdout `n=400`: `[[129, 54], [73, 144]]`.)*
 
 ---
 
-## 4. Cost & Performance Analysis (Per 100 Requests)
+## 3. Complete 15-Model Comparison (5-Fold Stratified CV, `n = 1,600`)
 
-- **External LLM API Cost**: **$0.00 per 100 requests** (all scoring and SHAP explanations run locally with zero external LLM calls).
-- **Measured Average Single-Request Latency**: **78.792 ms** (including SHAP TreeExplainer attribution).
-- **Measured Throughput**: **12.7 requests/sec** (sequential single-process CPU).
-- **Estimated Infrastructure Cost**: Assuming a $7/month starter CPU container (`~$0.0000027/sec`), 100 sequential requests (~7.88s total compute) cost approximately **$0.000021** in compute—confirming that while LLM API cost is zero, hosting/compute still carries a small baseline infrastructure cost.
+*(Models are compared strictly on the same 5-fold CV split; `N/A` indicates metrics not computed during the initial raw-feature sweep.)*
+
+| Model | Stage | Accuracy | Precision | Recall | F1 | ROC-AUC | PR-AUC | Brier | P@10% | P@20% | Latency (ms) |
+| :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| Logistic Regression (baseline) | Baseline (Raw) | 0.6713 | 0.6879 | 0.7212 | 0.7042 | 0.7286 | 0.7494 | 0.2104 | N/A | N/A | N/A |
+| Random Forest (baseline) | Baseline (Raw) | 0.6963 | 0.7161 | 0.7293 | 0.7226 | 0.7581 | 0.7776 | 0.2002 | N/A | N/A | 67.47 |
+| Extra Trees | Baseline (Raw) | 0.6731 | 0.6954 | 0.7074 | 0.7013 | 0.7317 | 0.7497 | 0.2093 | N/A | N/A | N/A |
+| Gradient Boosting | Baseline (Raw) | 0.7056 | 0.7290 | 0.7281 | 0.7285 | 0.7557 | 0.7616 | 0.1996 | N/A | N/A | N/A |
+| XGBoost | Baseline (Raw) | 0.6994 | 0.7201 | 0.7293 | 0.7247 | 0.7584 | 0.7732 | 0.1991 | N/A | N/A | N/A |
+| LightGBM | Baseline (Raw) | 0.6863 | 0.7042 | 0.7270 | 0.7154 | 0.7415 | 0.7599 | 0.2084 | N/A | N/A | N/A |
+| CatBoost | Baseline (Raw) | 0.7013 | 0.7247 | 0.7247 | 0.7247 | 0.7620 | 0.7706 | 0.1974 | N/A | N/A | N/A |
+| HistGradientBoosting | Baseline (Raw) | 0.6844 | 0.7019 | 0.7270 | 0.7142 | 0.7394 | 0.7604 | 0.2097 | N/A | N/A | N/A |
+| Optimized Logistic Regression | Engineered + Tuned | 0.7125 | 0.7317 | 0.7431 | 0.7371 | 0.7708 | 0.7904 | 0.1945 | 0.8750 | 0.8500 | 5.89 |
+| Tuned CatBoost | Engineered + Tuned | 0.7081 | 0.7303 | 0.7339 | 0.7318 | 0.7661 | 0.7847 | 0.1967 | 0.8812 | 0.8531 | 9.41 |
+| **Spline Logistic Regression** | **Selected Production** | **0.7144** | **0.7340** | **0.7443** | **0.7388** | **0.7727** | **0.7934** | **0.1938** | 0.8812 | 0.8438 | **6.80** |
+| LR + CatBoost | Ensemble | 0.7113 | 0.7306 | 0.7420 | 0.7361 | 0.7716 | 0.7916 | 0.1940 | 0.8812 | 0.8500 | 13.48 |
+| LR + Gradient Boosting | Ensemble | 0.7144 | 0.7353 | 0.7408 | 0.7379 | 0.7725 | 0.7921 | 0.1939 | 0.8938 | 0.8531 | 16.18 |
+| LR + CatBoost + XGBoost | Ensemble | 0.7119 | 0.7319 | 0.7408 | 0.7362 | 0.7719 | 0.7922 | 0.1940 | 0.8938 | 0.8562 | 32.35 |
+| Stacking Ensemble | Ensemble | 0.7175 | 0.7347 | 0.7512 | 0.7427 | 0.7707 | 0.7912 | 0.1947 | 0.8750 | 0.8625 | 28.89 |
 
 ---
 
-## 5. What Would Change with Real Coaching Institute Data?
+## 4. 30-Case Scenario Sanity Check (`data/evaluation_cases.csv`)
 
-1. **Privacy & PII Handling**: Real enquiries include student names, phone numbers, and emails. All PII must be hashed or stripped prior to modeling and excluded from API logs.
-2. **Data Quality & Missingness**: Counselors frequently omit follow-up counts or log response times inconsistently. Production pipelines require timestamp-derived response times and explicit missingness indicators.
-3. **Class Imbalance**: Real top-of-funnel ad leads often convert at **10%–25%** rather than 54.25%. Thresholds and `class_weight` / calibration would need adjustment, and PR-AUC should supplement ROC-AUC.
-4. **Probability Calibration**: With imbalanced real data, tree ensembles can push probabilities toward 0.5; isotonic or Platt scaling (`CalibratedClassifierCV`) should be verified against real enrollment rates.
-5. **Fairness & Counselor Confounding**: If senior counselors handle Walk-ins while junior counselors handle Instagram leads, `source` becomes confounded with counselor skill.
-6. **Temporal Validation & Model Drift**: Exam cycles (post-board/entrance results) cause seasonal shifts; evaluation should use time-based splits (train on past months, test on recent month) with ongoing PSI/drift monitoring.
+- **Accuracy**: `100.0%` (`30 / 30`) | **Precision**: `1.0000` | **Recall**: `1.0000` | **ROC-AUC**: `1.0000`
+- **Audit Note**: These 30 cases were authored as clear prototypical high/low/boundary scenarios and unseen categories; `68.25%` holdout / `70.30%` `seed=7777` accuracy represent unbiased generalization under `σ = 0.65` label noise (Bayes oracle ceiling: `70.70%` acc / `0.7762` AUC).
 
 ---
 
-## 6. Limitations & Future Improvements
+## 5. Cost, Latency, Memory & Real-World Strategy
 
-- **Limitations**: Thresholds (`80` Hot / `50` Warm) are business assumptions; single-instance API lacks persistent database storage; synthetic data cannot capture human counseling rapport.
-- **Future Improvements**: Add PostgreSQL persistence, automated weekly retraining with drift alerts, and randomized exploration on 5% of Cold leads to prevent feedback-loop bias.
+- **External LLM API Cost**: **$0.00 / 100 requests** (pure local Scikit-learn + Additive Log-Odds; no external LLM API calls).
+- **Infrastructure & Hosting Cost**: Separate from model inference—prototype hosting uses Render Free Web Service (512 MB RAM, subject to cold starts) and Streamlit Community Cloud free tier; always-on production SLAs require standard cloud compute (typically \$7–\$25/month).
+- **Model-Only Inference Latency (`pipeline.predict_proba`)**: `9.98 ms` per single-row request (~100.2 req/sec, 200-run warmed benchmark).
+- **Complete End-to-End Prediction Latency (`LeadPredictor.predict_one`, incl. feature engineering + top-3 additive log-odds explanations + Pydantic response)**: `38.31 ms` (`26.1 req/sec`).
+- **Full-Process Memory Consumption**: `150.38 MB` RSS (`WorkingSet64`), `154.44 MB` peak (`PeakWorkingSet64`)—comfortably within Render's 512 MB free-tier limit.
+- **Real-World Improvement Strategy**: Strip/hash PII before ingestion, add missingness indicators for CRM fields, recalibrate probabilities under 10–25% real-world base rates, validate temporally across exam seasons, and audit counselor confounding.
+
+---
+
+## 6. Complete-Release Rollback Plan
+
+Because `SplineLogisticRegression` uses a different feature pipeline and additive log-odds explainer than the previous `RandomForest` + SHAP release, rollback restores the **complete previous working release** (model artifact, `predictor.py`, `explainer.py`, and scripts) rather than swapping the `.joblib` file alone:
+- **Git Rollback Tag**: `v1.0-rf-baseline` (tagged on commit `583c6eb`).
+- **Rollback Command**: `git checkout v1.0-rf-baseline` (or `git revert` of the merge commit on `main`) followed by redeploying Render and Streamlit Cloud.

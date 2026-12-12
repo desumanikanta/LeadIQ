@@ -42,7 +42,8 @@ from dashboard.components import (  # noqa: E402
     style_plotly,
 )
 from dashboard.styles import build_css, get_theme  # noqa: E402
-from app.services.explainer import compute_top_reasons  # noqa: E402
+from app.services.explainer import _build_column_mapping, compute_top_reasons  # noqa: E402
+from app.services.features import RAW_FEATURE_COLUMNS, engineer_features  # noqa: E402
 
 def resolve_backend_url() -> str:
     """Resolve BACKEND_URL from Streamlit Secrets, env var, or localhost fallback."""
@@ -114,33 +115,29 @@ def fetch_metrics() -> dict:
 
 @st.cache_data(ttl=300)
 def compute_holdout_diagnostics():
-    """Compute ROC curve points & grouped feature importance on exact 20% holdout split."""
+    """Compute ROC curve points & grouped log-odds importance on exact 20% holdout split."""
     bundle = load_model_bundle()
     if bundle is None or not DATA_PATH.exists():
         return None
     df = pd.read_csv(DATA_PATH)
-    feat_cols = ["course", "source", "location", "response_time_hours", "number_of_followups"]
-    X = df[feat_cols]
+    X_raw = df[RAW_FEATURE_COLUMNS]
     y = df["outcome"].values
-    _, X_test, _, y_test = train_test_split(X, y, test_size=0.20, stratify=y, random_state=42)
+    _, X_test_raw, _, y_test = train_test_split(X_raw, y, test_size=0.20, stratify=y, random_state=42)
+    X_test_eng = engineer_features(X_test_raw)
 
     pipe = bundle["pipeline"]
-    probs = pipe.predict_proba(X_test)[:, 1]
+    probs = pipe.predict_proba(X_test_eng)[:, 1]
     fpr, tpr, _ = roc_curve(y_test, probs)
 
     pre = pipe.named_steps["preprocessor"]
     clf = pipe.named_steps["classifier"]
-    cat_names = list(pre.named_transformers_["cat"].get_feature_names_out(["course", "source", "location"]))
-    grouped_names = []
-    for name in cat_names:
-        matched = next((c for c in ["course", "source", "location"] if name.startswith(f"{c}_")), name)
-        grouped_names.append(matched)
-    grouped_names.extend(["response_time_hours", "number_of_followups"])
-
+    col_mapping = _build_column_mapping(pre)
     raw_imp = clf.feature_importances_ if hasattr(clf, "feature_importances_") else np.abs(clf.coef_[0])
+
     imp_map: dict[str, float] = {}
-    for g_name, val in zip(grouped_names, raw_imp):
-        imp_map[g_name] = imp_map.get(g_name, 0.0) + float(val)
+    for targets, val in zip(col_mapping, raw_imp):
+        for orig_feat, share in targets:
+            imp_map[orig_feat] = imp_map.get(orig_feat, 0.0) + float(val) * share
     imp_df = pd.DataFrame(
         [{"Feature": k, "Importance": round(v, 4)} for k, v in imp_map.items()]
     ).sort_values("Importance", ascending=True)
@@ -207,7 +204,7 @@ with st.sidebar:
         f'<div style="min-width:0;">'
         f'<div style="display:flex;align-items:center;gap:6px;font-size:0.74rem;font-weight:700;">'
         f'<span class="pulse-dot" style="background:{dot_color};"></span><span>{status_txt}</span></div>'
-        f'<div style="font-size:0.69rem;color:{t["muted"]};margin-top:2px;">{model_name} · Local SHAP</div>'
+        f'<div style="font-size:0.69rem;color:{t["muted"]};margin-top:2px;">{model_name} · Log-Odds</div>'
         f'</div></div>'
     )
 
@@ -252,7 +249,7 @@ if active_page == "Overview":
         f'<span class="aurora-pill"><span class="pulse-dot"></span>Live Model: {model_name} · Synthetic Data (n={total_enq:,})</span>'
         f'</div>'
         f'<div class="gradient-heading">Turn enquiries into enrollments.</div>'
-        f'<div class="aurora-sub">Frosted intelligence for admissions teams—prioritize every student enquiry with calibrated 0–100 scoring, SHAP explanations, and instant counselor actions.</div>'
+        f'<div class="aurora-sub">Frosted intelligence for admissions teams—prioritize every student enquiry with calibrated 0–100 scoring, additive log-odds explanations, and instant counselor actions.</div>'
         f'</div>'
         f'<div style="display:flex;align-items:center;gap:12px;">{aurora_illustration_svg(t, conv_rate)}</div>'
         f'</div>'
@@ -383,7 +380,7 @@ elif active_page == "Score a Lead":
         f'<div style="margin-bottom:18px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;">'
         f'<div>'
         f'<h1 class="gradient-heading" style="margin-bottom:4px;">Let\'s find your next enrolment.</h1>'
-        f'<p style="margin:0;font-size:0.86rem;color:{t["muted"]};">Adjust enquiry signals below to predict conversion probability and inspect SHAP drivers.</p>'
+        f'<p style="margin:0;font-size:0.86rem;color:{t["muted"]};">Adjust enquiry signals below to predict conversion probability and inspect additive log-odds drivers.</p>'
         f'</div>'
         f'<div style="display:flex;align-items:center;gap:10px;">'
         f'<span class="tech-badge">POST /predict</span>'
@@ -430,12 +427,13 @@ elif active_page == "Score a Lead":
                 "response_time_hours": float(response_time_hours),
                 "number_of_followups": int(number_of_followups),
             }
-            with st.status("Analyzing enquiry signals with SHAP...", expanded=False) as status:
+            with st.status("Analyzing enquiry signals with Spline LR...", expanded=False) as status:
                 res = api_post("/predict", payload)
                 st.session_state["last_prediction"] = res
                 bundle = load_model_bundle()
                 if bundle is not None:
-                    _, contribs = compute_top_reasons(bundle, pd.DataFrame([payload]), payload, top_k=3)
+                    raw_df = pd.DataFrame([payload], columns=RAW_FEATURE_COLUMNS)
+                    _, contribs = compute_top_reasons(bundle, engineer_features(raw_df), payload, top_k=3)
                     st.session_state["last_contribs"] = contribs
                 status.update(label="Analysis complete", state="complete")
 
@@ -475,24 +473,24 @@ elif active_page == "Score a Lead":
                     f'</div>'
                 )
 
-            st.html(f'<div class="kpi-lbl" style="margin:14px 0 8px;">Top 3 SHAP Explanation Factors</div>')
+            st.html(f'<div class="kpi-lbl" style="margin:14px 0 8px;">Top 3 Additive Log-Odds Factors</div>')
             for idx, r in enumerate(pred["reasons"], start=1):
                 st.html(f'<div class="reason-glass"><strong>{idx}.</strong> {r}</div>')
 
             if contribs:
                 cdf = pd.DataFrame(
-                    [{"Feature": k, "SHAP Impact": v} for k, v in contribs.items()]
-                ).sort_values("SHAP Impact", ascending=True)
-                cdf["Color"] = cdf["SHAP Impact"].apply(lambda x: t["emerald"] if x >= 0 else t["coral"])
+                    [{"Feature": k, "Log-Odds Impact": v} for k, v in contribs.items()]
+                ).sort_values("Log-Odds Impact", ascending=True)
+                cdf["Color"] = cdf["Log-Odds Impact"].apply(lambda x: t["emerald"] if x >= 0 else t["coral"])
                 fig_c = go.Figure(
                     go.Bar(
-                        x=cdf["SHAP Impact"],
+                        x=cdf["Log-Odds Impact"],
                         y=cdf["Feature"],
                         orientation="h",
                         marker_color=cdf["Color"].tolist(),
                     )
                 )
-                fig_c.update_layout(title="SHAP Feature Contribution Bars")
+                fig_c.update_layout(title="Additive Log-Odds Feature Contributions")
                 st.plotly_chart(style_plotly(fig_c, t, height=230), use_container_width=True, config=PLOTLY_CFG)
 
 
@@ -503,7 +501,7 @@ elif active_page == "Lead Management":
     st.html(
         f'<div style="margin-bottom:16px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;">'
         f'<div><h1 class="gradient-heading" style="margin-bottom:4px;">Lead Management</h1>'
-        f'<p class="aurora-sub" style="margin:0;">Search, filter, inspect SHAP details, and run batch CSV scoring.</p></div>'
+        f'<p class="aurora-sub" style="margin:0;">Search, filter, inspect log-odds details, and run batch CSV scoring.</p></div>'
         f'<span class="tech-badge">CRM Workspace · {total_enq:,} Enquiries</span>'
         f'</div>'
     )
@@ -603,7 +601,7 @@ elif active_page == "Lead Management":
             )
 
         d1, d2 = st.columns([2.2, 1])
-        inspect_id = d1.selectbox("Inspect Lead Detail (SHAP Reasons)", page_df["enquiry_id"].tolist())
+        inspect_id = d1.selectbox("Inspect Lead Detail (Log-Odds Reasons)", page_df["enquiry_id"].tolist())
         if d2.button("Open Lead Detail", use_container_width=True):
             row_dict = page_df[page_df["enquiry_id"] == inspect_id].iloc[0].to_dict()
             show_lead_detail_dialog(row_dict)
@@ -774,16 +772,16 @@ elif active_page == "Model Performance":
             fig_imp = px.bar(diag["importance"], x="Importance", y="Feature", orientation="h", title="Grouped Feature Importance", color_discrete_sequence=[t["blue"]])
             st.plotly_chart(style_plotly(fig_imp, t, height=310), use_container_width=True, config=PLOTLY_CFG)
     with c_cmp:
-        st.markdown("##### Model Comparison (5-Fold CV & Holdout)")
+        st.markdown("##### Production vs. Baseline (Holdout n=400)")
         cmp_rows = [
             {
                 "Model": name,
-                "CV AUC": metrics["cv_results"][name]["roc_auc"],
                 "Test Acc": vals["accuracy"],
                 "Precision": vals["precision"],
                 "Recall": vals["recall"],
                 "F1": vals["f1_score"],
-                "Test AUC": vals["roc_auc"],
+                "ROC-AUC": vals["roc_auc"],
+                "PR-AUC": vals.get("pr_auc"),
                 "Brier": vals["brier_score"],
             }
             for name, vals in metrics["holdout_test_results"].items()
@@ -792,12 +790,128 @@ elif active_page == "Model Performance":
 
         st.html(
             f'<div class="aurora-card" style="margin-top:12px;padding:14px 16px;font-size:0.82rem;line-height:1.55;">'
-            f'<div class="kpi-lbl" style="margin-bottom:6px;">Inference Cost, Latency & Limitations</div>'
-            f'<div>• <strong>External LLM Cost / 100 Requests:</strong> $0.00 (local Scikit-learn + SHAP)</div>'
-            f'<div>• <strong>Avg Latency:</strong> {perf["avg_prediction_latency_ms"]} ms · <strong>Throughput:</strong> {perf["approx_throughput_req_per_sec"]} req/sec</div>'
+            f'<div class="kpi-lbl" style="margin-bottom:6px;">Inference Cost, Latency & Memory</div>'
+            f'<div>• <strong>External LLM Cost / 100 Requests:</strong> $0.00 (local Scikit-learn + Additive Log-Odds)</div>'
+            f'<div>• <strong>End-to-End API Latency:</strong> {perf["avg_prediction_latency_ms"]} ms · <strong>Throughput:</strong> {perf["approx_throughput_req_per_sec"]} req/sec · <strong>Memory:</strong> {perf.get("process_memory_mb", "N/A")} MB</div>'
             f'<div>• <strong>Synthetic Limitations:</strong> Real CRMs exhibit 10–25% conversion imbalance, missing entries, counselor skill confounding, and exam-season drift.</div>'
             f'</div>'
         )
+
+    # Comprehensive 15-Model Comparison Section (from saved experiment results)
+    comp_data = metrics.get("model_comparison_15")
+    if comp_data:
+        st.html('<div style="height:22px;"></div>')
+        st.html(
+            f'<div style="margin-bottom:12px;">'
+            f'<h3 style="margin:0 0 4px;font-weight:800;color:{t["text"]};">Comprehensive 15-Model Comparison</h3>'
+            f'<p style="margin:0;font-size:0.84rem;color:{t["muted"]};">Models are compared strictly within the same evaluation dataset. Unavailable metrics are shown as N/A.</p>'
+            f'</div>'
+        )
+
+        split_choice = st.radio(
+            "Evaluation Dataset",
+            [
+                "5-Fold Stratified CV (Training n=1,600 — All 15 Models)",
+                "Untouched Confirmation (seed=7777, n=2,000 — 8 Models)",
+                "Original Holdout Split (n=400 — 3 Models)",
+            ],
+            horizontal=True,
+        )
+        split_key = (
+            "cv_5fold_1600"
+            if split_choice.startswith("5-Fold")
+            else ("confirmation_seed7777_2000" if split_choice.startswith("Untouched") else "holdout_400")
+        )
+        comp_df = pd.DataFrame(comp_data[split_key])
+        comp_df["Production"] = comp_df["is_production"].map({True: "★ Selected", False: ""})
+
+        # Highlight best metric per column in a clean display table
+        metric_cols = [
+            "accuracy", "precision", "recall", "f1_score", "roc_auc",
+            "pr_auc", "brier_score", "precision_at_10pct", "precision_at_20pct",
+            "lift_at_10pct", "latency_ms",
+        ]
+        disp_df = comp_df[["model", "stage", "Production"] + metric_cols].copy()
+        best_map = {}
+        for col in metric_cols:
+            valid = disp_df[col].dropna()
+            if len(valid) > 0:
+                best_map[col] = valid.min() if col in ("brier_score", "latency_ms") else valid.max()
+
+        for col in metric_cols:
+            disp_df[col] = disp_df[col].apply(
+                lambda v: "N/A"
+                if pd.isna(v)
+                else (f"★ {v:.4f}" if col in best_map and v == best_map[col] else f"{v:.4f}")
+                if col != "latency_ms"
+                else (f"★ {v:.2f}" if col in best_map and v == best_map[col] else f"{v:.2f}")
+            )
+        disp_df.columns = [
+            "Model", "Stage", "Status", "Accuracy", "Precision", "Recall", "F1",
+            "ROC-AUC", "PR-AUC", "Brier", "P@10%", "P@20%", "Lift@10%", "Latency (ms)",
+        ]
+        st.dataframe(disp_df, use_container_width=True, hide_index=True)
+
+        st.html(
+            f'<div class="aurora-card" style="border-left:4px solid {t["accent"]};margin:12px 0 16px;padding:14px 18px;font-size:0.83rem;line-height:1.55;">'
+            f'<strong>Why Spline Logistic Regression Was Selected:</strong> {comp_data["selection_rationale"]}'
+            f'</div>'
+        )
+
+        # Visualizations
+        v1, v2 = st.columns(2, gap="medium")
+        with v1:
+            acc_df = comp_df.dropna(subset=["accuracy"]).sort_values("accuracy", ascending=True)
+            acc_df["Color"] = acc_df["is_production"].map({True: t["emerald"], False: t["accent"]})
+            fig_acc = go.Figure(go.Bar(x=acc_df["accuracy"], y=acc_df["model"], orientation="h", marker_color=acc_df["Color"].tolist()))
+            fig_acc.update_layout(title="Accuracy Comparison", xaxis_title="Accuracy")
+            st.plotly_chart(style_plotly(fig_acc, t, height=380), use_container_width=True, config=PLOTLY_CFG)
+
+            prf_df = comp_df.dropna(subset=["precision", "recall", "f1_score"])
+            fig_prf = go.Figure()
+            fig_prf.add_trace(go.Bar(name="Precision", x=prf_df["model"], y=prf_df["precision"], marker_color=t["blue"]))
+            fig_prf.add_trace(go.Bar(name="Recall", x=prf_df["model"], y=prf_df["recall"], marker_color=t["accent"]))
+            fig_prf.add_trace(go.Bar(name="F1-Score", x=prf_df["model"], y=prf_df["f1_score"], marker_color=t["emerald"]))
+            fig_prf.update_layout(barmode="group", title="Precision, Recall & F1-Score Comparison")
+            st.plotly_chart(style_plotly(fig_prf, t, height=360), use_container_width=True, config=PLOTLY_CFG)
+
+            lat_df = comp_df.dropna(subset=["latency_ms"]).sort_values("latency_ms", ascending=True)
+            lat_df["Color"] = lat_df["is_production"].map({True: t["emerald"], False: t["coral"]})
+            fig_lat = go.Figure(go.Bar(x=lat_df["latency_ms"], y=lat_df["model"], orientation="h", marker_color=lat_df["Color"].tolist()))
+            fig_lat.update_layout(title="Single-Prediction Latency (ms, Lower is Better)", xaxis_title="Latency (ms)")
+            st.plotly_chart(style_plotly(fig_lat, t, height=310), use_container_width=True, config=PLOTLY_CFG)
+
+        with v2:
+            auc_df = comp_df.dropna(subset=["roc_auc"]).sort_values("roc_auc", ascending=True)
+            auc_df["Color"] = auc_df["is_production"].map({True: t["emerald"], False: t["blue"]})
+            fig_auc = go.Figure(go.Bar(x=auc_df["roc_auc"], y=auc_df["model"], orientation="h", marker_color=auc_df["Color"].tolist()))
+            fig_auc.update_layout(title="ROC-AUC Comparison", xaxis_title="ROC-AUC")
+            st.plotly_chart(style_plotly(fig_auc, t, height=380), use_container_width=True, config=PLOTLY_CFG)
+
+            rank_df = comp_df.dropna(subset=["precision_at_10pct", "precision_at_20pct"])
+            if len(rank_df) > 0:
+                fig_rk = go.Figure()
+                fig_rk.add_trace(go.Bar(name="Precision@10%", x=rank_df["model"], y=rank_df["precision_at_10pct"], marker_color=t["emerald"]))
+                fig_rk.add_trace(go.Bar(name="Precision@20%", x=rank_df["model"], y=rank_df["precision_at_20pct"], marker_color=t["accent"]))
+                fig_rk.update_layout(barmode="group", title="Ranking Performance (Precision@10% & Precision@20%)")
+                st.plotly_chart(style_plotly(fig_rk, t, height=360), use_container_width=True, config=PLOTLY_CFG)
+
+            # Optimization Journey Chart (from 5-Fold CV baseline to final Spline LR)
+            cv_all = pd.DataFrame(comp_data["cv_5fold_1600"])
+            journey_order = [
+                "Logistic Regression (baseline)",
+                "Random Forest (baseline)",
+                "Optimized Logistic Regression",
+                "Spline Logistic Regression",
+            ]
+            j_df = cv_all[cv_all["model"].isin(journey_order)].copy()
+            j_df["model"] = pd.Categorical(j_df["model"], categories=journey_order, ordered=True)
+            j_df = j_df.sort_values("model")
+            fig_j = go.Figure()
+            fig_j.add_trace(go.Scatter(x=j_df["model"].astype(str), y=j_df["roc_auc"], mode="lines+markers", name="5-Fold CV ROC-AUC", line=dict(color=t["accent"], width=3), marker=dict(size=9)))
+            fig_j.add_trace(go.Scatter(x=j_df["model"].astype(str), y=j_df["accuracy"], mode="lines+markers", name="5-Fold CV Accuracy", line=dict(color=t["emerald"], width=3), marker=dict(size=9)))
+            fig_j.update_layout(title="Model Optimization Journey (Baseline → Final Production)")
+            st.plotly_chart(style_plotly(fig_j, t, height=310), use_container_width=True, config=PLOTLY_CFG)
 
     with st.expander(f"Inspect 30-Case Scenario Evaluation Suite ({scenario['count']} cases · {scenario['accuracy']*100:.1f}% scenario match)"):
         st.dataframe(pd.DataFrame(metrics["independent_evaluation"]["cases"]), use_container_width=True, hide_index=True)

@@ -1,8 +1,9 @@
 """
 LeadIQ Prediction Service.
 
-Loads the trained Joblib model bundle and exposes single and batch scoring
-with configurable lead category thresholds and unseen-category warnings.
+Loads the serialized SplineLogisticRegression Joblib bundle and exposes single
+and batch scoring with configurable lead category thresholds and unseen-category
+warnings.
 """
 
 from __future__ import annotations
@@ -22,14 +23,7 @@ from app.schemas import (
     PredictionResponse,
 )
 from app.services.explainer import compute_batch_reasons
-
-FEATURE_COLUMNS = [
-    "course",
-    "source",
-    "location",
-    "response_time_hours",
-    "number_of_followups",
-]
+from app.services.features import RAW_FEATURE_COLUMNS, engineer_features
 
 
 class LeadPredictor:
@@ -68,9 +62,11 @@ class LeadPredictor:
             }
             for item in enquiries
         ]
-        df_batch = pd.DataFrame(rows, columns=FEATURE_COLUMNS)
-        probs = np.clip(self.pipeline.predict_proba(df_batch)[:, 1], 0.0, 1.0)
-        explanations = compute_batch_reasons(self.bundle, df_batch, rows, top_k=3)
+        df_raw = pd.DataFrame(rows, columns=RAW_FEATURE_COLUMNS)
+        df_eng = engineer_features(df_raw)
+
+        probs = np.clip(self.pipeline.predict_proba(df_eng)[:, 1], 0.0, 1.0)
+        explanations = compute_batch_reasons(self.bundle, df_eng, rows, top_k=3)
 
         results: list[PredictionResponse] = []
         for idx, item in enumerate(enquiries):
