@@ -1,7 +1,7 @@
 """
 LeadIQ – Glassmorphism 2.0 & Playful AI Streamlit Application.
 
-Preserves FastAPI backend, Random Forest model, SHAP explanations, and all
+Preserves FastAPI backend, SplineLogisticRegression model, additive log-odds explanations, and all
 five pages while elevating visual polish, micro-interactions, and theming.
 """
 
@@ -42,7 +42,13 @@ from dashboard.components import (  # noqa: E402
     style_plotly,
 )
 from dashboard.styles import build_css, get_theme  # noqa: E402
-from app.services.explainer import _build_column_mapping, compute_top_reasons  # noqa: E402
+import importlib  # noqa: E402
+import app.services.explainer as _explainer_mod  # noqa: E402
+
+if not hasattr(_explainer_mod, "_build_column_mapping") or not hasattr(_explainer_mod, "compute_top_reasons"):
+    _explainer_mod = importlib.reload(_explainer_mod)
+_build_column_mapping = _explainer_mod._build_column_mapping
+compute_top_reasons = _explainer_mod.compute_top_reasons
 from app.services.features import RAW_FEATURE_COLUMNS, engineer_features  # noqa: E402
 
 def resolve_backend_url() -> str:
@@ -395,7 +401,7 @@ elif active_page == "Score a Lead":
         st.html(
             f'<div class="aurora-card" style="padding:20px 22px 8px 22px;margin-bottom:8px;">'
             f'<div class="kpi-lbl" style="margin-bottom:2px;">Enquiry Signals</div>'
-            f'<div style="font-size:0.78rem;color:{t["muted"]};">All inputs are evaluated live by the trained Random Forest pipeline.</div>'
+            f'<div style="font-size:0.78rem;color:{t["muted"]};">All inputs are evaluated live by the trained SplineLogisticRegression pipeline.</div>'
             f'</div>'
         )
         source_choice = st.pills(
